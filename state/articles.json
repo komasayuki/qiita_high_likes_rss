@@ -205,18 +205,6 @@
       "last_seen": "2026-11-27T08:09:59.643785980+00:00"
     },
     {
-      "key": "176042e94c8ef63a1517",
-      "item_id": "176042e94c8ef63a1517",
-      "title": "CVSSとはなんぞや",
-      "link": "https://qiita.com/zawawa21/items/176042e94c8ef63a1517?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "CVSSとはなんぞや\nこんにちは\n業務で脆弱性対応（パッチ当て）をしています。\nクリティカルな脆弱性に対して依頼が飛んでくるので、\nソフトやパッケージのバージョンアップ等を行っております。\nただ最近は依頼を飛ばす側というか\nパッチ当ての対象かを評価する業務もやるようになり...",
-      "published": "2026-09-27T23:55:32+09:00",
-      "updated": "2026-09-27T23:55:32+09:00",
-      "author_name": "zawawa21",
-      "likes_count": 13,
-      "last_seen": "2026-09-30T19:08:34.421521300+00:00"
-    },
-    {
       "key": "1781531150821e2f0491",
       "item_id": "1781531150821e2f0491",
       "title": "パスキーはなぜ偽サイトに強い？登録とログインの流れを図で追う",
@@ -345,8 +333,8 @@
       "published": "2026-11-27T15:25:53+09:00",
       "updated": "2026-11-27T15:25:53+09:00",
       "author_name": "kitao",
-      "likes_count": 14,
-      "last_seen": "2026-11-29T17:41:44.437593432+00:00"
+      "likes_count": 15,
+      "last_seen": "2026-11-29T23:59:49.626033354+00:00"
     },
     {
       "key": "21c4ad96de4d8df2f047",
@@ -429,8 +417,8 @@
       "published": "2026-11-28T22:06:20+09:00",
       "updated": "2026-11-29T20:10:35+09:00",
       "author_name": "yuyanz",
-      "likes_count": 32,
-      "last_seen": "2026-11-29T17:41:44.437593432+00:00"
+      "likes_count": 43,
+      "last_seen": "2026-11-29T23:59:49.626033354+00:00"
     },
     {
       "key": "2af5fbe164ef83ddbfda",
@@ -443,6 +431,18 @@
       "author_name": "RioTakasu",
       "likes_count": 10,
       "last_seen": "2026-10-19T06:08:13.454349879+00:00"
+    },
+    {
+      "key": "2b8aadeed4377ead989b",
+      "item_id": "2b8aadeed4377ead989b",
+      "title": "Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？",
+      "link": "https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nなんとも炎上しそうなタイトルですが、私自身も学生エンジニアです。(某社でインターンもしています)\nそして、普通にReactもNext.jsも使います。\nさて、学生エンジニアのポートフォリオやハッカソンの成果物を眺めていると、実に面白い現象が起きています。\n\nNe...",
+      "published": "2026-11-29T16:48:28+09:00",
+      "updated": "2026-11-30T01:33:02+09:00",
+      "author_name": "Shiro_Shihi",
+      "likes_count": 27,
+      "last_seen": "2026-11-29T23:59:49.626033354+00:00"
     },
     {
       "key": "2bbdfbacab915773dad1",
@@ -1365,8 +1365,8 @@
       "published": "2026-11-29T13:40:01+09:00",
       "updated": "2026-11-29T13:40:01+09:00",
       "author_name": "KyoyaNishida",
-      "likes_count": 14,
-      "last_seen": "2026-11-29T17:41:44.437593432+00:00"
+      "likes_count": 16,
+      "last_seen": "2026-11-29T23:59:49.626033354+00:00"
     },
     {
       "key": "6a9ce87b576063f68d71",
@@ -1453,18 +1453,6 @@
       "last_seen": "2026-10-28T01:12:24.492183553+00:00"
     },
     {
-      "key": "71a1b09a844d6b8c793d",
-      "item_id": "71a1b09a844d6b8c793d",
-      "title": "Honoが良いとされる理由がちょっとわかった気がする、多分。ちょっとだけ",
-      "link": "https://qiita.com/har1101/items/71a1b09a844d6b8c793d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "こんにちは、ふくちです。前回のブログを読んだうえで見ていただくと良いと思います。\n\nHonoってあるじゃないですか。TypeScriptのWebフレームワークでめーちゃ有名なやつです。私はこの辺ガチエアプなので、具体的に何が良いのかわかってませんでした。ざっくり軽くて速...",
-      "published": "2026-09-27T21:09:34+09:00",
-      "updated": "2026-09-27T21:09:34+09:00",
-      "author_name": "har1101",
-      "likes_count": 25,
-      "last_seen": "2026-09-30T19:08:34.421521300+00:00"
-    },
-    {
       "key": "71d588760efd8224cd1f",
       "item_id": "71d588760efd8224cd1f",
       "title": "バッチ監視で学んだ4つの確認観点 ― 起動/生存/終了/復旧を確認しよう",
@@ -1487,18 +1475,6 @@
       "author_name": "Q11Q",
       "likes_count": 15,
       "last_seen": "2026-10-29T14:08:47.612019928+00:00"
-    },
-    {
-      "key": "73c2102fe9a9827eed7b",
-      "item_id": "73c2102fe9a9827eed7b",
-      "title": "具体と抽象の勉強会に参加してきた話",
-      "link": "https://qiita.com/bisketoriba/items/73c2102fe9a9827eed7b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "はじめに\nJISSENというコミュニティで「具体と抽象」に関する勉強会に参加してきたので、やったことや学びなどを記事として残しておこうと思います。今後もこの勉強会はやるみたいなので、具体で何をしたか等のネタバレは控えています。\n勉強会は以下の記事の実践バージョンという感じ...",
-      "published": "2026-09-27T21:16:17+09:00",
-      "updated": "2026-09-27T21:16:17+09:00",
-      "author_name": "bisketoriba",
-      "likes_count": 14,
-      "last_seen": "2026-09-30T19:08:34.421521300+00:00"
     },
     {
       "key": "743523a57a4d67cf34fe",
@@ -1821,8 +1797,8 @@
       "published": "2026-11-28T14:31:28+09:00",
       "updated": "2026-11-28T20:54:45+09:00",
       "author_name": "admin2026",
-      "likes_count": 21,
-      "last_seen": "2026-11-29T17:41:44.437593432+00:00"
+      "likes_count": 22,
+      "last_seen": "2026-11-29T23:59:49.626033354+00:00"
     },
     {
       "key": "8aaa44ff15a3b404fd8b",
@@ -3225,8 +3201,8 @@
       "published": "2026-11-28T15:47:35+09:00",
       "updated": "2026-11-28T15:47:35+09:00",
       "author_name": "rana_kualu",
-      "likes_count": 13,
-      "last_seen": "2026-11-29T17:41:44.437593432+00:00"
+      "likes_count": 16,
+      "last_seen": "2026-11-29T23:59:49.626033354+00:00"
     },
     {
       "key": "f5a44b09241bdb21907e",
@@ -3275,6 +3251,18 @@
       "author_name": "songchong",
       "likes_count": 18,
       "last_seen": "2026-10-15T07:20:04.555773508+00:00"
+    },
+    {
+      "key": "f83aa0cb8edbfbeb2090",
+      "item_id": "f83aa0cb8edbfbeb2090",
+      "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ",
+      "link": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "2026 年の 10〜11 月、情報漏えいのニュースが毎日のように続きました。Google トレンドで「情報漏洩」の検索インタレストは、10 月に 2024 年の月平均の 24.1 倍になりました。ニュースだけを見ると、日本中が「火の海」のように見えます。\nIT連携マップ編...",
+      "published": "2026-11-30T04:05:48+09:00",
+      "updated": "2026-11-30T08:58:17+09:00",
+      "author_name": "songchong",
+      "likes_count": 13,
+      "last_seen": "2026-11-29T23:59:49.626033354+00:00"
     },
     {
       "key": "f883c3cf009785c51bcc",
