@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://komasayuki.github.io/qiita_high_likes_rss/feed.xml</id>
   <title>Qiita 人気記事 filtered</title>
-  <updated>2026-11-28T22:06:20+09:00</updated>
+  <updated>2026-11-29T20:10:35+09:00</updated>
   <link rel="self" href="https://komasayuki.github.io/qiita_high_likes_rss/feed.xml"/>
   <link rel="alternate" href="https://komasayuki.github.io/qiita_high_likes_rss/index.html"/>
   <subtitle>Qiita popular items filtered by likes threshold</subtitle>
@@ -423,6 +423,19 @@ AIがコードを書くようになった今、ソフトウェアエンジニア
 2026年11月11日、AWSからAWS Emulatorが公式にリリースされました。AWS SDKやAWS CLIの呼び出しを、AWSアカウントなしで、ローカルやCI上のエミュレーターに向けられるツールです。公式は、実装されているAPIには有効な呼び出しにAW...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:3151b515e4bf81e97349</id>
+    <title>勉強しているのに成長しない？20代エンジニアが「経験」と「体験」を混同してはいけない理由【権力シリーズA】</title>
+    <link rel="alternate" href="https://qiita.com/Nao52/items/3151b515e4bf81e97349?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-26T20:04:54+09:00</updated>
+    <summary type="html">Likes: 46&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Nao52&quot;&gt;Nao52&lt;/a&gt;&lt;br/&gt;Published: 2026-11-26T19:56:27+09:00&lt;br/&gt;Updated: 2026-11-26T20:04:54+09:00&lt;br/&gt;本記事は「AIに奪われない力＝権力」シリーズのA（20代・若手プレイヤー向け）です。
+全体の考え方は シリーズ総論 をご覧ください。
+
+■ この記事はこんな人におすすめ
+
+本やスクールで勉強しているのに、仕事で成長している実感がない20代のエンジニア
+「今の仕事は雑務ば...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:22b7e355068ac0dad571</id>
     <title>個人情報流出ニュースが怖いので、パスワード対策をガチで見直してみた</title>
     <link rel="alternate" href="https://qiita.com/koshiro_esaki/items/22b7e355068ac0dad571?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -503,19 +516,6 @@ Microsoft 365 Copilotくん、いつの間にかめちゃくちゃ進化して�
     <summary type="html">Likes: 44&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Pigeon_gate&quot;&gt;Pigeon_gate&lt;/a&gt;&lt;br/&gt;Published: 2026-09-30T09:50:37+09:00&lt;br/&gt;Updated: 2026-09-30T17:51:35+09:00&lt;br/&gt;はじめに
 未経験から実務に飛び込んだ私にとって、開発に携わる工程のうち、全く想像だにしていなかった領域がある。それがWebシステムのセキュリティだ。
 オリジナルアプリを作る上では微塵も考慮していなかったセキュリティ面がいざ自身の関わるプロダクトで問題として立ち上がってきた...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:3151b515e4bf81e97349</id>
-    <title>勉強しているのに成長しない？20代エンジニアが「経験」と「体験」を混同してはいけない理由【権力シリーズA】</title>
-    <link rel="alternate" href="https://qiita.com/Nao52/items/3151b515e4bf81e97349?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-26T20:04:54+09:00</updated>
-    <summary type="html">Likes: 43&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Nao52&quot;&gt;Nao52&lt;/a&gt;&lt;br/&gt;Published: 2026-11-26T19:56:27+09:00&lt;br/&gt;Updated: 2026-11-26T20:04:54+09:00&lt;br/&gt;本記事は「AIに奪われない力＝権力」シリーズのA（20代・若手プレイヤー向け）です。
-全体の考え方は シリーズ総論 をご覧ください。
-
-■ この記事はこんな人におすすめ
-
-本やスクールで勉強しているのに、仕事で成長している実感がない20代のエンジニア
-「今の仕事は雑務ば...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:184e06cd9744f94d4f3e</id>
@@ -716,6 +716,17 @@ VueやReact以外のフレームワークを使ってみたいので Svelte を.
     <updated>2026-10-05T09:13:39+09:00</updated>
     <summary type="html">Likes: 33&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/songchong&quot;&gt;songchong&lt;/a&gt;&lt;br/&gt;Published: 2026-10-05T02:13:59+09:00&lt;br/&gt;Updated: 2026-10-05T09:13:39+09:00&lt;br/&gt;「API キーが漏れた」と聞くと、悪意のある誰かに盗まれた場面を思い浮かべがちです。実際に多いのは、鍵を置いた場所が思ったより広く見えていた、という漏れ方です。
 この記事では、公開されている報告と事例、そして私たちのサイトに実際に届いたアクセスの記録から、API キーが漏...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:293c2da6563e53cce85d</id>
+    <title>Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！</title>
+    <link rel="alternate" href="https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-29T20:10:35+09:00</updated>
+    <summary type="html">Likes: 32&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yuyanz&quot;&gt;yuyanz&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T22:06:20+09:00&lt;br/&gt;Updated: 2026-11-29T20:10:35+09:00&lt;br/&gt;はじめに
+Skill、便利ですよね
+ただ、普段の仕事で使うMicrosoft 365 CopilotくんでもSkillを使いたい！と思っても、環境によってはSkill機能が使えないこともあるかと思います。
+じゃあどうするか・・・。
+毎回、OneDrive上のSkillを探...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:4416bd940ca0cd3aaabc</id>
@@ -1200,15 +1211,15 @@ Claude Codeには、permissions.deny で .env を読ませない設定があり�
 手...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:293c2da6563e53cce85d</id>
-    <title>Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！</title>
-    <link rel="alternate" href="https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-28T22:06:20+09:00</updated>
-    <summary type="html">Likes: 21&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yuyanz&quot;&gt;yuyanz&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T22:06:20+09:00&lt;br/&gt;Updated: 2026-11-28T22:06:20+09:00&lt;br/&gt;はじめに
-Skill、便利ですよね
-ただ、普段の仕事で使うMicrosoft 365 CopilotくんでもSkillを使いたい！と思っても、環境によってはSkill機能が使えないこともあるかと思います。
-じゃあどうするか・・・。
-毎回、OneDrive上のSkillを探...</summary>
+    <id>tag:qiita.com,2026:88d7bf6922da95f2d1c2</id>
+    <title>初心者がダイエットアプリ作ってみた【個人開発】</title>
+    <link rel="alternate" href="https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-28T20:54:45+09:00</updated>
+    <summary type="html">Likes: 21&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/admin2026&quot;&gt;admin2026&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T14:31:28+09:00&lt;br/&gt;Updated: 2026-11-28T20:54:45+09:00&lt;br/&gt;はじめに
+ダイエットアプリを入れては消す、を何度も繰り返してきました。
+理由はいつも同じで、体重計に乗るのがつらくなるからです。
+昨日より 0.4kg 増えているだけで気持ちが折れて、記録が止まり、そのままアプリを開かなくなります。
+そこで、体重を一切記録しないダイエット...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:5bb47c01a8513e52d1b5</id>
@@ -1454,17 +1465,6 @@ Railsでバッチ処理を書くときは、ジョブキューにSidekiq、ブ�
     <summary type="html">Likes: 19&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/TamakiSeki&quot;&gt;TamakiSeki&lt;/a&gt;&lt;br/&gt;Published: 2026-09-30T17:34:13+09:00&lt;br/&gt;Updated: 2026-09-30T17:34:14+09:00&lt;br/&gt;はじめに
 生成AIやAIエージェントを業務に活用しようとすると、「どの業務に適用するか」「人とAIの役割をどう分けるか」で迷うことがあります。
 文章作成や要約など個人単位の作業にはAIを導入しやすい一方、AIエージェントを作ること自体が目的になると、個別タスクの効率化にと...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:88d7bf6922da95f2d1c2</id>
-    <title>初心者がダイエットアプリ作ってみた【個人開発】</title>
-    <link rel="alternate" href="https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-28T20:54:45+09:00</updated>
-    <summary type="html">Likes: 18&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/admin2026&quot;&gt;admin2026&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T14:31:28+09:00&lt;br/&gt;Updated: 2026-11-28T20:54:45+09:00&lt;br/&gt;はじめに
-ダイエットアプリを入れては消す、を何度も繰り返してきました。
-理由はいつも同じで、体重計に乗るのがつらくなるからです。
-昨日より 0.4kg 増えているだけで気持ちが折れて、記録が止まり、そのままアプリを開かなくなります。
-そこで、体重を一切記録しないダイエット...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:4b0e3752764eb13f15be</id>
@@ -1804,6 +1804,28 @@ GitHub Copilot SDK (自分のアプリに Copilot の機能を組み込める SD
 ...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:6a6bbfefabd8b40cd5a0</id>
+    <title>【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた</title>
+    <link rel="alternate" href="https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-29T13:40:01+09:00</updated>
+    <summary type="html">Likes: 14&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KyoyaNishida&quot;&gt;KyoyaNishida&lt;/a&gt;&lt;br/&gt;Published: 2026-11-29T13:40:01+09:00&lt;br/&gt;Updated: 2026-11-29T13:40:01+09:00&lt;br/&gt;※この記事には、ドラマ「VIVANT」の前作のネタバレが少し含まれます。
+登場する組織や人物は作品の設定を借りたパロディで、実在の組織とは関係ありません。
+検証用のAWS環境で行い、本物のお金は1円も動いていません。
+
+はじめに
+どうも、丸菱商事財務部の太田です。
+今回...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:21044c77a6abe10afd80</id>
+    <title>【公式】Pyxelのユーザー作品集に「Play」ボタン追加！ ブラウザですぐに遊べます</title>
+    <link rel="alternate" href="https://qiita.com/kitao/items/21044c77a6abe10afd80?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-27T15:25:53+09:00</updated>
+    <summary type="html">Likes: 14&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kitao&quot;&gt;kitao&lt;/a&gt;&lt;br/&gt;Published: 2026-11-27T15:25:53+09:00&lt;br/&gt;Updated: 2026-11-27T15:25:53+09:00&lt;br/&gt;広がるPyxelのコミュニティ
+Pyxel（ピクセル）は、ドット絵を描いたり、ファミコン風の音を鳴らしたりできるPython向けのゲームエンジンです。公開から8年、ゲームやアプリの制作に使っていただいています。
+おかげさまで、GitHubのスターも19,000まであと少し...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:78a8d6589e7429d029d0</id>
     <title>生成 AI で時間は本当に減ったのか 減った時間で何を生んだのか</title>
     <link rel="alternate" href="https://qiita.com/Takashi_Masumori/items/78a8d6589e7429d029d0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -2037,46 +2059,20 @@ JISSENというコミュニティで「具体と抽象」に関する勉強会�
 勉強会は以下の記事の実践バージョンという感じ...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:f58211eea3fa7186e59a</id>
+    <title>なんか全体的に青とか茶色っぽくてやたら説明臭い画像</title>
+    <link rel="alternate" href="https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-28T15:47:35+09:00</updated>
+    <summary type="html">Likes: 13&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/rana_kualu&quot;&gt;rana_kualu&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T15:47:35+09:00&lt;br/&gt;Updated: 2026-11-28T15:47:35+09:00&lt;br/&gt;この手の画像が目に入った瞬間、どれだけ優れているように見えるテキストだったとしても即座に回れ右するんですが、一般的にはそうでもないんですかね？
+
+せめてもう少しくらいAI臭さを隠す努力くらいしてほしい。</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:bb2c22e6254cd702ab2e</id>
     <title>エンジニアが見落としがちな5つのアウトプット ～ Qiita・生成AIを活用した実践方法 ～</title>
     <link rel="alternate" href="https://qiita.com/ayatokura/items/bb2c22e6254cd702ab2e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
     <updated>2026-11-27T10:00:13+09:00</updated>
     <summary type="html">Likes: 13&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/ayatokura&quot;&gt;ayatokura&lt;/a&gt;&lt;br/&gt;Published: 2026-11-27T09:22:09+09:00&lt;br/&gt;Updated: 2026-11-27T10:00:13+09:00&lt;br/&gt;こんにちは。職業「戸倉彩」です。
 技術コミュニティ の魅力は、多様な知識や経験、価値観を持つ人たちが出会い、互いに刺激を受けながら成長できることにあると感じています。一人ひとりの視点を尊重し、日々の気づきや新たな挑戦にも価値を見いだせる文化を育んでいきたい。そんな思いから、...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:7a4c618b1ded3350870f</id>
-    <title>[俺のターン！]Amazon Textract Insightsで遊戯王カードを分類・抽出してみた</title>
-    <link rel="alternate" href="https://qiita.com/kikuziro/items/7a4c618b1ded3350870f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-24T20:36:26+09:00</updated>
-    <summary type="html">Likes: 13&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kikuziro&quot;&gt;kikuziro&lt;/a&gt;&lt;br/&gt;Published: 2026-11-24T19:47:50+09:00&lt;br/&gt;Updated: 2026-11-24T20:36:26+09:00&lt;br/&gt;※イメージです
-
- ドローフェーズ（はじめに）
-2026年11月20日にGAしたAmazon Textract Insightsは、書類の種類を判定して、決めた項目を抜き出すサービスです。詳しくはこちらの記事が参考になります。
-
-これを見て真っ先に思い浮かんだのが請求...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:b566535aa04d982bb9c8</id>
-    <title>🥕難解言語Emojicodeで競プロがしたい！🐇</title>
-    <link rel="alternate" href="https://qiita.com/Un_titled/items/b566535aa04d982bb9c8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-17T18:14:30+09:00</updated>
-    <summary type="html">Likes: 13&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Un_titled&quot;&gt;Un_titled&lt;/a&gt;&lt;br/&gt;Published: 2026-11-17T18:14:30+09:00&lt;br/&gt;Updated: 2026-11-17T18:14:30+09:00&lt;br/&gt;😀 🔤Hello, World!🔤 ❗️
-こんにちは！Un_titledです。その辺の高校生をしています。
-みなさんは競プロで何の言語を使っていますか？
-私はC++を主に使っています。他にもPython、Rust、Java...
-Brainf**kやwhitespace、...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:a84c8eab09c878071daa</id>
-    <title>【改定前受験推奨】Claude Certified Architect – Professional（CCAR-P）今週受験してきました。【合格体験記】</title>
-    <link rel="alternate" href="https://qiita.com/takeshi_Qiita/items/a84c8eab09c878071daa?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-13T15:36:42+09:00</updated>
-    <summary type="html">Likes: 13&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/takeshi_Qiita&quot;&gt;takeshi_Qiita&lt;/a&gt;&lt;br/&gt;Published: 2026-11-11T18:09:14+09:00&lt;br/&gt;Updated: 2026-11-13T15:36:42+09:00&lt;br/&gt;はじめに
-
-Claude 認定の最上位 Professionalにあたる CCAR-P に 837点で合格しました。
-勉強は、CCDV-F 合格後に みのるんさんの問題集を2周しました。
-
-重要な注意：2026年12月7日（月）から CCAO-F・CCDV-F・CCAR-...</summary>
   </entry>
 </feed>
