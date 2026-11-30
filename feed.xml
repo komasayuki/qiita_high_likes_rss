@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://komasayuki.github.io/qiita_high_likes_rss/feed.xml</id>
   <title>Qiita 人気記事 filtered</title>
-  <updated>2026-11-30T08:58:17+09:00</updated>
+  <updated>2026-11-30T11:21:14+09:00</updated>
   <link rel="self" href="https://komasayuki.github.io/qiita_high_likes_rss/feed.xml"/>
   <link rel="alternate" href="https://komasayuki.github.io/qiita_high_likes_rss/index.html"/>
   <subtitle>Qiita popular items filtered by likes threshold</subtitle>
@@ -394,6 +394,29 @@ AIがコードを書くようになった今、ソフトウェアエンジニア
 記載している数値は、すべて2026年10月13日時点の...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:2b8aadeed4377ead989b</id>
+    <title>Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？</title>
+    <link rel="alternate" href="https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-30T01:33:02+09:00</updated>
+    <summary type="html">Likes: 51&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Shiro_Shihi&quot;&gt;Shiro_Shihi&lt;/a&gt;&lt;br/&gt;Published: 2026-11-29T16:48:28+09:00&lt;br/&gt;Updated: 2026-11-30T01:33:02+09:00&lt;br/&gt;はじめに
+なんとも炎上しそうなタイトルですが、私自身も学生エンジニアです。(某社でインターンもしています)
+そして、普通にReactもNext.jsも使います。
+さて、学生エンジニアのポートフォリオやハッカソンの成果物を眺めていると、実に面白い現象が起きています。
+
+Ne...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:293c2da6563e53cce85d</id>
+    <title>Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！</title>
+    <link rel="alternate" href="https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-29T20:10:35+09:00</updated>
+    <summary type="html">Likes: 51&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yuyanz&quot;&gt;yuyanz&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T22:06:20+09:00&lt;br/&gt;Updated: 2026-11-29T20:10:35+09:00&lt;br/&gt;はじめに
+Skill、便利ですよね
+ただ、普段の仕事で使うMicrosoft 365 CopilotくんでもSkillを使いたい！と思っても、環境によってはSkill機能が使えないこともあるかと思います。
+じゃあどうするか・・・。
+毎回、OneDrive上のSkillを探...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:b23e578d820d411bcb92</id>
     <title>コピペでSSHしていた初心者が、仕組みから学び直してみる</title>
     <link rel="alternate" href="https://qiita.com/Yuzuki-ki/items/b23e578d820d411bcb92?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -516,17 +539,6 @@ Microsoft 365 Copilotくん、いつの間にかめちゃくちゃ進化して�
     <summary type="html">Likes: 44&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Pigeon_gate&quot;&gt;Pigeon_gate&lt;/a&gt;&lt;br/&gt;Published: 2026-09-30T09:50:37+09:00&lt;br/&gt;Updated: 2026-09-30T17:51:35+09:00&lt;br/&gt;はじめに
 未経験から実務に飛び込んだ私にとって、開発に携わる工程のうち、全く想像だにしていなかった領域がある。それがWebシステムのセキュリティだ。
 オリジナルアプリを作る上では微塵も考慮していなかったセキュリティ面がいざ自身の関わるプロダクトで問題として立ち上がってきた...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:293c2da6563e53cce85d</id>
-    <title>Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！</title>
-    <link rel="alternate" href="https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-29T20:10:35+09:00</updated>
-    <summary type="html">Likes: 43&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yuyanz&quot;&gt;yuyanz&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T22:06:20+09:00&lt;br/&gt;Updated: 2026-11-29T20:10:35+09:00&lt;br/&gt;はじめに
-Skill、便利ですよね
-ただ、普段の仕事で使うMicrosoft 365 CopilotくんでもSkillを使いたい！と思っても、環境によってはSkill機能が使えないこともあるかと思います。
-じゃあどうするか・・・。
-毎回、OneDrive上のSkillを探...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:184e06cd9744f94d4f3e</id>
@@ -817,6 +829,15 @@ Transformerの同じ層を何回か通すやつでしょ
 そこで、ケースの管理はコードベースで行い、実施だけをスプシで行...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:f58211eea3fa7186e59a</id>
+    <title>なんか全体的に青とか茶色っぽくてやたら説明臭い画像</title>
+    <link rel="alternate" href="https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-28T15:47:35+09:00</updated>
+    <summary type="html">Likes: 30&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/rana_kualu&quot;&gt;rana_kualu&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T15:47:35+09:00&lt;br/&gt;Updated: 2026-11-28T15:47:35+09:00&lt;br/&gt;この手の画像が目に入った瞬間、どれだけ優れているように見えるテキストだったとしても即座に回れ右するんですが、一般的にはそうでもないんですかね？
+
+せめてもう少しくらいAI臭さを隠す努力くらいしてほしい。</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:b3c6c879f03f9bb665d3</id>
     <title>脆弱性の情報は間に合っている？ 英語は 2 時間以内、悪用は 4 割が 1 日以内、日本語は中央値 4.6 日後。悪用された 74 件を調べて分かった</title>
     <link rel="alternate" href="https://qiita.com/songchong/items/b3c6c879f03f9bb665d3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -896,18 +917,6 @@ Qiita投稿文化を社内に広めようとし...</summary>
 2026/10/1、AWSから発表されたStrands Deciderを動かすハンズオンです。
 
 Strands Deciderは文章を生成せず、用意した選択肢...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:2b8aadeed4377ead989b</id>
-    <title>Reactを使っているそこの学生エンジニア諸君、Spring Bootが何かすら知らずにエンジニアなんてできるのかい？</title>
-    <link rel="alternate" href="https://qiita.com/Shiro_Shihi/items/2b8aadeed4377ead989b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-30T01:33:02+09:00</updated>
-    <summary type="html">Likes: 27&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Shiro_Shihi&quot;&gt;Shiro_Shihi&lt;/a&gt;&lt;br/&gt;Published: 2026-11-29T16:48:28+09:00&lt;br/&gt;Updated: 2026-11-30T01:33:02+09:00&lt;br/&gt;はじめに
-なんとも炎上しそうなタイトルですが、私自身も学生エンジニアです。(某社でインターンもしています)
-そして、普通にReactもNext.jsも使います。
-さて、学生エンジニアのポートフォリオやハッカソンの成果物を眺めていると、実に面白い現象が起きています。
-
-Ne...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:a5145ee73f86646c64ec</id>
@@ -1027,6 +1036,19 @@ Claude Code Mods（ https://...</summary>
 （世の中にコツコ...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:6a6bbfefabd8b40cd5a0</id>
+    <title>【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた</title>
+    <link rel="alternate" href="https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-30T11:21:14+09:00</updated>
+    <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KyoyaNishida&quot;&gt;KyoyaNishida&lt;/a&gt;&lt;br/&gt;Published: 2026-11-29T13:40:01+09:00&lt;br/&gt;Updated: 2026-11-30T11:21:14+09:00&lt;br/&gt;※この記事には、ドラマ「VIVANT」の前作のネタバレが少し含まれます。
+登場する組織や人物は作品の設定を借りたパロディで、実在の組織とは関係ありません。
+検証用のAWS環境で行い、本物のお金は1円も動いていません。
+
+はじめに
+どうも、丸菱商事財務部の太田です。
+今回...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:205353ed847956c45dd2</id>
     <title>心理的安全性を現場で育てる ― 「なんで？」をやめただけで2チーム統合リーダーの現場が変わった話</title>
     <link rel="alternate" href="https://qiita.com/teppei19980914/items/205353ed847956c45dd2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1061,6 +1083,17 @@ Claude Code Mods（ https://...</summary>
     <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/rana_kualu&quot;&gt;rana_kualu&lt;/a&gt;&lt;br/&gt;Published: 2026-10-26T20:58:55+09:00&lt;br/&gt;Updated: 2026-10-28T12:37:53+09:00&lt;br/&gt;先日大騒ぎになったPHP2Shellですが、修正版リリースの提供直後、PHP財団公式ブログ記事Today&apos;s PHP Security Release, and How We&apos;re Strengthening PHP Securityが公開されました。
 
 そもそもどんな脆弱...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:88d7bf6922da95f2d1c2</id>
+    <title>初心者がダイエットアプリ作ってみた【個人開発】</title>
+    <link rel="alternate" href="https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-28T20:54:45+09:00</updated>
+    <summary type="html">Likes: 23&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/admin2026&quot;&gt;admin2026&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T14:31:28+09:00&lt;br/&gt;Updated: 2026-11-28T20:54:45+09:00&lt;br/&gt;はじめに
+ダイエットアプリを入れては消す、を何度も繰り返してきました。
+理由はいつも同じで、体重計に乗るのがつらくなるからです。
+昨日より 0.4kg 増えているだけで気持ちが折れて、記録が止まり、そのままアプリを開かなくなります。
+そこで、体重を一切記録しないダイエット...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:9e7c02b749037238b2bc</id>
@@ -1112,17 +1145,6 @@ Microsoft 365 Copilot のエージェントビルダーに「スキル」を追�
     <updated>2026-10-01T08:49:01+09:00</updated>
     <summary type="html">Likes: 23&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/ry-harada&quot;&gt;ry-harada&lt;/a&gt;&lt;br/&gt;Published: 2026-10-01T08:49:01+09:00&lt;br/&gt;Updated: 2026-10-01T08:49:01+09:00&lt;br/&gt;どうも、AWS認定宇宙最速(未遂)受験芸人のあるけみーです。最寄りの試験会場が10時開始の回しか選べず地の利がありません。9時からやってる会場を選べと言われたらその通りです。
 Generative AI Developer - Professional(AIP)で宇宙最速(...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:88d7bf6922da95f2d1c2</id>
-    <title>初心者がダイエットアプリ作ってみた【個人開発】</title>
-    <link rel="alternate" href="https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-28T20:54:45+09:00</updated>
-    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/admin2026&quot;&gt;admin2026&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T14:31:28+09:00&lt;br/&gt;Updated: 2026-11-28T20:54:45+09:00&lt;br/&gt;はじめに
-ダイエットアプリを入れては消す、を何度も繰り返してきました。
-理由はいつも同じで、体重計に乗るのがつらくなるからです。
-昨日より 0.4kg 増えているだけで気持ちが折れて、記録が止まり、そのままアプリを開かなくなります。
-そこで、体重を一切記録しないダイエット...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:385b2c7ef5fbd074e6e2</id>
@@ -1399,6 +1421,14 @@ OpenSearch全文検索のコストが高すぎてヒィヒィ言ってる方
 意思決定モデル（System One Model）は、...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:f83aa0cb8edbfbeb2090</id>
+    <title>「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ</title>
+    <link rel="alternate" href="https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-30T09:36:26+09:00</updated>
+    <summary type="html">Likes: 19&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/songchong&quot;&gt;songchong&lt;/a&gt;&lt;br/&gt;Published: 2026-11-30T04:05:48+09:00&lt;br/&gt;Updated: 2026-11-30T09:36:26+09:00&lt;br/&gt;2026 年の 10〜11 月、情報漏えいのニュースが毎日のように続きました。Google トレンドで「情報漏洩」の検索インタレストは、10 月に 2024 年の月平均の 24.1 倍になりました。ニュースだけを見ると、日本中が「火の海」のように見えます。
+IT連携マップ編...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:743523a57a4d67cf34fe</id>
     <title>AIに奪われない「たった1つの力」は権力だった ― 静かな退職を選ぶ前に知っておきたいこと【シリーズ総論】</title>
     <link rel="alternate" href="https://qiita.com/Nao52/items/743523a57a4d67cf34fe?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1535,19 +1565,13 @@ Rust → WebAssembly のゲームコア、生...</summary>
 Cloudflare無料プランで運用している静的サイトのセキュリティ画面を確認したところ、直近7日間でブロックされたリクエストは543件ありました。その中には、WordPres...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:b5c5412dcf9c6ff10c54</id>
-    <title>AI時代のエンジニアが鍛えるべき「具体と抽象」という思考力</title>
-    <link rel="alternate" href="https://qiita.com/jota9613/items/b5c5412dcf9c6ff10c54?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-09-28T20:49:56+09:00</updated>
-    <summary type="html">Likes: 18&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/jota9613&quot;&gt;jota9613&lt;/a&gt;&lt;br/&gt;Published: 2026-09-28T20:49:56+09:00&lt;br/&gt;Updated: 2026-09-28T20:49:56+09:00&lt;br/&gt;はじめに
-いつもお世話になっている@Sicut_studyさんのコミュニティJISSENの
-「具体と抽象」をテーマにしたイベントに参加してきました！
-このイベントの中で学んだことをアウトプットしていこうと思います✨
-
-イベントの流れ
-
-AIとエンジニアについて〜
-ワーク①...</summary>
+    <id>tag:qiita.com,2026:21044c77a6abe10afd80</id>
+    <title>【公式】Pyxelのユーザー作品集に「Play」ボタン追加！ ブラウザですぐに遊べます</title>
+    <link rel="alternate" href="https://qiita.com/kitao/items/21044c77a6abe10afd80?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-27T15:25:53+09:00</updated>
+    <summary type="html">Likes: 17&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kitao&quot;&gt;kitao&lt;/a&gt;&lt;br/&gt;Published: 2026-11-27T15:25:53+09:00&lt;br/&gt;Updated: 2026-11-27T15:25:53+09:00&lt;br/&gt;広がるPyxelのコミュニティ
+Pyxel（ピクセル）は、ドット絵を描いたり、ファミコン風の音を鳴らしたりできるPython向けのゲームエンジンです。公開から8年、ゲームやアプリの制作に使っていただいています。
+おかげさまで、GitHubのスターも19,000まであと少し...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:8225fd0ff29603549ab8</id>
@@ -1581,28 +1605,6 @@ IT未経験でエンジニアになった私は、配属後の勉強期間中、
 
 はじめに
 2026-10-21 に PHP の修正版 8.2.35 / 8.3.36 / 8.4.27 ...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:6a6bbfefabd8b40cd5a0</id>
-    <title>【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた</title>
-    <link rel="alternate" href="https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-29T13:40:01+09:00</updated>
-    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KyoyaNishida&quot;&gt;KyoyaNishida&lt;/a&gt;&lt;br/&gt;Published: 2026-11-29T13:40:01+09:00&lt;br/&gt;Updated: 2026-11-29T13:40:01+09:00&lt;br/&gt;※この記事には、ドラマ「VIVANT」の前作のネタバレが少し含まれます。
-登場する組織や人物は作品の設定を借りたパロディで、実在の組織とは関係ありません。
-検証用のAWS環境で行い、本物のお金は1円も動いていません。
-
-はじめに
-どうも、丸菱商事財務部の太田です。
-今回...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:f58211eea3fa7186e59a</id>
-    <title>なんか全体的に青とか茶色っぽくてやたら説明臭い画像</title>
-    <link rel="alternate" href="https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-28T15:47:35+09:00</updated>
-    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/rana_kualu&quot;&gt;rana_kualu&lt;/a&gt;&lt;br/&gt;Published: 2026-11-28T15:47:35+09:00&lt;br/&gt;Updated: 2026-11-28T15:47:35+09:00&lt;br/&gt;この手の画像が目に入った瞬間、どれだけ優れているように見えるテキストだったとしても即座に回れ右するんですが、一般的にはそうでもないんですかね？
-
-せめてもう少しくらいAI臭さを隠す努力くらいしてほしい。</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:6a1bb7d80a58736eef0e</id>
@@ -1674,49 +1676,6 @@ IT未経験でエンジニアになった私は、配属後の勉強期間中、
     <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/hiroshi_ito9854&quot;&gt;hiroshi_ito9854&lt;/a&gt;&lt;br/&gt;Published: 2026-10-08T20:23:41+09:00&lt;br/&gt;Updated: 2026-10-09T17:17:40+09:00&lt;br/&gt;はじめに
 少し前に、TypeSafe AIのjevが話題になりました。文章を生成せず、決められた型の答えと確信度だけを返すモデルで、LLMより桁違いに速くて安いとうたわれています。
 同じ発想のAPIとして、OpenAIが2026年10月6日、Decisions APIを全...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:331efe364931083f59f0</id>
-    <title>XPSビューアーの導入（備忘録）</title>
-    <link rel="alternate" href="https://qiita.com/wst_0205/items/331efe364931083f59f0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-09-29T11:22:33+09:00</updated>
-    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/wst_0205&quot;&gt;wst_0205&lt;/a&gt;&lt;br/&gt;Published: 2026-09-29T11:21:31+09:00&lt;br/&gt;Updated: 2026-09-29T11:22:33+09:00&lt;br/&gt;背景
-対象の仮想環境にXPSビューアーの導入することなったため、導入方法を色々と調べたので備忘録と残そうと思い記事にすることにした。
-
-XPSビューアーとは
-Microsoftが開発し、XPSドキュメントに対して、読み取り、コピー、印刷、署名などが行えるます。（機能を表示...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:4bf77973ab94453a2699</id>
-    <title>【JavaScript】Promise.resolveはPromiseでないオブジェクトもresolveするしそのせいで脆弱性がたくさんある</title>
-    <link rel="alternate" href="https://qiita.com/rana_kualu/items/4bf77973ab94453a2699?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-09-28T19:59:42+09:00</updated>
-    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/rana_kualu&quot;&gt;rana_kualu&lt;/a&gt;&lt;br/&gt;Published: 2026-09-28T19:59:42+09:00&lt;br/&gt;Updated: 2026-09-28T19:59:42+09:00&lt;br/&gt;どういうこと？
-
-thenインジェクション
-Object.prototype.then = function(resolve, reject) {
-  console.log(&apos;thenメソッド生やしてみた&apos;);
-  resolve(true);
-};
-
-async fu...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:ac529af5701559ca29d8</id>
-    <title>AI を使った攻撃は、結局 AI でしか守れないのか？ Google・Anthropic などから読み取る 5 つの変化と変わらないこと</title>
-    <link rel="alternate" href="https://qiita.com/songchong/items/ac529af5701559ca29d8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-09-28T16:06:27+09:00</updated>
-    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/songchong&quot;&gt;songchong&lt;/a&gt;&lt;br/&gt;Published: 2026-09-28T16:06:27+09:00&lt;br/&gt;Updated: 2026-09-28T16:06:27+09:00&lt;br/&gt;「AI を使ったサイバー攻撃が急増」という見出しや、「攻撃の速さは人の能力を超えた」というセキュリティ製品の発表を見ると、守る側も AI を入れなければ間に合わないのでは、と考えるのは自然です。
-ただ、先に知りたいのは、AI で攻撃の何が変わったのか、それに合わせて守りの...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:21044c77a6abe10afd80</id>
-    <title>【公式】Pyxelのユーザー作品集に「Play」ボタン追加！ ブラウザですぐに遊べます</title>
-    <link rel="alternate" href="https://qiita.com/kitao/items/21044c77a6abe10afd80?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-27T15:25:53+09:00</updated>
-    <summary type="html">Likes: 15&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kitao&quot;&gt;kitao&lt;/a&gt;&lt;br/&gt;Published: 2026-11-27T15:25:53+09:00&lt;br/&gt;Updated: 2026-11-27T15:25:53+09:00&lt;br/&gt;広がるPyxelのコミュニティ
-Pyxel（ピクセル）は、ドット絵を描いたり、ファミコン風の音を鳴らしたりできるPython向けのゲームエンジンです。公開から8年、ゲームやアプリの制作に使っていただいています。
-おかげさまで、GitHubのスターも19,000まであと少し...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:be77af87766215ef1055</id>
@@ -2062,19 +2021,57 @@ AWS Transfer Familyを使用するとS3・EFSに...</summary>
 今回は、データの意味を説明するメ...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:f83aa0cb8edbfbeb2090</id>
-    <title>「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、入口は 3 つ、対策は 5 つだけ</title>
-    <link rel="alternate" href="https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-30T08:58:17+09:00</updated>
-    <summary type="html">Likes: 13&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/songchong&quot;&gt;songchong&lt;/a&gt;&lt;br/&gt;Published: 2026-11-30T04:05:48+09:00&lt;br/&gt;Updated: 2026-11-30T08:58:17+09:00&lt;br/&gt;2026 年の 10〜11 月、情報漏えいのニュースが毎日のように続きました。Google トレンドで「情報漏洩」の検索インタレストは、10 月に 2024 年の月平均の 24.1 倍になりました。ニュースだけを見ると、日本中が「火の海」のように見えます。
-IT連携マップ編...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:bb2c22e6254cd702ab2e</id>
     <title>エンジニアが見落としがちな5つのアウトプット ～ Qiita・生成AIを活用した実践方法 ～</title>
     <link rel="alternate" href="https://qiita.com/ayatokura/items/bb2c22e6254cd702ab2e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
     <updated>2026-11-27T10:00:13+09:00</updated>
     <summary type="html">Likes: 13&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/ayatokura&quot;&gt;ayatokura&lt;/a&gt;&lt;br/&gt;Published: 2026-11-27T09:22:09+09:00&lt;br/&gt;Updated: 2026-11-27T10:00:13+09:00&lt;br/&gt;こんにちは。職業「戸倉彩」です。
 技術コミュニティ の魅力は、多様な知識や経験、価値観を持つ人たちが出会い、互いに刺激を受けながら成長できることにあると感じています。一人ひとりの視点を尊重し、日々の気づきや新たな挑戦にも価値を見いだせる文化を育んでいきたい。そんな思いから、...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:7a4c618b1ded3350870f</id>
+    <title>[俺のターン！]Amazon Textract Insightsで遊戯王カードを分類・抽出してみた</title>
+    <link rel="alternate" href="https://qiita.com/kikuziro/items/7a4c618b1ded3350870f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-24T20:36:26+09:00</updated>
+    <summary type="html">Likes: 13&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kikuziro&quot;&gt;kikuziro&lt;/a&gt;&lt;br/&gt;Published: 2026-11-24T19:47:50+09:00&lt;br/&gt;Updated: 2026-11-24T20:36:26+09:00&lt;br/&gt;※イメージです
+
+ ドローフェーズ（はじめに）
+2026年11月20日にGAしたAmazon Textract Insightsは、書類の種類を判定して、決めた項目を抜き出すサービスです。詳しくはこちらの記事が参考になります。
+
+これを見て真っ先に思い浮かんだのが請求...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:b566535aa04d982bb9c8</id>
+    <title>🥕難解言語Emojicodeで競プロがしたい！🐇</title>
+    <link rel="alternate" href="https://qiita.com/Un_titled/items/b566535aa04d982bb9c8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-17T18:14:30+09:00</updated>
+    <summary type="html">Likes: 13&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Un_titled&quot;&gt;Un_titled&lt;/a&gt;&lt;br/&gt;Published: 2026-11-17T18:14:30+09:00&lt;br/&gt;Updated: 2026-11-17T18:14:30+09:00&lt;br/&gt;😀 🔤Hello, World!🔤 ❗️
+こんにちは！Un_titledです。その辺の高校生をしています。
+みなさんは競プロで何の言語を使っていますか？
+私はC++を主に使っています。他にもPython、Rust、Java...
+Brainf**kやwhitespace、...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:a84c8eab09c878071daa</id>
+    <title>【改定前受験推奨】Claude Certified Architect – Professional（CCAR-P）今週受験してきました。【合格体験記】</title>
+    <link rel="alternate" href="https://qiita.com/takeshi_Qiita/items/a84c8eab09c878071daa?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-13T15:36:42+09:00</updated>
+    <summary type="html">Likes: 13&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/takeshi_Qiita&quot;&gt;takeshi_Qiita&lt;/a&gt;&lt;br/&gt;Published: 2026-11-11T18:09:14+09:00&lt;br/&gt;Updated: 2026-11-13T15:36:42+09:00&lt;br/&gt;はじめに
+
+Claude 認定の最上位 Professionalにあたる CCAR-P に 837点で合格しました。
+勉強は、CCDV-F 合格後に みのるんさんの問題集を2周しました。
+
+重要な注意：2026年12月7日（月）から CCAO-F・CCDV-F・CCAR-...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:bdeb5537efc1f27af726</id>
+    <title>Unityを選ぶ企業は赤字体質である。</title>
+    <link rel="alternate" href="https://qiita.com/roripika/items/bdeb5537efc1f27af726?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-11-13T12:34:50+09:00</updated>
+    <summary type="html">Likes: 13&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/roripika&quot;&gt;roripika&lt;/a&gt;&lt;br/&gt;Published: 2026-11-13T12:29:15+09:00&lt;br/&gt;Updated: 2026-11-13T12:34:50+09:00&lt;br/&gt;※本記事について
+本記事は、筆者がゲーム開発の現場で抱えている課題感や知見をもとに、AI（Antigravity / Gemini）と壁打ち・議論した内容をAIに整理・執筆させたものです。
+
+はじめに：なぜ「Unityにすれば早く作れる」が実現しないのか
+ゲーム開発の現...</summary>
   </entry>
 </feed>
