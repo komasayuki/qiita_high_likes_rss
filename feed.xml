@@ -54,7 +54,7 @@ AIはプログラミングだけでなく、営業資料や発表資料まで作
     <title>空気が重かったチームを、愚者のふりをして立て直した話</title>
     <link rel="alternate" href="https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
     <updated>2026-12-03T11:44:33+09:00</updated>
-    <summary type="html">Likes: 209&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/shouheitakai&quot;&gt;shouheitakai&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T11:44:32+09:00&lt;br/&gt;Updated: 2026-12-03T11:44:33+09:00&lt;br/&gt;はじめに
+    <summary type="html">Likes: 219&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/shouheitakai&quot;&gt;shouheitakai&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T11:44:32+09:00&lt;br/&gt;Updated: 2026-12-03T11:44:33+09:00&lt;br/&gt;はじめに
 株式会社カオナビのアドベントカレンダー 3日目を担当する、高井です。
 今年の1月から、僕は初めてチームリーダーになりました。そして、誰も話さない、空気の重いチームを作ってしまいました。そこから約1年。あの沈黙のチームが、「あったかいチーム」と言われるまでになりま...</summary>
   </entry>
@@ -125,6 +125,16 @@ P...</summary>
 ...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:df5879377310054004a7</id>
+    <title>そろそろ Active Directory は終わりにしようか</title>
+    <link rel="alternate" href="https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-04T17:35:58+09:00</updated>
+    <summary type="html">Likes: 112&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/murasamelabo&quot;&gt;murasamelabo&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T17:35:58+09:00&lt;br/&gt;Updated: 2026-12-04T17:35:58+09:00&lt;br/&gt;※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。
+
+TL;DR
+Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「Ho...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:faa50b7662b86e1df29c</id>
     <title>手書きをやめた途端、ブログが全部AI臭くなったあなたへ！ マシにする方法教えます</title>
     <link rel="alternate" href="https://qiita.com/minorun365/items/faa50b7662b86e1df29c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -157,16 +167,6 @@ P...</summary>
 さて、学生エンジニアのポートフォリオやハッカソンの成果物を眺めていると、実に面白い現象が起きています。
 
 Ne...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:df5879377310054004a7</id>
-    <title>そろそろ Active Directory は終わりにしようか</title>
-    <link rel="alternate" href="https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-04T17:35:58+09:00</updated>
-    <summary type="html">Likes: 106&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/murasamelabo&quot;&gt;murasamelabo&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T17:35:58+09:00&lt;br/&gt;Updated: 2026-12-04T17:35:58+09:00&lt;br/&gt;※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。
-
-TL;DR
-Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「Ho...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:59783841e48f5467594f</id>
@@ -328,20 +328,20 @@ Skill、便利ですよね
 毎回、OneDrive上のSkillを探...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:2b402f8e4f9d6e16ac7a</id>
+    <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
+    <link rel="alternate" href="https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-03T17:31:57+09:00</updated>
+    <summary type="html">Likes: 65&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/tamura__246&quot;&gt;tamura__246&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T17:31:57+09:00&lt;br/&gt;Updated: 2026-12-03T17:31:57+09:00&lt;br/&gt;🐛この記事の概要
+生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、改めて脆弱性について調べている人も多いのではないかと思います。そして、こんなことを思うこともあるのではないでしょうか？
+「脆弱性に...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:b5318ef2040a9f59224a</id>
     <title>AI「テスト通りました」← これ､本当？  Stryker でテストの穴を塞いだ話</title>
     <link rel="alternate" href="https://qiita.com/Dingu-suke/items/b5318ef2040a9f59224a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
     <updated>2026-11-11T11:03:51+09:00</updated>
     <summary type="html">Likes: 65&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Dingu-suke&quot;&gt;Dingu-suke&lt;/a&gt;&lt;br/&gt;Published: 2026-11-09T16:45:09+09:00&lt;br/&gt;Updated: 2026-11-11T11:03:51+09:00&lt;br/&gt;AI にテストを書いてもらって、「すべてのテストが通りました」と返ってくる。最近はこれが日常になりました。ただ、そのテストが 本当に何かを確かめているのか と聞かれると、正直、自信を持って答えられない。緑のチェックが並んでいるだけで、壊れても気づかないテストかもしれないから...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:2b402f8e4f9d6e16ac7a</id>
-    <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
-    <link rel="alternate" href="https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-03T17:31:57+09:00</updated>
-    <summary type="html">Likes: 64&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/tamura__246&quot;&gt;tamura__246&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T17:31:57+09:00&lt;br/&gt;Updated: 2026-12-03T17:31:57+09:00&lt;br/&gt;🐛この記事の概要
-生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、改めて脆弱性について調べている人も多いのではないかと思います。そして、こんなことを思うこともあるのではないでしょうか？
-「脆弱性に...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:d78130c065835a6343a5</id>
@@ -609,6 +609,16 @@ Microsoft 365 Copilotくん、いつの間にかめちゃくちゃ進化して�
 ...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:d7a8c1821456a5db8464</id>
+    <title>なぜパスキーは安全だと言われている？自分の言葉で説明できますか？</title>
+    <link rel="alternate" href="https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-03T07:09:28+09:00</updated>
+    <summary type="html">Likes: 39&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/TooMe&quot;&gt;TooMe&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T07:09:28+09:00&lt;br/&gt;Updated: 2026-12-03T07:09:28+09:00&lt;br/&gt;はじめに
+「個人情報流出のお知らせとお詫び」というメールが届いたり、どこかの会社から情報が漏洩したというニュースが流れてきたり。
+毎日のように、どこかで情報漏洩が起きている気がします。
+一方で最近は、Google や Apple、Microsoft のアカウントでログイン...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:157311f02ee40910fc22</id>
     <title>Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった</title>
     <link rel="alternate" href="https://qiita.com/yuyanz/items/157311f02ee40910fc22?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -653,16 +663,6 @@ Copilotに日程調整メールを書いてもらう。
 Xのこちらの投稿で、Claude Codeのスキルimozuruが話題になっていました。知らない分野のドメイン知識を、原文から芋づる式に集められるスキルです。
 一方、普通にAIに「この分野を調べて」と頼むと、数十秒できれいな答えが返ってきます。
 でも、何かの資料...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:d7a8c1821456a5db8464</id>
-    <title>なぜパスキーは安全だと言われている？自分の言葉で説明できますか？</title>
-    <link rel="alternate" href="https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-03T07:09:28+09:00</updated>
-    <summary type="html">Likes: 38&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/TooMe&quot;&gt;TooMe&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T07:09:28+09:00&lt;br/&gt;Updated: 2026-12-03T07:09:28+09:00&lt;br/&gt;はじめに
-「個人情報流出のお知らせとお詫び」というメールが届いたり、どこかの会社から情報が漏洩したというニュースが流れてきたり。
-毎日のように、どこかで情報漏洩が起きている気がします。
-一方で最近は、Google や Apple、Microsoft のアカウントでログイン...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:1b6c91f4249127b314d4</id>
@@ -1162,6 +1162,15 @@ RDS暗号化、WAF、GuardDutyなどの名前は知っているが、何を防�
 今時AIの方が面白くて役に立つ正しい文章を書くし、私が文章を書くこと...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:fe06fe3d29959baf4480</id>
+    <title>Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる</title>
+    <link rel="alternate" href="https://qiita.com/Takashi_Masumori/items/fe06fe3d29959baf4480?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-03T12:33:28+09:00</updated>
+    <summary type="html">Likes: 25&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Takashi_Masumori&quot;&gt;Takashi_Masumori&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T12:33:27+09:00&lt;br/&gt;Updated: 2026-12-03T12:33:28+09:00&lt;br/&gt;はじめに
+Microsoft 365 Copilot Chat（以下、Copilot Chat）でスキルが使えるようになりました。SKILL.md か ZIP をアップロードするか、チャットの中で作ることができます。
+チャットの中で頼むと、以下のようにスキルが作られます。...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:33b482d0e3fad8fae759</id>
     <title>AI エージェントに任せた長時間ジョブの完了検知をどう設計するか</title>
     <link rel="alternate" href="https://qiita.com/mitsuakiejima/items/33b482d0e3fad8fae759?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1228,15 +1237,6 @@ Whyを問うているつもりでいつの間にか、具体的なことを考�
     <link rel="alternate" href="https://qiita.com/songchong/items/873b4f14d26296176cfd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
     <updated>2026-10-06T04:05:52+09:00</updated>
     <summary type="html">Likes: 25&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/songchong&quot;&gt;songchong&lt;/a&gt;&lt;br/&gt;Published: 2026-10-06T04:05:52+09:00&lt;br/&gt;Updated: 2026-10-06T04:05:52+09:00&lt;br/&gt;Claude Code や Codex などの AI エージェントに、API キーを使う作業を頼みたいことがあります。そのとき、利用者は鍵をどう渡せばよいのでしょうか。対話文に貼る、.env に書いて読ませる、.zshrc の環境変数にしておく……。渡し方によって、鍵に起...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:fe06fe3d29959baf4480</id>
-    <title>Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる</title>
-    <link rel="alternate" href="https://qiita.com/Takashi_Masumori/items/fe06fe3d29959baf4480?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-03T12:33:28+09:00</updated>
-    <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Takashi_Masumori&quot;&gt;Takashi_Masumori&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T12:33:27+09:00&lt;br/&gt;Updated: 2026-12-03T12:33:28+09:00&lt;br/&gt;はじめに
-Microsoft 365 Copilot Chat（以下、Copilot Chat）でスキルが使えるようになりました。SKILL.md か ZIP をアップロードするか、チャットの中で作ることができます。
-チャットの中で頼むと、以下のようにスキルが作られます。...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:fb0cbb6fc14633c1de62</id>
@@ -1837,6 +1837,15 @@ Railsでバッチ処理を書くときは、ジョブキューにSidekiq、ブ�
     <summary type="html">Likes: 19&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/EricYu&quot;&gt;EricYu&lt;/a&gt;&lt;br/&gt;Published: 2026-10-28T11:44:24+09:00&lt;br/&gt;Updated: 2026-10-29T19:08:54+09:00&lt;br/&gt;海外のIT情報を日本語要約つきでSlackに流すbotを、研修中に作って二ヶ月運用した。使ったのはTypeScript、GitHub Actions、Claude Haiku（Bedrock）で、月百円未満で動いている。この記事は、その構成の紹介が半分、「動くけれど読まれな...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:6b4bf4589d302aa90c11</id>
+    <title>責任から検証へ ― AI 時代のレビューを考える</title>
+    <link rel="alternate" href="https://qiita.com/pyto86pri/items/6b4bf4589d302aa90c11?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-04T10:50:45+09:00</updated>
+    <summary type="html">Likes: 18&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/pyto86pri&quot;&gt;pyto86pri&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T10:50:45+09:00&lt;br/&gt;Updated: 2026-12-04T10:50:45+09:00&lt;br/&gt;はじめに
+こんにちは。ソーシャル経済メディア「NewsPicks」のエンジニアの荒井です。
+今年は AI が一気に広がり、そして進化した年でした。とくにエンジニアの仕事の仕方は大きく変わりました。もうコードはほとんど書いていないという方も多いと思いますし、レビューも徐々に...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:5a0ba79667924eb03f17</id>
     <title>StackChanに𝕏のDMが届いたことを教えてもらいたい！</title>
     <link rel="alternate" href="https://qiita.com/Kaitou/items/5a0ba79667924eb03f17?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1919,15 +1928,6 @@ Rust → WebAssembly のゲームコア、生...</summary>
     <updated>2026-10-12T18:15:31+09:00</updated>
     <summary type="html">Likes: 18&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/shioccii&quot;&gt;shioccii&lt;/a&gt;&lt;br/&gt;Published: 2026-10-12T18:15:31+09:00&lt;br/&gt;Updated: 2026-10-12T18:15:31+09:00&lt;br/&gt;どのようなサイトが狙われているか？Cloudflareセキュリティログから見る攻撃の傾向と対策
 Cloudflare無料プランで運用している静的サイトのセキュリティ画面を確認したところ、直近7日間でブロックされたリクエストは543件ありました。その中には、WordPres...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:6b4bf4589d302aa90c11</id>
-    <title>責任から検証へ ― AI 時代のレビューを考える</title>
-    <link rel="alternate" href="https://qiita.com/pyto86pri/items/6b4bf4589d302aa90c11?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-04T10:50:45+09:00</updated>
-    <summary type="html">Likes: 17&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/pyto86pri&quot;&gt;pyto86pri&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T10:50:45+09:00&lt;br/&gt;Updated: 2026-12-04T10:50:45+09:00&lt;br/&gt;はじめに
-こんにちは。ソーシャル経済メディア「NewsPicks」のエンジニアの荒井です。
-今年は AI が一気に広がり、そして進化した年でした。とくにエンジニアの仕事の仕方は大きく変わりました。もうコードはほとんど書いていないという方も多いと思いますし、レビューも徐々に...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:3c5b9d0e053594b29d71</id>
