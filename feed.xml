@@ -107,7 +107,7 @@ P...</summary>
     <title>そろそろ Active Directory は終わりにしようか</title>
     <link rel="alternate" href="https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
     <updated>2026-12-04T17:35:58+09:00</updated>
-    <summary type="html">Likes: 124&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/murasamelabo&quot;&gt;murasamelabo&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T17:35:58+09:00&lt;br/&gt;Updated: 2026-12-04T17:35:58+09:00&lt;br/&gt;※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。
+    <summary type="html">Likes: 132&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/murasamelabo&quot;&gt;murasamelabo&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T17:35:58+09:00&lt;br/&gt;Updated: 2026-12-04T17:35:58+09:00&lt;br/&gt;※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。
 
 TL;DR
 Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「Ho...</summary>
@@ -249,6 +249,15 @@ Playloadの基本仕様は以下...</summary>
 そんな私が今回挑戦し、無事に合格できたのが、AWS Certifi...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:2b402f8e4f9d6e16ac7a</id>
+    <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
+    <link rel="alternate" href="https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-06T08:58:10+09:00</updated>
+    <summary type="html">Likes: 80&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/tamura__246&quot;&gt;tamura__246&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T17:31:57+09:00&lt;br/&gt;Updated: 2026-12-06T08:58:10+09:00&lt;br/&gt;🐛この記事の概要
+生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、改めて脆弱性について調べている人も多いのではないかと思います。そして、こんなことを思うこともあるのではないでしょうか？
+「脆弱性に...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:c1b47d4bfaa64960ca18</id>
     <title>Jevにウォーリーを探させたら0.4秒で見つけやがった!!</title>
     <link rel="alternate" href="https://qiita.com/kikuziro/items/c1b47d4bfaa64960ca18?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -267,15 +276,6 @@ Jevで画像入力が使え...</summary>
 最近、Claude Codeの開発者であるFelix Riesebergさんの記事『AIモデルを扱う人類のための「志を高く持つ」チュートリアル』を読みました。その考え方に刺激を受けたので、少し引用して紹介します。
 
 記事によると、Claudeは最近、新しい惑星...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:2b402f8e4f9d6e16ac7a</id>
-    <title>脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
-    <link rel="alternate" href="https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-06T08:58:10+09:00</updated>
-    <summary type="html">Likes: 72&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/tamura__246&quot;&gt;tamura__246&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T17:31:57+09:00&lt;br/&gt;Updated: 2026-12-06T08:58:10+09:00&lt;br/&gt;🐛この記事の概要
-生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、改めて脆弱性について調べている人も多いのではないかと思います。そして、こんなことを思うこともあるのではないでしょうか？
-「脆弱性に...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:fc650d475b98a76468cb</id>
@@ -825,14 +825,6 @@ Sapeetでアルゴリズムエンジニアをしている北川です。今回�
 とはいえ、エンジニアとして働いている以...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:02672765fe53f911a1a0</id>
-    <title>API キーはどこから漏れるのか？ 自分のサイトに来た .env 探し 1,566 件と、公開事例を 7 つの経路に分けてみた</title>
-    <link rel="alternate" href="https://qiita.com/songchong/items/02672765fe53f911a1a0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-10-05T09:13:39+09:00</updated>
-    <summary type="html">Likes: 33&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/songchong&quot;&gt;songchong&lt;/a&gt;&lt;br/&gt;Published: 2026-10-05T02:13:59+09:00&lt;br/&gt;Updated: 2026-10-05T09:13:39+09:00&lt;br/&gt;「API キーが漏れた」と聞くと、悪意のある誰かに盗まれた場面を思い浮かべがちです。実際に多いのは、鍵を置いた場所が思ったより広く見えていた、という漏れ方です。
-この記事では、公開されている報告と事例、そして私たちのサイトに実際に届いたアクセスの記録から、API キーが漏...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:69067913ab37ce11bbf8</id>
     <title>コミュニティを盛り上げたいなら「光るオタク」を見つけよう</title>
     <link rel="alternate" href="https://qiita.com/ponponmikankan/items/69067913ab37ce11bbf8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -916,19 +908,6 @@ Te...</summary>
     <summary type="html">Likes: 31&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/akimasanishida&quot;&gt;akimasanishida&lt;/a&gt;&lt;br/&gt;Published: 2026-10-22T11:34:34+09:00&lt;br/&gt;Updated: 2026-10-22T11:34:34+09:00&lt;br/&gt;要約
 株式会社Sapeet のアルゴリズム・エンジニアの西田です．
 本記事では，社内のプロジェクトへのアサインを想定し，TypeSafe AI の Jev1 で，プロジェクトの募集要項とエンジニアのスキルシートの組み合わせ（以下，ペア）がどれだけ合うかを採点しました．人手...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:8d90b7320bcd1c8aba9e</id>
-    <title>結局、Looped Transformerってなんや？</title>
-    <link rel="alternate" href="https://qiita.com/sakai1250/items/8d90b7320bcd1c8aba9e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-10-04T21:59:23+09:00</updated>
-    <summary type="html">Likes: 31&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/sakai1250&quot;&gt;sakai1250&lt;/a&gt;&lt;br/&gt;Published: 2026-10-04T21:59:22+09:00&lt;br/&gt;Updated: 2026-10-04T21:59:23+09:00&lt;br/&gt;何かと最近見かける Looped Transformer。
-仕組み自体はかなり単純です。しかし、論文を追ってみると「同じTransformerを何回も使う」だけでは終わりません。
-少なくとも僕は、名前だけ見て
-
-Transformerの同じ層を何回か通すやつでしょ
-
-くらい...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:5651b6499ca494ae9145</id>
@@ -1226,6 +1205,14 @@ Whyを問うているつもりでいつの間にか、具体的なことを考�
     <link rel="alternate" href="https://qiita.com/songchong/items/873b4f14d26296176cfd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
     <updated>2026-10-06T04:05:52+09:00</updated>
     <summary type="html">Likes: 25&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/songchong&quot;&gt;songchong&lt;/a&gt;&lt;br/&gt;Published: 2026-10-06T04:05:52+09:00&lt;br/&gt;Updated: 2026-10-06T04:05:52+09:00&lt;br/&gt;Claude Code や Codex などの AI エージェントに、API キーを使う作業を頼みたいことがあります。そのとき、利用者は鍵をどう渡せばよいのでしょうか。対話文に貼る、.env に書いて読ませる、.zshrc の環境変数にしておく……。渡し方によって、鍵に起...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:f7008d39dd35e30da5b6</id>
+    <title>初めての開発業務で意識しておいた方が良いこと10選</title>
+    <link rel="alternate" href="https://qiita.com/bisketoriba/items/f7008d39dd35e30da5b6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-04T07:03:52+09:00</updated>
+    <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/bisketoriba&quot;&gt;bisketoriba&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T07:03:52+09:00&lt;br/&gt;Updated: 2026-12-04T07:03:52+09:00&lt;br/&gt;はじめに
+今回は「はじめてのアドベントカレンダー」ということで、これから初めて開発業務を経験する方や最近業務を始めたばかりの方に向けて記事を書こうと思います。自分はこれまでアルバイトや業務委託を含めると2年近くインターンをやってきているのですが、その中で「〜の時は〜した...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:fb0cbb6fc14633c1de62</id>
@@ -1585,6 +1572,17 @@ Claude CodeやCursorなどのコーディングエージェントに実装を任
 従来の仕様書(Excel方眼紙、PowerPoin...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:d7ea5c8479a2f7b9672a</id>
+    <title>自由参加の社内勉強会で「Git・CI/CD・MCPがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜</title>
+    <link rel="alternate" href="https://qiita.com/KoheiYamashita1/items/d7ea5c8479a2f7b9672a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-05T07:09:04+09:00</updated>
+    <summary type="html">Likes: 20&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KoheiYamashita1&quot;&gt;KoheiYamashita1&lt;/a&gt;&lt;br/&gt;Published: 2026-12-05T07:09:04+09:00&lt;br/&gt;Updated: 2026-12-05T07:09:04+09:00&lt;br/&gt;免責事項: 本記事において表明される意見は投稿者本人の個人的意見であり、所属組織の公式見解ではありません。
+
+自由参加の社内勉強会で「Gitがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜
+
+はじめに：自由参加の...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:6d8247684826c5e086a3</id>
     <title>AIチャット画面を自作したので、ついでにAPIとクライアント/サーバ方式を理解する</title>
     <link rel="alternate" href="https://qiita.com/hoshi_yama/items/6d8247684826c5e086a3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1835,14 +1833,6 @@ Railsでバッチ処理を書くときは、ジョブキューにSidekiq、ブ�
 今年は AI が一気に広がり、そして進化した年でした。とくにエンジニアの仕事の仕方は大きく変わりました。もうコードはほとんど書いていないという方も多いと思いますし、レビューも徐々に...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:f7008d39dd35e30da5b6</id>
-    <title>初めての開発業務で意識しておいた方が良いこと10選</title>
-    <link rel="alternate" href="https://qiita.com/bisketoriba/items/f7008d39dd35e30da5b6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-04T07:03:52+09:00</updated>
-    <summary type="html">Likes: 18&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/bisketoriba&quot;&gt;bisketoriba&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T07:03:52+09:00&lt;br/&gt;Updated: 2026-12-04T07:03:52+09:00&lt;br/&gt;はじめに
-今回は「はじめてのアドベントカレンダー」ということで、これから初めて開発業務を経験する方や最近業務を始めたばかりの方に向けて記事を書こうと思います。自分はこれまでアルバイトや業務委託を含めると2年近くインターンをやってきているのですが、その中で「〜の時は〜した...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:5a0ba79667924eb03f17</id>
     <title>StackChanに𝕏のDMが届いたことを教えてもらいたい！</title>
     <link rel="alternate" href="https://qiita.com/Kaitou/items/5a0ba79667924eb03f17?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -2012,6 +2002,14 @@ IT未経験でエンジニアになった私は、配属後の勉強期間中、
 
 はじめに
 2026-10-21 に PHP の修正版 8.2.35 / 8.3.36 / 8.4.27 ...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:7427185a60e23b3e7ea6</id>
+    <title>仕様駆動開発の抜け穴だったデザインを、「デザインハーネス」で埋める</title>
+    <link rel="alternate" href="https://qiita.com/arrra/items/7427185a60e23b3e7ea6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-05T07:08:43+09:00</updated>
+    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/arrra&quot;&gt;arrra&lt;/a&gt;&lt;br/&gt;Published: 2026-12-05T07:08:43+09:00&lt;br/&gt;Updated: 2026-12-05T07:08:43+09:00&lt;br/&gt;はじめに
+私は普段 UI/UX デザイナーとして働いています。最近は仕様駆動開発で、企画から実装までを AI と進めることが増えました。ただ、回していて気づいたのは、デザインの工程だけがどこにもないことでした。この記事は、その穴を「デザインハーネス」という考え方とスキルで...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:2735412b6d45f6bee2c6</id>
