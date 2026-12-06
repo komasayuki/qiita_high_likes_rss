@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://komasayuki.github.io/qiita_high_likes_rss/feed.xml</id>
   <title>Qiita 人気記事 filtered</title>
-  <updated>2026-12-06T08:58:10+09:00</updated>
+  <updated>2026-12-06T16:42:46+09:00</updated>
   <link rel="self" href="https://komasayuki.github.io/qiita_high_likes_rss/feed.xml"/>
   <link rel="alternate" href="https://komasayuki.github.io/qiita_high_likes_rss/index.html"/>
   <subtitle>Qiita popular items filtered by likes threshold</subtitle>
@@ -107,7 +107,7 @@ P...</summary>
     <title>そろそろ Active Directory は終わりにしようか</title>
     <link rel="alternate" href="https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
     <updated>2026-12-04T17:35:58+09:00</updated>
-    <summary type="html">Likes: 132&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/murasamelabo&quot;&gt;murasamelabo&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T17:35:58+09:00&lt;br/&gt;Updated: 2026-12-04T17:35:58+09:00&lt;br/&gt;※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。
+    <summary type="html">Likes: 133&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/murasamelabo&quot;&gt;murasamelabo&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T17:35:58+09:00&lt;br/&gt;Updated: 2026-12-04T17:35:58+09:00&lt;br/&gt;※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。
 
 TL;DR
 Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「Ho...</summary>
@@ -1130,6 +1130,14 @@ RDS暗号化、WAF、GuardDutyなどの名前は知っているが、何を防�
 今時AIの方が面白くて役に立つ正しい文章を書くし、私が文章を書くこと...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:f7008d39dd35e30da5b6</id>
+    <title>初めての開発業務で意識しておいた方が良いこと10選</title>
+    <link rel="alternate" href="https://qiita.com/bisketoriba/items/f7008d39dd35e30da5b6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-04T07:03:52+09:00</updated>
+    <summary type="html">Likes: 25&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/bisketoriba&quot;&gt;bisketoriba&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T07:03:52+09:00&lt;br/&gt;Updated: 2026-12-04T07:03:52+09:00&lt;br/&gt;はじめに
+今回は「はじめてのアドベントカレンダー」ということで、これから初めて開発業務を経験する方や最近業務を始めたばかりの方に向けて記事を書こうと思います。自分はこれまでアルバイトや業務委託を含めると2年近くインターンをやってきているのですが、その中で「〜の時は〜した...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:fe06fe3d29959baf4480</id>
     <title>Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる</title>
     <link rel="alternate" href="https://qiita.com/Takashi_Masumori/items/fe06fe3d29959baf4480?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1207,12 +1215,14 @@ Whyを問うているつもりでいつの間にか、具体的なことを考�
     <summary type="html">Likes: 25&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/songchong&quot;&gt;songchong&lt;/a&gt;&lt;br/&gt;Published: 2026-10-06T04:05:52+09:00&lt;br/&gt;Updated: 2026-10-06T04:05:52+09:00&lt;br/&gt;Claude Code や Codex などの AI エージェントに、API キーを使う作業を頼みたいことがあります。そのとき、利用者は鍵をどう渡せばよいのでしょうか。対話文に貼る、.env に書いて読ませる、.zshrc の環境変数にしておく……。渡し方によって、鍵に起...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:f7008d39dd35e30da5b6</id>
-    <title>初めての開発業務で意識しておいた方が良いこと10選</title>
-    <link rel="alternate" href="https://qiita.com/bisketoriba/items/f7008d39dd35e30da5b6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-04T07:03:52+09:00</updated>
-    <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/bisketoriba&quot;&gt;bisketoriba&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T07:03:52+09:00&lt;br/&gt;Updated: 2026-12-04T07:03:52+09:00&lt;br/&gt;はじめに
-今回は「はじめてのアドベントカレンダー」ということで、これから初めて開発業務を経験する方や最近業務を始めたばかりの方に向けて記事を書こうと思います。自分はこれまでアルバイトや業務委託を含めると2年近くインターンをやってきているのですが、その中で「〜の時は〜した...</summary>
+    <id>tag:qiita.com,2026:8072ab2500b0eef8d3d9</id>
+    <title>Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件</title>
+    <link rel="alternate" href="https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-06T16:42:46+09:00</updated>
+    <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yuyanz&quot;&gt;yuyanz&lt;/a&gt;&lt;br/&gt;Published: 2026-12-06T16:42:46+09:00&lt;br/&gt;Updated: 2026-12-06T16:42:46+09:00&lt;br/&gt;はじめに
+最近、Microsoft CopilotにHTMLを作ってもらうことにハマっています。
+調べものをした結果や、何かを比較した結果など、とりあえずHTMLにしてもらうと、結構見やすいんですよね。
+で、最近は見やすくしてもらうだけでなく、HTMLにちょっとした機能を...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:fb0cbb6fc14633c1de62</id>
@@ -1448,6 +1458,17 @@ Claude Codeには、permissions.deny で .env を読ませない設定があり�
 手...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:d7ea5c8479a2f7b9672a</id>
+    <title>自由参加の社内勉強会で「Git・CI/CD・MCPがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜</title>
+    <link rel="alternate" href="https://qiita.com/KoheiYamashita1/items/d7ea5c8479a2f7b9672a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-05T07:09:04+09:00</updated>
+    <summary type="html">Likes: 21&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KoheiYamashita1&quot;&gt;KoheiYamashita1&lt;/a&gt;&lt;br/&gt;Published: 2026-12-05T07:09:04+09:00&lt;br/&gt;Updated: 2026-12-05T07:09:04+09:00&lt;br/&gt;免責事項: 本記事において表明される意見は投稿者本人の個人的意見であり、所属組織の公式見解ではありません。
+
+自由参加の社内勉強会で「Gitがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜
+
+はじめに：自由参加の...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:b80852540accee1131cc</id>
     <title>決めの問題に直面したとき、エンジニアが準備すべきこと</title>
     <link rel="alternate" href="https://qiita.com/anyaoban/items/b80852540accee1131cc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1570,17 +1591,6 @@ APEXlang...</summary>
     <summary type="html">Likes: 21&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kodai_kitahara&quot;&gt;kodai_kitahara&lt;/a&gt;&lt;br/&gt;Published: 2026-10-26T12:44:28+09:00&lt;br/&gt;Updated: 2026-10-26T12:44:29+09:00&lt;br/&gt;はじめに
 Claude CodeやCursorなどのコーディングエージェントに実装を任せる場面が増えてきました。エージェントの出力品質は、モデルの性能以上に入力されるコンテキストの質、つまり仕様書の書き方に左右されます。
 従来の仕様書(Excel方眼紙、PowerPoin...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:d7ea5c8479a2f7b9672a</id>
-    <title>自由参加の社内勉強会で「Git・CI/CD・MCPがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜</title>
-    <link rel="alternate" href="https://qiita.com/KoheiYamashita1/items/d7ea5c8479a2f7b9672a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-05T07:09:04+09:00</updated>
-    <summary type="html">Likes: 20&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KoheiYamashita1&quot;&gt;KoheiYamashita1&lt;/a&gt;&lt;br/&gt;Published: 2026-12-05T07:09:04+09:00&lt;br/&gt;Updated: 2026-12-05T07:09:04+09:00&lt;br/&gt;免責事項: 本記事において表明される意見は投稿者本人の個人的意見であり、所属組織の公式見解ではありません。
-
-自由参加の社内勉強会で「Gitがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜
-
-はじめに：自由参加の...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:6d8247684826c5e086a3</id>
@@ -2074,13 +2084,5 @@ Reactの公式ドキュメントにはHTML要素が載...</summary>
     <updated>2026-11-10T01:24:42+09:00</updated>
     <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/figueiredoluiz&quot;&gt;figueiredoluiz&lt;/a&gt;&lt;br/&gt;Published: 2026-11-10T01:24:42+09:00&lt;br/&gt;Updated: 2026-11-10T01:24:42+09:00&lt;br/&gt;はじめに
 テストの重複を検出する静的解析ツールを、2つひとりでメンテナンスしている。Vitest向けの vitest-dedup と、Cucumber/Gherkin向けの cuke-dedup だ。どちらもRustで書かれていて、npmとGitHub Actionで配布...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:ac9779bb8e8838b546b9</id>
-    <title>compact の使い方、間違えるとトークン代 2.75 倍？ Claude Code で測ってわかった 5 つの結論【2026年版】</title>
-    <link rel="alternate" href="https://qiita.com/songchong/items/ac9779bb8e8838b546b9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-03T09:36:22+09:00</updated>
-    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/songchong&quot;&gt;songchong&lt;/a&gt;&lt;br/&gt;Published: 2026-11-02T04:05:20+09:00&lt;br/&gt;Updated: 2026-11-03T09:36:22+09:00&lt;br/&gt;AI エージェントのトークン代を節約するには、どうすればよいでしょうか。
-1 つの方法は、プロンプトキャッシュを上手に使うことです。プロンプトキャッシュは、前の問い合わせと先頭が同じ部分を提供元のサーバーに保存しておき、次から安く読む仕組みです。Claude Sonnet ...</summary>
   </entry>
 </feed>
