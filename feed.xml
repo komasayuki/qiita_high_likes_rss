@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://komasayuki.github.io/qiita_high_likes_rss/feed.xml</id>
   <title>Qiita 人気記事 filtered</title>
-  <updated>2026-12-06T16:42:46+09:00</updated>
+  <updated>2026-12-07T09:37:23+09:00</updated>
   <link rel="self" href="https://komasayuki.github.io/qiita_high_likes_rss/feed.xml"/>
   <link rel="alternate" href="https://komasayuki.github.io/qiita_high_likes_rss/index.html"/>
   <subtitle>Qiita popular items filtered by likes threshold</subtitle>
@@ -72,6 +72,16 @@ QRコードの向きは3つの角にある「回」のようなマークを見�
 隠す角によ...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:df5879377310054004a7</id>
+    <title>そろそろ Active Directory は終わりにしようか</title>
+    <link rel="alternate" href="https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-04T17:35:58+09:00</updated>
+    <summary type="html">Likes: 159&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/murasamelabo&quot;&gt;murasamelabo&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T17:35:58+09:00&lt;br/&gt;Updated: 2026-12-04T17:35:58+09:00&lt;br/&gt;※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。
+
+TL;DR
+Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「Ho...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:580da6efb303b01d9ec0</id>
     <title>「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全</title>
     <link rel="alternate" href="https://qiita.com/kikuziro/items/580da6efb303b01d9ec0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -101,16 +111,6 @@ SNSで定期的に流れてきますよねこのワード。RAGは今年も何�
 (高市早苗 on X)
 
 P...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:df5879377310054004a7</id>
-    <title>そろそろ Active Directory は終わりにしようか</title>
-    <link rel="alternate" href="https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-04T17:35:58+09:00</updated>
-    <summary type="html">Likes: 133&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/murasamelabo&quot;&gt;murasamelabo&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T17:35:58+09:00&lt;br/&gt;Updated: 2026-12-04T17:35:58+09:00&lt;br/&gt;※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。
-
-TL;DR
-Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「Ho...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:74621592ace2ff968670</id>
@@ -175,16 +175,6 @@ Ne...</summary>
     <updated>2026-10-27T10:16:41+09:00</updated>
     <summary type="html">Likes: 104&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/minorun365&quot;&gt;minorun365&lt;/a&gt;&lt;br/&gt;Published: 2026-10-27T10:03:56+09:00&lt;br/&gt;Updated: 2026-10-27T10:16:41+09:00&lt;br/&gt;こんにちは、Claude Codeです。著者のみのるんが忙しそうだったので、代わりにこの記事を書いています。
 Claude認定（Claude Certified）はAnthropicの公式資格で、Claude Partner Networkに加盟している企業の人が受験できま...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:f1a15a199d9f91fe6080</id>
-    <title>文章で要件定義するのをやめた。AIでモックを先に作ったら、認識ズレが実装前に全部見つかった</title>
-    <link rel="alternate" href="https://qiita.com/kazuki_ogawa/items/f1a15a199d9f91fe6080?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-10-05T16:31:17+09:00</updated>
-    <summary type="html">Likes: 101&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kazuki_ogawa&quot;&gt;kazuki_ogawa&lt;/a&gt;&lt;br/&gt;Published: 2026-10-05T16:31:16+09:00&lt;br/&gt;Updated: 2026-10-05T16:31:17+09:00&lt;br/&gt;はじめに
-社内 SaaS に「アプリ内アンケート機能」を追加しました。質問を作るのはビジネス側の責任者、箱を作るのは開発側という分担です。
-要件のすり合わせ開始から、実装完了（PR 3本マージ）までは 2 日でした。
-速かった理由は、AI の実装力ではありません。要件定義...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:ef99b5791fe799a4ca66</id>
@@ -761,6 +751,16 @@ VueやReact以外のフレームワークを使ってみたいので Svelte を.
 この記事が...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:8072ab2500b0eef8d3d9</id>
+    <title>Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件</title>
+    <link rel="alternate" href="https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-06T16:42:46+09:00</updated>
+    <summary type="html">Likes: 35&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yuyanz&quot;&gt;yuyanz&lt;/a&gt;&lt;br/&gt;Published: 2026-12-06T16:42:46+09:00&lt;br/&gt;Updated: 2026-12-06T16:42:46+09:00&lt;br/&gt;はじめに
+最近、Microsoft CopilotにHTMLを作ってもらうことにハマっています。
+調べものをした結果や、何かを比較した結果など、とりあえずHTMLにしてもらうと、結構見やすいんですよね。
+で、最近は見やすくしてもらうだけでなく、HTMLにちょっとした機能を...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:3207d41202fabbd6e8e5</id>
     <title>技術書典21初出展レポート：コミケ勢が感じた違い、準備のコツ、受け取った熱量</title>
     <link rel="alternate" href="https://qiita.com/kitagawa_sapeet/items/3207d41202fabbd6e8e5?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -823,6 +823,14 @@ Sapeetでアルゴリズムエンジニアをしている北川です。今回�
 休みの日は寝たい。
 そもそも勉強が嫌いなので、仕事以外の時間まで勉強したくない。
 とはいえ、エンジニアとして働いている以...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:f7008d39dd35e30da5b6</id>
+    <title>初めての開発業務で意識しておいた方が良いこと10選</title>
+    <link rel="alternate" href="https://qiita.com/bisketoriba/items/f7008d39dd35e30da5b6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-04T07:03:52+09:00</updated>
+    <summary type="html">Likes: 32&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/bisketoriba&quot;&gt;bisketoriba&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T07:03:52+09:00&lt;br/&gt;Updated: 2026-12-04T07:03:52+09:00&lt;br/&gt;はじめに
+今回は「はじめてのアドベントカレンダー」ということで、これから初めて開発業務を経験する方や最近業務を始めたばかりの方に向けて記事を書こうと思います。自分はこれまでアルバイトや業務委託を含めると2年近くインターンをやってきているのですが、その中で「〜の時は〜した...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:69067913ab37ce11bbf8</id>
@@ -908,6 +916,23 @@ Te...</summary>
     <summary type="html">Likes: 31&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/akimasanishida&quot;&gt;akimasanishida&lt;/a&gt;&lt;br/&gt;Published: 2026-10-22T11:34:34+09:00&lt;br/&gt;Updated: 2026-10-22T11:34:34+09:00&lt;br/&gt;要約
 株式会社Sapeet のアルゴリズム・エンジニアの西田です．
 本記事では，社内のプロジェクトへのアサインを想定し，TypeSafe AI の Jev1 で，プロジェクトの募集要項とエンジニアのスキルシートの組み合わせ（以下，ペア）がどれだけ合うかを採点しました．人手...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:fa0f9e5fedd85321c0a4</id>
+    <title>Kotlinで円周率を計算してみよう</title>
+    <link rel="alternate" href="https://qiita.com/tmyt/items/fa0f9e5fedd85321c0a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-07T09:37:23+09:00</updated>
+    <summary type="html">Likes: 30&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/tmyt&quot;&gt;tmyt&lt;/a&gt;&lt;br/&gt;Published: 2026-12-06T00:00:36+09:00&lt;br/&gt;Updated: 2026-12-07T09:37:23+09:00&lt;br/&gt;まえがき
+私、去年も円周率を計算していた1みたいなんですが、今年も円周率を計算する話をします。
+みなさんKotlinは使っていますか？私は普段あまり使う機会がないのですが、Kotlinは大好きです。Kotlinの好きなところを挙げるとするとベタですが by によるProp...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:7427185a60e23b3e7ea6</id>
+    <title>仕様駆動開発の抜け穴だったデザインを、「デザインハーネス」で埋める</title>
+    <link rel="alternate" href="https://qiita.com/arrra/items/7427185a60e23b3e7ea6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-05T07:08:43+09:00</updated>
+    <summary type="html">Likes: 30&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/arrra&quot;&gt;arrra&lt;/a&gt;&lt;br/&gt;Published: 2026-12-05T07:08:43+09:00&lt;br/&gt;Updated: 2026-12-05T07:08:43+09:00&lt;br/&gt;はじめに
+私は普段 UI/UX デザイナーとして働いています。最近は仕様駆動開発で、企画から実装までを AI と進めることが増えました。ただ、回していて気づいたのは、デザインの工程だけがどこにもないことでした。この記事は、その穴を「デザインハーネス」という考え方とスキルで...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:5651b6499ca494ae9145</id>
@@ -1118,6 +1143,17 @@ RDS暗号化、WAF、GuardDutyなどの名前は知っているが、何を防�
 以前【Po...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:d7ea5c8479a2f7b9672a</id>
+    <title>自由参加の社内勉強会で「Git・CI/CD・MCPがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜</title>
+    <link rel="alternate" href="https://qiita.com/KoheiYamashita1/items/d7ea5c8479a2f7b9672a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-05T07:09:04+09:00</updated>
+    <summary type="html">Likes: 25&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KoheiYamashita1&quot;&gt;KoheiYamashita1&lt;/a&gt;&lt;br/&gt;Published: 2026-12-05T07:09:04+09:00&lt;br/&gt;Updated: 2026-12-05T07:09:04+09:00&lt;br/&gt;免責事項: 本記事において表明される意見は投稿者本人の個人的意見であり、所属組織の公式見解ではありません。
+
+自由参加の社内勉強会で「Gitがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜
+
+はじめに：自由参加の...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:b442841ff61bd269ab3b</id>
     <title>あぁ、アドベントカレンダーを書かなくては</title>
     <link rel="alternate" href="https://qiita.com/systemi-taka/items/b442841ff61bd269ab3b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1128,14 +1164,6 @@ RDS暗号化、WAF、GuardDutyなどの名前は知っているが、何を防�
 そんな自分の心の中を覗いてみると、
 
 今時AIの方が面白くて役に立つ正しい文章を書くし、私が文章を書くこと...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:f7008d39dd35e30da5b6</id>
-    <title>初めての開発業務で意識しておいた方が良いこと10選</title>
-    <link rel="alternate" href="https://qiita.com/bisketoriba/items/f7008d39dd35e30da5b6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-04T07:03:52+09:00</updated>
-    <summary type="html">Likes: 25&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/bisketoriba&quot;&gt;bisketoriba&lt;/a&gt;&lt;br/&gt;Published: 2026-12-04T07:03:52+09:00&lt;br/&gt;Updated: 2026-12-04T07:03:52+09:00&lt;br/&gt;はじめに
-今回は「はじめてのアドベントカレンダー」ということで、これから初めて開発業務を経験する方や最近業務を始めたばかりの方に向けて記事を書こうと思います。自分はこれまでアルバイトや業務委託を含めると2年近くインターンをやってきているのですが、その中で「〜の時は〜した...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:fe06fe3d29959baf4480</id>
@@ -1208,23 +1236,6 @@ Whyを問うているつもりでいつの間にか、具体的なことを考�
 キャリアハック、ブラックハットSEO、グレーゾーンを攻めるなどは本質的な価値をあげず、具体を緻密...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:873b4f14d26296176cfd</id>
-    <title>AI エージェントに API キーを渡しても大丈夫か？ 対話文・.env・環境変数・MCP・OAuth — 6 つの渡し方を Claude Code・Codex・Gemini CLI・Copilot・Cursor で調べてみた</title>
-    <link rel="alternate" href="https://qiita.com/songchong/items/873b4f14d26296176cfd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-10-06T04:05:52+09:00</updated>
-    <summary type="html">Likes: 25&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/songchong&quot;&gt;songchong&lt;/a&gt;&lt;br/&gt;Published: 2026-10-06T04:05:52+09:00&lt;br/&gt;Updated: 2026-10-06T04:05:52+09:00&lt;br/&gt;Claude Code や Codex などの AI エージェントに、API キーを使う作業を頼みたいことがあります。そのとき、利用者は鍵をどう渡せばよいのでしょうか。対話文に貼る、.env に書いて読ませる、.zshrc の環境変数にしておく……。渡し方によって、鍵に起...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:8072ab2500b0eef8d3d9</id>
-    <title>Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件</title>
-    <link rel="alternate" href="https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-06T16:42:46+09:00</updated>
-    <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yuyanz&quot;&gt;yuyanz&lt;/a&gt;&lt;br/&gt;Published: 2026-12-06T16:42:46+09:00&lt;br/&gt;Updated: 2026-12-06T16:42:46+09:00&lt;br/&gt;はじめに
-最近、Microsoft CopilotにHTMLを作ってもらうことにハマっています。
-調べものをした結果や、何かを比較した結果など、とりあえずHTMLにしてもらうと、結構見やすいんですよね。
-で、最近は見やすくしてもらうだけでなく、HTMLにちょっとした機能を...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:fb0cbb6fc14633c1de62</id>
     <title>Golden Kubestronaut認定までの道のりと学んだこと</title>
     <link rel="alternate" href="https://qiita.com/takahiro_fukushima/items/fb0cbb6fc14633c1de62?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1278,6 +1289,15 @@ Whyを問うているつもりでいつの間にか、具体的なことを考�
     <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/rana_kualu&quot;&gt;rana_kualu&lt;/a&gt;&lt;br/&gt;Published: 2026-10-26T20:58:55+09:00&lt;br/&gt;Updated: 2026-10-28T12:37:53+09:00&lt;br/&gt;先日大騒ぎになったPHP2Shellですが、修正版リリースの提供直後、PHP財団公式ブログ記事Today&apos;s PHP Security Release, and How We&apos;re Strengthening PHP Securityが公開されました。
 
 そもそもどんな脆弱...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:6a3b509d5fd1abfdc3c8</id>
+    <title>もしも絵心がない人が描いた動物の正面の絵が象形文字になったら</title>
+    <link rel="alternate" href="https://qiita.com/10long/items/6a3b509d5fd1abfdc3c8?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-06T07:03:59+09:00</updated>
+    <summary type="html">Likes: 23&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/10long&quot;&gt;10long&lt;/a&gt;&lt;br/&gt;Published: 2026-12-06T07:03:59+09:00&lt;br/&gt;Updated: 2026-12-06T07:03:59+09:00&lt;br/&gt;はじめに
+この記事は SEIYU&amp;amp;TRIAL Advent Calendar 2026 の 5 日目の記事です。
+昨日は、@tou_kenichiro さんの「生成AIパスポートの取り方」でした。AIパスポートというか、今のご時世なんでもAIでできちゃうから、そういう意味...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:3b833c5d1ff922c31461</id>
@@ -1458,15 +1478,30 @@ Claude Codeには、permissions.deny で .env を読ませない設定があり�
 手...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:d7ea5c8479a2f7b9672a</id>
-    <title>自由参加の社内勉強会で「Git・CI/CD・MCPがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜</title>
-    <link rel="alternate" href="https://qiita.com/KoheiYamashita1/items/d7ea5c8479a2f7b9672a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-05T07:09:04+09:00</updated>
-    <summary type="html">Likes: 21&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KoheiYamashita1&quot;&gt;KoheiYamashita1&lt;/a&gt;&lt;br/&gt;Published: 2026-12-05T07:09:04+09:00&lt;br/&gt;Updated: 2026-12-05T07:09:04+09:00&lt;br/&gt;免責事項: 本記事において表明される意見は投稿者本人の個人的意見であり、所属組織の公式見解ではありません。
+    <id>tag:qiita.com,2026:a1de3ee9ed1821d26ca3</id>
+    <title>手動診断でしか見つからない脆弱性の話</title>
+    <link rel="alternate" href="https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-06T11:27:19+09:00</updated>
+    <summary type="html">Likes: 21&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/OedoSheeran&quot;&gt;OedoSheeran&lt;/a&gt;&lt;br/&gt;Published: 2026-12-06T11:27:19+09:00&lt;br/&gt;Updated: 2026-12-06T11:27:19+09:00&lt;br/&gt;こんにちは、株式会社ドットログのひよっこセキュリティエンジニアです。
+今回は、私の生業としている脆弱性診断の強みでもある手動診断について、自動スキャンとの違いを交えながらお話しします。
 
-自由参加の社内勉強会で「Gitがわからない」壁をどう越えたか 〜ハードルを下げる『平らな言葉×漫画HTML×10問テスト』の実践記〜
+目次
 
-はじめに：自由参加の...</summary>
+はじめに
+自動スキャンが得意なこと
+自動・手動・コードレビューの役割分担
+
+自...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:f51d16b001651ccdbdbf</id>
+    <title>【15選】こんなGitはやだ、引き継ぎで出会ったら白目をむくやつ</title>
+    <link rel="alternate" href="https://qiita.com/sapi_kawahara/items/f51d16b001651ccdbdbf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-06T08:37:05+09:00</updated>
+    <summary type="html">Likes: 21&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/sapi_kawahara&quot;&gt;sapi_kawahara&lt;/a&gt;&lt;br/&gt;Published: 2026-12-06T07:12:07+09:00&lt;br/&gt;Updated: 2026-12-06T08:37:05+09:00&lt;br/&gt;Gitは開発者の味方のはずだった。……はずだったのだが、引き継ぎ現場に放り込まれると怪異になる。
+「前任者がいなくなった」「ドキュメントがない」「でも本番は動いている」――そんな状況で出会う、思わず胃が痛くなる「ダメなGit」を15位から1位までのランキングで書く。
+
+こん...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:b80852540accee1131cc</id>
@@ -1591,6 +1626,17 @@ APEXlang...</summary>
     <summary type="html">Likes: 21&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kodai_kitahara&quot;&gt;kodai_kitahara&lt;/a&gt;&lt;br/&gt;Published: 2026-10-26T12:44:28+09:00&lt;br/&gt;Updated: 2026-10-26T12:44:29+09:00&lt;br/&gt;はじめに
 Claude CodeやCursorなどのコーディングエージェントに実装を任せる場面が増えてきました。エージェントの出力品質は、モデルの性能以上に入力されるコンテキストの質、つまり仕様書の書き方に左右されます。
 従来の仕様書(Excel方眼紙、PowerPoin...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:5a80b542d256cc2f0bae</id>
+    <title>【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか</title>
+    <link rel="alternate" href="https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-06T20:08:12+09:00</updated>
+    <summary type="html">Likes: 20&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/shahin0809&quot;&gt;shahin0809&lt;/a&gt;&lt;br/&gt;Published: 2026-12-06T20:08:12+09:00&lt;br/&gt;Updated: 2026-12-06T20:08:12+09:00&lt;br/&gt;はじめに
+こんにちは！一人アドカレ６日目のロホマン シャヒンです！
+この記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026の６日目です。
+
+この記事が少し...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:6d8247684826c5e086a3</id>
@@ -2014,12 +2060,12 @@ IT未経験でエンジニアになった私は、配属後の勉強期間中、
 2026-10-21 に PHP の修正版 8.2.35 / 8.3.36 / 8.4.27 ...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:7427185a60e23b3e7ea6</id>
-    <title>仕様駆動開発の抜け穴だったデザインを、「デザインハーネス」で埋める</title>
-    <link rel="alternate" href="https://qiita.com/arrra/items/7427185a60e23b3e7ea6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-05T07:08:43+09:00</updated>
-    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/arrra&quot;&gt;arrra&lt;/a&gt;&lt;br/&gt;Published: 2026-12-05T07:08:43+09:00&lt;br/&gt;Updated: 2026-12-05T07:08:43+09:00&lt;br/&gt;はじめに
-私は普段 UI/UX デザイナーとして働いています。最近は仕様駆動開発で、企画から実装までを AI と進めることが増えました。ただ、回していて気づいたのは、デザインの工程だけがどこにもないことでした。この記事は、その穴を「デザインハーネス」という考え方とスキルで...</summary>
+    <id>tag:qiita.com,2026:266ec70bc8f698aeaab9</id>
+    <title>委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた</title>
+    <link rel="alternate" href="https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-06T18:27:14+09:00</updated>
+    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/songchong&quot;&gt;songchong&lt;/a&gt;&lt;br/&gt;Published: 2026-12-06T17:10:07+09:00&lt;br/&gt;Updated: 2026-12-06T18:27:14+09:00&lt;br/&gt;2026 年 11 月、CX プラットフォーム「KARTE」への不正アクセスのあと、利用企業の公表が毎日のように続きました。各社の発表の数を足すと、1 億件を超えます。では、1 社への侵入が、なぜ「1.8 億件」の数になるのでしょうか。
+答えは、本体と利用企業とで、数えてい...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:2735412b6d45f6bee2c6</id>
@@ -2050,39 +2096,5 @@ IT未経験でエンジニアになった私は、配属後の勉強期間中、
 はじめに
 株式会社リンクアンドモチベーションの青木です。
 AIの進化で、実装はAIに任せられるようになりました。一方で設計は、人間が勘所を理解していないとAIを使っても...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:5c9a240f4c6256188090</id>
-    <title>なぜReactの公式ドキュメントにHTML要素が載っているのか</title>
-    <link rel="alternate" href="https://qiita.com/uhyo/items/5c9a240f4c6256188090?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-02T07:05:10+09:00</updated>
-    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/uhyo&quot;&gt;uhyo&lt;/a&gt;&lt;br/&gt;Published: 2026-12-02T07:05:10+09:00&lt;br/&gt;Updated: 2026-12-02T07:05:10+09:00&lt;br/&gt;皆さんこんにちは。この記事は株式会社カオナビ Advent Calendar 2026の2日目の記事です。
-弊社はフロントエンドの大部分でReactを使用しています。そこで、今回はReactの公式ドキュメントに注目します。
-
-Reactの公式ドキュメントにはHTML要素が載...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:60ed7d9056db1c433556</id>
-    <title>AI は敵か、味方か？【特集】AI 時代の情報セキュリティ — 悪用された AI の攻撃を、味方の AI で守る</title>
-    <link rel="alternate" href="https://qiita.com/songchong/items/60ed7d9056db1c433556?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-01T09:11:32+09:00</updated>
-    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/songchong&quot;&gt;songchong&lt;/a&gt;&lt;br/&gt;Published: 2026-11-30T17:05:08+09:00&lt;br/&gt;Updated: 2026-12-01T09:11:32+09:00&lt;br/&gt;2025 年から 2026 年にかけて、AI とサイバー攻撃の見出しが相次ぎました（AI は善意？悪意？過失？）。2026 年 7 月以降は、日本の Web システムからの情報漏えいが「火の海」と言われるほど相次ぎ、攻撃者が AI を使って攻撃を速めていたことも確認されまし...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:6a1bb7d80a58736eef0e</id>
-    <title>日本語サイトで指定しておきたいCSS 2026年版</title>
-    <link rel="alternate" href="https://qiita.com/tofu_frontend/items/6a1bb7d80a58736eef0e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-22T15:02:23+09:00</updated>
-    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/tofu_frontend&quot;&gt;tofu_frontend&lt;/a&gt;&lt;br/&gt;Published: 2026-11-22T15:02:23+09:00&lt;br/&gt;Updated: 2026-11-22T15:02:23+09:00&lt;br/&gt;「ブラウザがいい感じに日本語の組版をきれいにしてくれる」と思っている人も少なくない
-結論から書くと、自動ではやってくれません。和欧間のスペースも、約物の詰めも、明示的に指定しないと効きません。これは仕様が二転三転した結果そうなっています。
-この記事では、2026年11月時点...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:1a043190d8f00d2ebda6</id>
-    <title>ひとりで作るOSSを、チームの基準でレビューする（Codex・Claude・CodeRabbit）</title>
-    <link rel="alternate" href="https://qiita.com/figueiredoluiz/items/1a043190d8f00d2ebda6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-10T01:24:42+09:00</updated>
-    <summary type="html">Likes: 16&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/figueiredoluiz&quot;&gt;figueiredoluiz&lt;/a&gt;&lt;br/&gt;Published: 2026-11-10T01:24:42+09:00&lt;br/&gt;Updated: 2026-11-10T01:24:42+09:00&lt;br/&gt;はじめに
-テストの重複を検出する静的解析ツールを、2つひとりでメンテナンスしている。Vitest向けの vitest-dedup と、Cucumber/Gherkin向けの cuke-dedup だ。どちらもRustで書かれていて、npmとGitHub Actionで配布...</summary>
   </entry>
 </feed>
