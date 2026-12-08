@@ -121,6 +121,18 @@
       "last_seen": "2026-12-03T11:20:42.522684484+00:00"
     },
     {
+      "key": "0c1c506240fec978caf0",
+      "item_id": "0c1c506240fec978caf0",
+      "title": "【AWS re:Invent 2026 まとめ】結局どれが大事？厳選50アップデート＆注目5機能を実機検証してみた",
+      "link": "https://qiita.com/KyoyaNishida/items/0c1c506240fec978caf0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nAWS re:Invent 2026が、12月4日に終わりました。\n基調講演ではAIエージェントの話題が中心で、新しいモデルやチップも発表されました。\nただ、AWSのWhat's Newを数えると、11月だけで483件の発表がありました。\nre:Invent週の...",
+      "published": "2026-12-08T14:34:13+09:00",
+      "updated": "2026-12-08T16:35:34+09:00",
+      "author_name": "KyoyaNishida",
+      "likes_count": 13,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
+    },
+    {
       "key": "0ce8587aa2702bc49747",
       "item_id": "0ce8587aa2702bc49747",
       "title": "Claude Code実装中の「この場合はどうしますか？」をなくしたくて、実装を任せきるスキルを作った",
@@ -409,6 +421,18 @@
       "last_seen": "2026-11-08T07:12:26.248338197+00:00"
     },
     {
+      "key": "1cd7553670ab9774bf9c",
+      "item_id": "1cd7553670ab9774bf9c",
+      "title": "【イライラXSS選手権】たった100文字でWebページはどこまで乗っ取れるのか？",
+      "link": "https://qiita.com/tamura__246/items/1cd7553670ab9774bf9c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "脆弱な入力欄に1行を入力して送信すると……ページがこうなります。\n\nこれが XSS（クロスサイトスクリプティング） です。\nこの記事では、100文字以内で書けて、見た目のインパクトが強いけれど無害なXSSを集め、イライラ度でランキングしつつ、最後に「なぜ危険なのか」「どう防...",
+      "published": "2026-12-08T08:04:43+09:00",
+      "updated": "2026-12-08T21:05:26+09:00",
+      "author_name": "tamura__246",
+      "likes_count": 14,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
+    },
+    {
       "key": "1cfd627bd1ba30e2dc9c",
       "item_id": "1cfd627bd1ba30e2dc9c",
       "title": "Google Workspace Studioの「スキル（Skills）」とは？作り方・使い方とフローとの違いを解説",
@@ -455,6 +479,18 @@
       "author_name": "harunatotsuka",
       "likes_count": 13,
       "last_seen": "2026-12-04T07:48:09.146434521+00:00"
+    },
+    {
+      "key": "204ce69a66be7664dc84",
+      "item_id": "204ce69a66be7664dc84",
+      "title": "Knowledge Catalog の用語集で、AI に集計の定義を伝える！【Google Cloud で業務効率化】",
+      "link": "https://qiita.com/harunatotsuka/items/204ce69a66be7664dc84?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nAI に「期限切れのタスクは何件？」と聞いたら、思っていたのと違う件数が返ってきた、ということはありませんか？\nよく見ると、いったん止めている保留のタスクまで数えていたりします。\nAI は、チームで決めている数え方までは知らないので、データから読み取れる範囲で考...",
+      "published": "2026-12-07T15:13:07+09:00",
+      "updated": "2026-12-07T15:13:08+09:00",
+      "author_name": "harunatotsuka",
+      "likes_count": 15,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "205353ed847956c45dd2",
@@ -577,6 +613,18 @@
       "last_seen": "2026-12-01T10:43:16.237307354+00:00"
     },
     {
+      "key": "25cd3edca0e01dfaa6f0",
+      "item_id": "25cd3edca0e01dfaa6f0",
+      "title": "開発環境から実行したバッチで本番DBを全消しした話",
+      "link": "https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\n本番環境などでやらかしちゃった人 Advent Calendar 2026の記事です。\n今回は、私が社会人2年目くらいのときに、とある予約サイトの移行の検証で本番DBを全消ししてしまった話をします。\n\n何が起きたのか\n\n環境の構成\n当時の環境は、Webサーバーが...",
+      "published": "2026-12-08T07:05:07+09:00",
+      "updated": "2026-12-08T07:05:07+09:00",
+      "author_name": "ishi720",
+      "likes_count": 19,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
+    },
+    {
       "key": "262c90ce64a762aa3fee",
       "item_id": "262c90ce64a762aa3fee",
       "title": "AWS マイクロクレデンシャル10種を受けて思ったこと",
@@ -635,18 +683,6 @@
       "author_name": "mountainQ",
       "likes_count": 16,
       "last_seen": "2026-12-05T17:04:06.934481378+00:00"
-    },
-    {
-      "key": "281689da5d9ee8c39540",
-      "item_id": "281689da5d9ee8c39540",
-      "title": "Autonomous AI Lakehouseのデータを Ontologyでつないで Private Agent Factoryから NL2SQL＋RAG＋Knowledge Graphしてみてみた",
-      "link": "https://qiita.com/shirok/items/281689da5d9ee8c39540?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "前回の音楽フェス運営Agent に、機材・製造Lot・Stage・Task・Documentの意味と関係を加えてみました。今回は、一つの障害から、ほかに確認すべき機材と、その対応の根拠までたどるところを試します。まず、実際に確認できた結果から見ていきます。\n\n■ Onto...",
-      "published": "2026-10-07T07:08:23+09:00",
-      "updated": "2026-10-07T08:36:17+09:00",
-      "author_name": "shirok",
-      "likes_count": 12,
-      "last_seen": "2026-10-09T16:06:55.859109186+00:00"
     },
     {
       "key": "281e0383bf23d851890d",
@@ -875,6 +911,18 @@
       "author_name": "mitsuakiejima",
       "likes_count": 25,
       "last_seen": "2026-12-04T07:48:09.146434521+00:00"
+    },
+    {
+      "key": "349848e16e13e03b92f9",
+      "item_id": "349848e16e13e03b92f9",
+      "title": "AIはなぜ「さっき言ったこと」を忘れるのか",
+      "link": "https://qiita.com/soriegedon/items/349848e16e13e03b92f9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\n社内のプロジェクトやGitHubのリポジトリを眺めていると、おなじみの README.md の隣に CLAUDE.md や AGENTS.md（実はこっちが共通標準なのですが、Claude Codeが対応したのはつい最近だったりします）といったファイルが置かれて...",
+      "published": "2026-12-07T04:28:53+09:00",
+      "updated": "2026-12-07T16:44:26+09:00",
+      "author_name": "soriegedon",
+      "likes_count": 19,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "351a939e2e1b673c2929",
@@ -1141,6 +1189,18 @@
       "last_seen": "2026-12-02T08:49:23.789203948+00:00"
     },
     {
+      "key": "3f0a961272b82b43ed24",
+      "item_id": "3f0a961272b82b43ed24",
+      "title": "シャッフルランチBotを運用して分かった、1行の要件に書かれていない6つの課題",
+      "link": "https://qiita.com/yoshitsuguH/items/3f0a961272b82b43ed24?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nこんにちは。\nSapeetのマーケティングチームでWebディレクター兼フロントエンドエンジニアをしている広渡です。\n今回は、私が社内向けに開発・運用している「シャッフルランチBot」について紹介します。\nSapeetには「シャッフルランチ」という社内交流の制度が...",
+      "published": "2026-12-08T07:10:01+09:00",
+      "updated": "2026-12-08T07:10:01+09:00",
+      "author_name": "yoshitsuguH",
+      "likes_count": 22,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
+    },
+    {
       "key": "3f3c71525d867b22c9f2",
       "item_id": "3f3c71525d867b22c9f2",
       "title": "【AWS】AWS EmulatorでCDK/Terraformのスタックはどこまで動くか【AWSEmulator】",
@@ -1187,6 +1247,18 @@
       "author_name": "songchong",
       "likes_count": 21,
       "last_seen": "2026-11-11T02:43:16.465631176+00:00"
+    },
+    {
+      "key": "4299d694903a32296018",
+      "item_id": "4299d694903a32296018",
+      "title": "徳丸本第3版発刊のお知らせ",
+      "link": "https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "このエントリーは、PHP Advent Calendar 2026 の8日目のエントリーです。7日目は @takaram さんの「【2026年最新版】UbuntuにPHPをインストールする方法」でした。\n既にご案内のとおり、徳丸本こと「体系的に学ぶ 安全なWebアプリケーシ...",
+      "published": "2026-12-08T16:13:03+09:00",
+      "updated": "2026-12-08T16:17:36+09:00",
+      "author_name": "ockeghem",
+      "likes_count": 23,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "439bda5ea9234b7d9013",
@@ -1237,6 +1309,18 @@
       "last_seen": "2026-11-29T17:41:44.437593432+00:00"
     },
     {
+      "key": "4601fcb9bdae271289b6",
+      "item_id": "4601fcb9bdae271289b6",
+      "title": "友達に「サイトが開かない」と言われたので、趣味のゲームを SLO で監視してみた",
+      "link": "https://qiita.com/yangzaiqi/items/4601fcb9bdae271289b6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "11 月 28 日の夜 10 時 23 分。友達から届いたメッセージは、二つだけでした。\n「開くのが遅い」「『このサイトにアクセスできません』って出る」\n自分で作ったブラウザゲームを、前の晩に公開したばかりでした。\n\nこの記事は SEIYU&amp;TRIAL Advent Cal...",
+      "published": "2026-12-08T07:10:05+09:00",
+      "updated": "2026-12-08T07:10:05+09:00",
+      "author_name": "yangzaiqi",
+      "likes_count": 11,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
+    },
+    {
       "key": "46b64d3f76c9a4440298",
       "item_id": "46b64d3f76c9a4440298",
       "title": "海外で話題！「VS Codeが重い」を軽くする方法。まず測って、効く順に削る（2026年11月版）",
@@ -1259,6 +1343,18 @@
       "author_name": "amu-kuroneko",
       "likes_count": 17,
       "last_seen": "2026-10-24T18:04:12.428821422+00:00"
+    },
+    {
+      "key": "4720e785840df6958d6b",
+      "item_id": "4720e785840df6958d6b",
+      "title": "【PHP】PEAR/PECL終了のお知らせ",
+      "link": "https://qiita.com/rana_kualu/items/4720e785840df6958d6b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "PHPのライブラリといえばPackagist・Composerですね。\nたくさんの野良ライブラリが公開されており、大盛況となっています。\nComposerが市民権を得る前はPHP言語用のライブラリPEAR、C言語用のライブラリPECLが使われていたのですが、様々な事情により...",
+      "published": "2026-12-07T20:31:52+09:00",
+      "updated": "2026-12-07T23:18:56+09:00",
+      "author_name": "rana_kualu",
+      "likes_count": 19,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "48094b9b40752483f5cd",
@@ -1451,6 +1547,18 @@
       "author_name": "songchong",
       "likes_count": 14,
       "last_seen": "2026-10-20T05:55:58.079552866+00:00"
+    },
+    {
+      "key": "5433e4056d8af8e45ca4",
+      "item_id": "5433e4056d8af8e45ca4",
+      "title": "年末ということで振り返りのアドベントカレンダー",
+      "link": "https://qiita.com/qiitasystemi_sm/items/5433e4056d8af8e45ca4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\n筆者はあまり外向けに記事を公開などしてこなかった人なので何を書けばいいんだろう……などと今ですら思いながら記事を執筆しています。\nそれはさておき。\nせっかく年末に書くので今年の自分の振り返りも交えながらぽちぽちしようと思います。\n\n何やってた？\n仕事ではAIに聞...",
+      "published": "2026-12-08T07:12:54+09:00",
+      "updated": "2026-12-08T07:12:54+09:00",
+      "author_name": "qiitasystemi_sm",
+      "likes_count": 13,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "54abb56d67ffe3c830d0",
@@ -2289,8 +2397,8 @@
       "published": "2026-12-07T07:10:58+09:00",
       "updated": "2026-12-07T07:10:58+09:00",
       "author_name": "HironoK",
-      "likes_count": 38,
-      "last_seen": "2026-12-08T07:35:12.115082544+00:00"
+      "likes_count": 49,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "7fac93e8a7ad6015b0b0",
@@ -2325,8 +2433,8 @@
       "published": "2026-12-06T16:42:46+09:00",
       "updated": "2026-12-06T16:42:46+09:00",
       "author_name": "yuyanz",
-      "likes_count": 62,
-      "last_seen": "2026-12-08T07:35:12.115082544+00:00"
+      "likes_count": 63,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "81ca4042e30c42ffe4a7",
@@ -2411,6 +2519,18 @@
       "author_name": "minorun365",
       "likes_count": 22,
       "last_seen": "2026-10-30T07:00:26.363218112+00:00"
+    },
+    {
+      "key": "871ad5afa199865fae98",
+      "item_id": "871ad5afa199865fae98",
+      "title": "「QA前品質」を高めて不具合削減へ～データ可視化とAI活用で築いたプロダクト×QAの協力体制",
+      "link": "https://qiita.com/Hokori/items/871ad5afa199865fae98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nゲーム開発において、「テストフェーズで多くの不具合が見つかり、修正と再テストに追われてリリース直前まで現場が疲弊する」という状況は珍しくありません。特に、新規キャラクターや装備、イベントなどの頻繁なコンテンツ追加が続くようなゲーム運用の現場では、開発の繁忙と人員...",
+      "published": "2026-12-08T07:10:16+09:00",
+      "updated": "2026-12-08T07:10:16+09:00",
+      "author_name": "Hokori",
+      "likes_count": 15,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "88d7bf6922da95f2d1c2",
@@ -2507,6 +2627,18 @@
       "author_name": "Oyu3m",
       "likes_count": 22,
       "last_seen": "2026-11-20T03:01:15.710035934+00:00"
+    },
+    {
+      "key": "8fec0c0f5488007fffea",
+      "item_id": "8fec0c0f5488007fffea",
+      "title": "ソフトウェアファクトリーをつくってわかった14の教訓(14 Lessons from Software Factory Building)",
+      "link": "https://qiita.com/uehaj/items/8fec0c0f5488007fffea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "NTTテクノクロスの上原です。\nこの記事はNTTテクノクロス Advent Calendar 2026（シリーズ2）、7日目の記事です。\n\n🟥 はじめに\n当社では社内向けのソフトウェアファクトリー「CollabFactory Forge」を開発し、評価を開始しました。開発し...",
+      "published": "2026-12-07T12:08:48+09:00",
+      "updated": "2026-12-07T13:31:59+09:00",
+      "author_name": "uehaj",
+      "likes_count": 13,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "921f361c68028c782d12",
@@ -2689,18 +2821,6 @@
       "last_seen": "2026-12-08T07:35:12.115082544+00:00"
     },
     {
-      "key": "9c9cbb97df7e4a631660",
-      "item_id": "9c9cbb97df7e4a631660",
-      "title": "CORSエラーに遭遇したので、そもそもCORSとは何なのか理解する",
-      "link": "https://qiita.com/megumi_i/items/9c9cbb97df7e4a631660?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "はじめに\n開発中、APIへのリクエストでCORSエラーに遭遇しました。\n原因を調べて、リクエスト元が「許可するオリジン」として登録されていなかったことが分かったので、 https://example.com を許可設定に追加し、無事エラー解消！！\n...と思いきや、今度は...",
-      "published": "2026-10-06T21:14:09+09:00",
-      "updated": "2026-10-06T21:14:09+09:00",
-      "author_name": "megumi_i",
-      "likes_count": 14,
-      "last_seen": "2026-10-09T16:06:55.859109186+00:00"
-    },
-    {
       "key": "9d4f86c185dda6fd24a7",
       "item_id": "9d4f86c185dda6fd24a7",
       "title": "【2026年10月 最新版】AIモデル徹底比較 | GPT-6.1 Sol  / Claude Opus 5.5  / Claude Sonnet 5.5 / Gemini 4 Argon",
@@ -2747,6 +2867,18 @@
       "author_name": "moritalous",
       "likes_count": 23,
       "last_seen": "2026-11-17T03:43:08.469016059+00:00"
+    },
+    {
+      "key": "9ebb12ddc06afc622ed3",
+      "item_id": "9ebb12ddc06afc622ed3",
+      "title": "忙しい効率厨が新しい趣味を始める際にAIを活用してスムーズに趣味を開拓したので方法論を整理してみた",
+      "link": "https://qiita.com/takasuke22/items/9ebb12ddc06afc622ed3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "そうだ、趣味増やそう。\n試行錯誤も趣味の楽しい営みのひとつではあるが、いかんせん現代日本の社会人は忙しい。\n新しいゲームを開始する際にも、「取り返しのつかない要素」だけは最初に見ちゃう人が多いと思いますが、趣味を始める際にもそういうことは押さえておきたいという気持ちにならな...",
+      "published": "2026-12-08T12:55:42+09:00",
+      "updated": "2026-12-08T12:55:42+09:00",
+      "author_name": "takasuke22",
+      "likes_count": 14,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "9ee7c475a475e7527b0e",
@@ -2813,12 +2945,12 @@
       "item_id": "a1de3ee9ed1821d26ca3",
       "title": "手動診断でしか見つからない脆弱性の話",
       "link": "https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "こんにちは、株式会社ドットログのひよっこセキュリティエンジニアです。\n今回は、私の生業としている脆弱性診断の強みでもある手動診断について、自動スキャンとの違いを交えながらお話しします。\n\n目次\n\nはじめに\n自動スキャンが得意なこと\n自動・手動・コードレビューの役割分担\n\n自...",
+      "summary": "こんにちは、株式会社ドットログのひよっこセキュリティエンジニアです。\n※AIの進化はとてつもなく速いです。\nもはや「進化」ではなく「神化」と言いたくなるほどです。\n昨日の常識が、今日にはもう「今は昔」になっています。\n「手動診断でしか見つからなかった脆弱性の話」というべきか...",
       "published": "2026-12-06T11:27:19+09:00",
       "updated": "2026-12-07T21:50:03+09:00",
       "author_name": "OedoSheeran",
-      "likes_count": 43,
-      "last_seen": "2026-12-08T07:35:12.115082544+00:00"
+      "likes_count": 44,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "a1f4533a4d7c724c097f",
@@ -2915,6 +3047,18 @@
       "author_name": "Gaakuu",
       "likes_count": 16,
       "last_seen": "2026-12-04T07:48:09.146434521+00:00"
+    },
+    {
+      "key": "a7321147e295ff226fda",
+      "item_id": "a7321147e295ff226fda",
+      "title": "【禁忌】くそ、持っていかれた。。！AIにメンバーの業務を全部！()",
+      "link": "https://qiita.com/at-ma/items/a7321147e295ff226fda?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "いえらぶGROUPでエンジニアをしている玉代勢です！\nスキル錬成という禁忌を犯してしまい、AIにメンバーの業務を全部持っていかれてしまったので、その一部始終を共有したいと思います。\n今回私たちのチームでは、全業務のAgent Skillsを作成することで、「AIに聞くだけで...",
+      "published": "2026-12-07T23:24:32+09:00",
+      "updated": "2026-12-07T23:24:32+09:00",
+      "author_name": "at-ma",
+      "likes_count": 16,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "a7fbba06bb158dae0e11",
@@ -3105,8 +3249,8 @@
       "published": "2026-12-07T21:18:23+09:00",
       "updated": "2026-12-07T21:18:23+09:00",
       "author_name": "Inlet-back",
-      "likes_count": 35,
-      "last_seen": "2026-12-08T07:35:12.115082544+00:00"
+      "likes_count": 64,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "b13d72afb085891e4fc9",
@@ -3337,6 +3481,18 @@
       "last_seen": "2026-10-23T19:06:12.795874384+00:00"
     },
     {
+      "key": "b9d4e961efec5692ca22",
+      "item_id": "b9d4e961efec5692ca22",
+      "title": "【本気で学ぶOCI】動画や音楽をOCIのObject Storageだけで配信してみた",
+      "link": "https://qiita.com/na-tamura/items/b9d4e961efec5692ca22?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nこんにちは！\n本記事は「本気で学ぶOCI」シリーズの第8回です。\n【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた\n今回は OCI の Object Storage に画像と動画と音楽を置いて、ブラウザ...",
+      "published": "2026-12-08T07:10:38+09:00",
+      "updated": "2026-12-08T07:10:38+09:00",
+      "author_name": "na-tamura",
+      "likes_count": 14,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
+    },
+    {
       "key": "b9e38c0584d4aa720d31",
       "item_id": "b9e38c0584d4aa720d31",
       "title": "【未来を解説】AIでエンジニア格差を生み出す質とスピードの考え方",
@@ -3489,8 +3645,8 @@
       "published": "2026-12-07T23:40:19+09:00",
       "updated": "2026-12-07T23:40:19+09:00",
       "author_name": "KyoyaNishida",
-      "likes_count": 18,
-      "last_seen": "2026-12-08T07:35:12.115082544+00:00"
+      "likes_count": 23,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "c1e2f6d696ea88854186",
@@ -3595,10 +3751,10 @@
       "link": "https://qiita.com/Gingnose/items/c92358931e3bd5c69c48?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "summary": "※風邪をひいており、まとめ方が適当になっております。後日補強しますので、ご理解ください。\n\nはじめに\n\n先月、Levent Alpöge さんが OpenAI のフロンティアモデルを用いてリーマン予想を証明したと発表しました。それに便乗して一素人がAIを用いて数学の未解...",
       "published": "2026-12-07T09:53:30+09:00",
-      "updated": "2026-12-07T20:39:11+09:00",
+      "updated": "2026-12-08T18:20:36+09:00",
       "author_name": "Gingnose",
-      "likes_count": 21,
-      "last_seen": "2026-12-08T07:35:12.115082544+00:00"
+      "likes_count": 22,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "c9ab1e1c64474c341d77",
@@ -3621,8 +3777,8 @@
       "published": "2026-12-07T07:11:52+09:00",
       "updated": "2026-12-07T07:11:52+09:00",
       "author_name": "Koba_Anfield",
-      "likes_count": 21,
-      "last_seen": "2026-12-08T07:35:12.115082544+00:00"
+      "likes_count": 25,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "caaf0ea803b71ff1ef42",
@@ -3791,6 +3947,18 @@
       "author_name": "hoshi7_n",
       "likes_count": 14,
       "last_seen": "2026-12-07T07:51:35.337153549+00:00"
+    },
+    {
+      "key": "d1e75cb16e2d7468df24",
+      "item_id": "d1e75cb16e2d7468df24",
+      "title": "スプシを渡さずに進捗だけ見せる。Sheets canvasのダッシュボード公開してみた",
+      "link": "https://qiita.com/sakakitani/items/d1e75cb16e2d7468df24?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "スプシを渡さずに進捗だけ見せる。Sheets canvasのダッシュボード公開してみた\n\nはじめに\nプロジェクトの進捗をスプレッドシートで管理している際に、進捗だけ見せたいときはありませんか？\nこれまでは、canvasで見やすいダッシュボードを作っても、人に見せるにはスプ...",
+      "published": "2026-12-07T23:14:17+09:00",
+      "updated": "2026-12-07T23:14:17+09:00",
+      "author_name": "sakakitani",
+      "likes_count": 19,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "d280c852af9abe0195fb",
@@ -3971,6 +4139,18 @@
       "author_name": "murasamelabo",
       "likes_count": 159,
       "last_seen": "2026-12-07T07:51:35.337153549+00:00"
+    },
+    {
+      "key": "e0ddf61fa8857c4e135d",
+      "item_id": "e0ddf61fa8857c4e135d",
+      "title": "blueMSX+ を開発・公開した話",
+      "link": "https://qiita.com/hesoten_msx/items/e0ddf61fa8857c4e135d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "MSX アドベントカレンダー 2026、8 日目の記事です。\n\nはじめに\nはじめまして、Hesoten です。\nMSX エミュレータ blueMSX+ を開発しています。長らく更新が止まっていた定番のエミュレータ blueMSX を今どきの PC でも快適に使えるようにし、...",
+      "published": "2026-12-08T07:12:08+09:00",
+      "updated": "2026-12-08T07:12:08+09:00",
+      "author_name": "hesoten_msx",
+      "likes_count": 11,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "e24e62ba5a4ad4d84c0f",
@@ -4197,8 +4377,8 @@
       "published": "2026-12-06T07:12:07+09:00",
       "updated": "2026-12-06T08:37:05+09:00",
       "author_name": "sapi_kawahara",
-      "likes_count": 46,
-      "last_seen": "2026-12-08T07:35:12.115082544+00:00"
+      "likes_count": 58,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "f55fb76055988cf9d0ad",
@@ -4449,8 +4629,8 @@
       "published": "2026-12-06T14:13:00+09:00",
       "updated": "2026-12-06T14:21:19+09:00",
       "author_name": "ymd65536",
-      "likes_count": 26,
-      "last_seen": "2026-12-08T07:35:12.115082544+00:00"
+      "likes_count": 30,
+      "last_seen": "2026-12-08T20:16:46.493411535+00:00"
     },
     {
       "key": "ff26fe2e239e23305f26",
