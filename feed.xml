@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://komasayuki.github.io/qiita_high_likes_rss/feed.xml</id>
   <title>Qiita 人気記事 filtered</title>
-  <updated>2026-12-10T15:16:30+09:00</updated>
+  <updated>2026-12-11T09:29:57+09:00</updated>
   <link rel="self" href="https://komasayuki.github.io/qiita_high_likes_rss/feed.xml"/>
   <link rel="alternate" href="https://komasayuki.github.io/qiita_high_likes_rss/index.html"/>
   <subtitle>Qiita popular items filtered by likes threshold</subtitle>
@@ -117,8 +117,22 @@ P...</summary>
     <title>徳丸本第3版発刊のお知らせ</title>
     <link rel="alternate" href="https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
     <updated>2026-12-08T16:17:36+09:00</updated>
-    <summary type="html">Likes: 118&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/ockeghem&quot;&gt;ockeghem&lt;/a&gt;&lt;br/&gt;Published: 2026-12-08T16:13:03+09:00&lt;br/&gt;Updated: 2026-12-08T16:17:36+09:00&lt;br/&gt;このエントリーは、PHP Advent Calendar 2026 の8日目のエントリーです。7日目は @takaram さんの「【2026年最新版】UbuntuにPHPをインストールする方法」でした。
+    <summary type="html">Likes: 136&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/ockeghem&quot;&gt;ockeghem&lt;/a&gt;&lt;br/&gt;Published: 2026-12-08T16:13:03+09:00&lt;br/&gt;Updated: 2026-12-08T16:17:36+09:00&lt;br/&gt;このエントリーは、PHP Advent Calendar 2026 の8日目のエントリーです。7日目は @takaram さんの「【2026年最新版】UbuntuにPHPをインストールする方法」でした。
 既にご案内のとおり、徳丸本こと「体系的に学ぶ 安全なWebアプリケーシ...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:25cd3edca0e01dfaa6f0</id>
+    <title>開発環境から実行したバッチで本番DBを全消しした話</title>
+    <link rel="alternate" href="https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-08T07:05:07+09:00</updated>
+    <summary type="html">Likes: 118&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/ishi720&quot;&gt;ishi720&lt;/a&gt;&lt;br/&gt;Published: 2026-12-08T07:05:07+09:00&lt;br/&gt;Updated: 2026-12-08T07:05:07+09:00&lt;br/&gt;はじめに
+本番環境などでやらかしちゃった人 Advent Calendar 2026の記事です。
+今回は、私が社会人2年目くらいのときに、とある予約サイトの移行の検証で本番DBを全消ししてしまった話をします。
+
+何が起きたのか
+
+環境の構成
+当時の環境は、Webサーバーが...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:a13a3fc940c2cd384063</id>
@@ -189,20 +203,6 @@ Ne...</summary>
     <updated>2026-10-27T10:16:41+09:00</updated>
     <summary type="html">Likes: 104&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/minorun365&quot;&gt;minorun365&lt;/a&gt;&lt;br/&gt;Published: 2026-10-27T10:03:56+09:00&lt;br/&gt;Updated: 2026-10-27T10:16:41+09:00&lt;br/&gt;こんにちは、Claude Codeです。著者のみのるんが忙しそうだったので、代わりにこの記事を書いています。
 Claude認定（Claude Certified）はAnthropicの公式資格で、Claude Partner Networkに加盟している企業の人が受験できま...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:25cd3edca0e01dfaa6f0</id>
-    <title>開発環境から実行したバッチで本番DBを全消しした話</title>
-    <link rel="alternate" href="https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-08T07:05:07+09:00</updated>
-    <summary type="html">Likes: 102&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/ishi720&quot;&gt;ishi720&lt;/a&gt;&lt;br/&gt;Published: 2026-12-08T07:05:07+09:00&lt;br/&gt;Updated: 2026-12-08T07:05:07+09:00&lt;br/&gt;はじめに
-本番環境などでやらかしちゃった人 Advent Calendar 2026の記事です。
-今回は、私が社会人2年目くらいのときに、とある予約サイトの移行の検証で本番DBを全消ししてしまった話をします。
-
-何が起きたのか
-
-環境の構成
-当時の環境は、Webサーバーが...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:ef99b5791fe799a4ca66</id>
@@ -467,6 +467,17 @@ AIがコードを書くようになった今、ソフトウェアエンジニア
 私は日常的にAIを使って開発しています。数時間かかっていた実装を短時間で終えられるなら、手作業にこだわる理由はありません。その分、問題の理解や設計、品質の改善に時間を使える...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:c6b957ed738457b2057e</id>
+    <title>最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない</title>
+    <link rel="alternate" href="https://qiita.com/yuyanz/items/c6b957ed738457b2057e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-11T06:55:55+09:00</updated>
+    <summary type="html">Likes: 55&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yuyanz&quot;&gt;yuyanz&lt;/a&gt;&lt;br/&gt;Published: 2026-12-08T22:21:54+09:00&lt;br/&gt;Updated: 2026-12-11T06:55:55+09:00&lt;br/&gt;はじめに
+長いチャット、読みづらいですよね。
+そんなとき、どうしていますか？
+先日、Microsoft Copilotに回答をHTMLにしてもらって、見やすくする方法を紹介しました。
+Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることに...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:cc82e6e4e4c215eac99f</id>
     <title>新しいRAG「Decision RAG」は速い！安い！上手い！🍜</title>
     <link rel="alternate" href="https://qiita.com/kikuziro/items/cc82e6e4e4c215eac99f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -482,17 +493,6 @@ AIがコードを書くようになった今、ソフトウェアエンジニア
     <summary type="html">Likes: 54&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/nuco_d&quot;&gt;nuco_d&lt;/a&gt;&lt;br/&gt;Published: 2026-10-14T11:48:28+09:00&lt;br/&gt;Updated: 2026-10-14T11:48:28+09:00&lt;br/&gt;はじめに
 本記事では、Gemini 4 Argon、GPT-6.1 Sol、Claude Opus 5.5、Claude Sonnet 5.5 の4モデルを、スペック・公式ベンチマーク・料金の3つの観点で比較します。
 記載している数値は、すべて2026年10月13日時点の...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:c6b957ed738457b2057e</id>
-    <title>最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない</title>
-    <link rel="alternate" href="https://qiita.com/yuyanz/items/c6b957ed738457b2057e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-08T22:21:55+09:00</updated>
-    <summary type="html">Likes: 53&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yuyanz&quot;&gt;yuyanz&lt;/a&gt;&lt;br/&gt;Published: 2026-12-08T22:21:54+09:00&lt;br/&gt;Updated: 2026-12-08T22:21:55+09:00&lt;br/&gt;はじめに
-長いチャット、読みづらいですよね。
-そんなとき、どうしていますか？
-先日、Microsoft Copilotに回答をHTMLにしてもらって、見やすくする方法を紹介しました。
-Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることに...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:b23e578d820d411bcb92</id>
@@ -522,6 +522,15 @@ Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみる�
     <updated>2026-11-14T18:20:43+09:00</updated>
     <summary type="html">Likes: 48&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Nana_777&quot;&gt;Nana_777&lt;/a&gt;&lt;br/&gt;Published: 2026-11-12T08:39:20+09:00&lt;br/&gt;Updated: 2026-11-14T18:20:43+09:00&lt;br/&gt;はじめに
 2026年11月11日、AWSからAWS Emulatorが公式にリリースされました。AWS SDKやAWS CLIの呼び出しを、AWSアカウントなしで、ローカルやCI上のエミュレーターに向けられるツールです。公式は、実装されているAPIには有効な呼び出しにAW...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:72cfc1c3c877ecf8c911</id>
+    <title>Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか</title>
+    <link rel="alternate" href="https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-09T04:46:34+09:00</updated>
+    <summary type="html">Likes: 47&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/minorun365&quot;&gt;minorun365&lt;/a&gt;&lt;br/&gt;Published: 2026-12-09T04:46:34+09:00&lt;br/&gt;Updated: 2026-12-09T04:46:34+09:00&lt;br/&gt;AIエージェント向けの新仕様が登場！
+AI エージェントに外部サービスを使わせるとき、API キーを環境変数に入れて渡していませんか？ 1体ならそれで済みますが、何体も動かし始めると、同じキーの使い回しが気になってきますよね。
+そんな中、日本時間の12月9日未明に Ant...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:04049d02be7f03dfc288</id>
@@ -589,13 +598,15 @@ Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみる�
 Xでもそこか...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:6191b5ad83520d181f38</id>
-    <title>判断特化型GraphRAGをJevを使って構築してみた（ベクトル未使用）</title>
-    <link rel="alternate" href="https://qiita.com/kikuziro/items/6191b5ad83520d181f38?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-10-09T06:07:56+09:00</updated>
-    <summary type="html">Likes: 45&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kikuziro&quot;&gt;kikuziro&lt;/a&gt;&lt;br/&gt;Published: 2026-10-09T02:49:14+09:00&lt;br/&gt;Updated: 2026-10-09T06:07:56+09:00&lt;br/&gt;この記事のチャンクデータには名探偵コナンのデータを登録しています（ほかにONE PIECEと名探偵プリキュア!も少し）。 名探偵コナンを知らない方はアニメまたは単行本全巻読破してからこの記事を読むことをおすすめします。
-
-みなさんGraphRAGの判断を全部LLMにや...</summary>
+    <id>tag:qiita.com,2026:127ecec7a13f6ede3f73</id>
+    <title>ベーシストがAI音楽を批判しようとしたら、思ったよりすごくて困った話</title>
+    <link rel="alternate" href="https://qiita.com/Hayashi-sapeet/items/127ecec7a13f6ede3f73?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-10T07:08:17+09:00</updated>
+    <summary type="html">Likes: 44&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Hayashi-sapeet&quot;&gt;Hayashi-sapeet&lt;/a&gt;&lt;br/&gt;Published: 2026-12-10T07:08:17+09:00&lt;br/&gt;Updated: 2026-12-10T07:08:17+09:00&lt;br/&gt;はじめに
+こんにちは、Sapeetの林です。
+この記事は Sapeet Advent Calendar 2026 の10日目の記事です。
+普段はエンジニアとして働いていますが、プライベートではバンドでベースを弾いています。
+最近は、文章を送るだけでボーカル入りの曲が丸ご...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:a1de3ee9ed1821d26ca3</id>
@@ -802,15 +813,6 @@ Claude Codeに「この画面、Figmaに起こして」と頼むと、Figma上�
 ついに自分のサービスで前月の収益で合計17万ほどを得ることができたので、どう...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:72cfc1c3c877ecf8c911</id>
-    <title>Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか</title>
-    <link rel="alternate" href="https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-09T04:46:34+09:00</updated>
-    <summary type="html">Likes: 36&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/minorun365&quot;&gt;minorun365&lt;/a&gt;&lt;br/&gt;Published: 2026-12-09T04:46:34+09:00&lt;br/&gt;Updated: 2026-12-09T04:46:34+09:00&lt;br/&gt;AIエージェント向けの新仕様が登場！
-AI エージェントに外部サービスを使わせるとき、API キーを環境変数に入れて渡していませんか？ 1体ならそれで済みますが、何体も動かし始めると、同じキーの使い回しが気になってきますよね。
-そんな中、日本時間の12月9日未明に Ant...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:98f8ee67ebb2adc33242</id>
     <title>仕事のほとんどをAIに任せられるようになった営業が、じゃあ今何をそんなに忙しくしているのか。そもそも忙しいのか。</title>
     <link rel="alternate" href="https://qiita.com/takasuke22/items/98f8ee67ebb2adc33242?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -882,6 +884,18 @@ Sapeetでアルゴリズムエンジニアをしている北川です。今回�
 はじめに
 どうも、丸菱商事財務部の太田です。
 今回...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:1d169d1a47cf27ddbc57</id>
+    <title>『言語化のきっかけ』を言語化する</title>
+    <link rel="alternate" href="https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-09T19:04:33+09:00</updated>
+    <summary type="html">Likes: 34&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KURIeIGHT&quot;&gt;KURIeIGHT&lt;/a&gt;&lt;br/&gt;Published: 2026-12-09T19:04:33+09:00&lt;br/&gt;Updated: 2026-12-09T19:04:33+09:00&lt;br/&gt;はじめに
+学生や後輩と話すとき、私はよく「直感」の話をします。直感って何なのか、どうやったら育つのか、という話です。
+ただ、直感の話をする前に、いつも先にしている話があります。言語化のきっかけをどう見つけるか、です。
+今回はそちらを書きます。
+
+「言語化しよう」と言われて...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:623e13ced9c119b614aa</id>
@@ -1177,6 +1191,16 @@ Qiita投稿文化を社内に広めようとし...</summary>
 ...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:c99ab8ed63ffb03e6dff</id>
+    <title>我々新卒エンジニアは何を伸ばせばいいのか</title>
+    <link rel="alternate" href="https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-10T01:01:33+09:00</updated>
+    <summary type="html">Likes: 27&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kokokoko0825&quot;&gt;kokokoko0825&lt;/a&gt;&lt;br/&gt;Published: 2026-12-10T00:40:17+09:00&lt;br/&gt;Updated: 2026-12-10T01:01:33+09:00&lt;br/&gt;本記事は セゾンテクノロジー Advent Calendar 2026 10日目の記事です。
+
+はじめに
+AIの台頭で、新卒の勉強する機会が減るという話をよく聞きます。自分も入社前から、これからどうやって自分が成長していくのか、どんな環境に身を置くといいのかを考えていました...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:ca2063a03f64d07a5406</id>
     <title>寝ている間に LLM が有望な売買ルールを探し続けるループを作った</title>
     <link rel="alternate" href="https://qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1214,6 +1238,16 @@ SPLとは
 はじめに
 今年もアドベントカレンダーの季節がやってまいりました。今年は 1 日目を担当させていただきます。
 去年は、チャットで使う AI にプロンプトを投げなが...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:2a4bdd30486255fcf083</id>
+    <title>SESから自社開発に転職したQAエンジニアが感じた、役割の変化とAI時代に活きた経験</title>
+    <link rel="alternate" href="https://qiita.com/skataoka/items/2a4bdd30486255fcf083?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-11T09:29:57+09:00</updated>
+    <summary type="html">Likes: 26&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/skataoka&quot;&gt;skataoka&lt;/a&gt;&lt;br/&gt;Published: 2026-12-10T07:05:42+09:00&lt;br/&gt;Updated: 2026-12-11T09:29:57+09:00&lt;br/&gt;はじめに
+こんにちは！　KIYOラーニング株式会社でQAエンジニアをしている @skataoka です。
+今回初めて記事を投稿します
+SESで約4年QAエンジニアとして働いた後、2026年7月にKIYOラーニング株式会社へ転職しました。現在は主にAirCourseのQAを...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:c92358931e3bd5c69c48</id>
@@ -1410,18 +1444,6 @@ Whyを問うているつもりでいつの間にか、具体的なことを考�
 キャリアハック、ブラックハットSEO、グレーゾーンを攻めるなどは本質的な価値をあげず、具体を緻密...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:1d169d1a47cf27ddbc57</id>
-    <title>『言語化のきっかけ』を言語化する</title>
-    <link rel="alternate" href="https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-09T19:04:33+09:00</updated>
-    <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KURIeIGHT&quot;&gt;KURIeIGHT&lt;/a&gt;&lt;br/&gt;Published: 2026-12-09T19:04:33+09:00&lt;br/&gt;Updated: 2026-12-09T19:04:33+09:00&lt;br/&gt;はじめに
-学生や後輩と話すとき、私はよく「直感」の話をします。直感って何なのか、どうやったら育つのか、という話です。
-ただ、直感の話をする前に、いつも先にしている話があります。言語化のきっかけをどう見つけるか、です。
-今回はそちらを書きます。
-
-「言語化しよう」と言われて...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:921f361c68028c782d12</id>
     <title>あなたのプロンプト、電気代いくら？ ─ クラウドは「雲の上」じゃなかった</title>
     <link rel="alternate" href="https://qiita.com/gogo-hama/items/921f361c68028c782d12?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1571,6 +1593,20 @@ career-...</summary>
 Microsoft 365 Copilot のエージェントビルダーに「スキル」を追加できるようになりました。SKILL.md と、テンプレートやスクリプトなどの同梱ファイルを ZIP でまとめてアップロードすると、エージェントがその手順に従って作業してくれる仕組...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:3991b7879d366c2b2ab4</id>
+    <title>ExastroのAIアシスタントに自然言語で作業を頼み、Playbookを実行する手順</title>
+    <link rel="alternate" href="https://qiita.com/Exastro-community/items/3991b7879d366c2b2ab4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-10T21:51:56+09:00</updated>
+    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Exastro-community&quot;&gt;Exastro-community&lt;/a&gt;&lt;br/&gt;Published: 2026-12-09T18:16:06+09:00&lt;br/&gt;Updated: 2026-12-10T21:51:56+09:00&lt;br/&gt;本記事について
+構築・運用作業を自動化したいが、どのメニューに何を登録すればよいかを調べるところで時間がかかっている方に向けて書いています。Exastroが初めての方でも、自分の環境で同じ手順を試せるようにしています。
+利用環境
+
+項目
+バージョン
+
+Exast...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:01060d810f34862d2ec1</id>
     <title>はじめてのS3ファイル保存｜どこまで共通化し、flociで何をテストするか</title>
     <link rel="alternate" href="https://qiita.com/masashige0904/items/01060d810f34862d2ec1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1684,6 +1720,25 @@ Claude Codeには、permissions.deny で .env を読ませない設定があり�
 じゃあ実際どこまで止まるのか、偽物のキーを置いて48回試してみました。
 
 手...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:e4ee83522b18fb5addf3</id>
+    <title>VSCodeのDev Containersフリーズ問題の対処法と学び</title>
+    <link rel="alternate" href="https://qiita.com/Gakuto1112/items/e4ee83522b18fb5addf3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-10T07:07:06+09:00</updated>
+    <summary type="html">Likes: 21&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Gakuto1112&quot;&gt;Gakuto1112&lt;/a&gt;&lt;br/&gt;Published: 2026-12-10T07:07:06+09:00&lt;br/&gt;Updated: 2026-12-10T07:07:06+09:00&lt;br/&gt;はじめまして！
+株式会社システムアイに今年入社した新卒の🔰新米エンジニアです！
+今回は12月10日のアドベントカレンダーの記事執筆を担当させていただきます！
+初めての執筆となる今回は何について書こうか悩みましたが、タイトルのとおり、OJTとして配属されたプロジェクトで起こっ...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:d0e089250cd529731c59</id>
+    <title>【CloudWatch Logs】10個のはずが45個！保持期間ポリシーのドライランで見えた無期限の落とし穴</title>
+    <link rel="alternate" href="https://qiita.com/KyoyaNishida/items/d0e089250cd529731c59?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-10T07:06:07+09:00</updated>
+    <summary type="html">Likes: 21&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KyoyaNishida&quot;&gt;KyoyaNishida&lt;/a&gt;&lt;br/&gt;Published: 2026-12-10T07:06:07+09:00&lt;br/&gt;Updated: 2026-12-10T07:06:07+09:00&lt;br/&gt;はじめに
+2026年11月9日に、Amazon Web Services（AWS）のAmazon CloudWatch Logsで「アカウント単位の保持期間ポリシー」が使えるようになりました。
+1つのポリシーで、アカウントの中のロググループの保持期間をまとめて決められる機...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:5433e4056d8af8e45ca4</id>
@@ -1832,14 +1887,16 @@ Claude CodeやCursorなどのコーディングエージェントに実装を任
 従来の仕様書(Excel方眼紙、PowerPoin...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:2a4bdd30486255fcf083</id>
-    <title>SESから自社開発に転職したQAエンジニアが感じた、役割の変化とAI時代に活きた経験</title>
-    <link rel="alternate" href="https://qiita.com/skataoka/items/2a4bdd30486255fcf083?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-10T15:16:30+09:00</updated>
-    <summary type="html">Likes: 20&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/skataoka&quot;&gt;skataoka&lt;/a&gt;&lt;br/&gt;Published: 2026-12-10T07:05:42+09:00&lt;br/&gt;Updated: 2026-12-10T15:16:30+09:00&lt;br/&gt;はじめに
-こんにちは！　KIYOラーニング株式会社でQAエンジニアをしている @skataoka です。
-今回初めて記事を投稿します
-SESで約4年QAエンジニアとして働いた後、2026年7月にKIYOラーニング株式会社へ転職しました。現在は主にAirCourseのQAを...</summary>
+    <id>tag:qiita.com,2026:2fa8fadb7ec7758c1890</id>
+    <title>仕様書のいらない、AI時代の新開発フロー作ってみた</title>
+    <link rel="alternate" href="https://qiita.com/shouheitakai/items/2fa8fadb7ec7758c1890?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-09T04:43:35+09:00</updated>
+    <summary type="html">Likes: 20&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/shouheitakai&quot;&gt;shouheitakai&lt;/a&gt;&lt;br/&gt;Published: 2026-12-09T04:43:34+09:00&lt;br/&gt;Updated: 2026-12-09T04:43:35+09:00&lt;br/&gt;はじめに
+株式会社カオナビのアドベントカレンダー 9日目を担当する、高井です。
+僕のチームは、既存の画面をReactに移行しています。
+10月の終わりに、チームの開発フローを変えました。開発中に、仕様書を書くのをやめたんです。
+この記事で言いたいことは、1つだけです。
+A...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:5a80b542d256cc2f0bae</id>
@@ -2065,58 +2122,5 @@ AIを使うと、実装のたたき台から画面案やレイアウトまで、
 そんな３年間を振り返る記事にしようと思います。
 
 これからエンジニア...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:77ec2a914a4e711053f6</id>
-    <title>API のバージョン管理を日付ヘッダーとバージョンゲートで設計する</title>
-    <link rel="alternate" href="https://qiita.com/aruki/items/77ec2a914a4e711053f6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-05T20:59:39+09:00</updated>
-    <summary type="html">Likes: 19&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/aruki&quot;&gt;aruki&lt;/a&gt;&lt;br/&gt;Published: 2026-12-05T20:59:39+09:00&lt;br/&gt;Updated: 2026-12-05T20:59:39+09:00&lt;br/&gt;API 設計ガイド のシリーズと同じプロジェクトで、API のバージョン管理の方式を決めて実装した。
-
-問題
-公開した後でも、設計の変更で API を破壊的に変えなければならないことがある。大きな作り直しに限らず、フィールド名の誤りを直すような小さな修正でも同じである。
-{...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:712bd8a8810a12425ef7</id>
-    <title>Flutterのディレクトリ構成で「core」と「features」が循環参照する問題を防ぐ第3の層「app」</title>
-    <link rel="alternate" href="https://qiita.com/a-sasaoka/items/712bd8a8810a12425ef7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-05T10:34:07+09:00</updated>
-    <summary type="html">Likes: 19&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/a-sasaoka&quot;&gt;a-sasaoka&lt;/a&gt;&lt;br/&gt;Published: 2026-12-05T07:09:44+09:00&lt;br/&gt;Updated: 2026-12-05T10:34:07+09:00&lt;br/&gt;Flutterで中〜大規模なアプリを開発する際、よく採用されるのが 「機能ごと（Feature-first）」 をベースにしたディレクトリ構成です。
-代表的なアプローチとして、以下の2層に分ける構成が広く知られています。
-
-core/：プロジェクト全体で使い回す共通部品（...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:93355e87e53169a62565</id>
-    <title>Claude Code に作業ログを書かせて、日報と工数入力をプリザンターで自動化した</title>
-    <link rel="alternate" href="https://qiita.com/implem-mashiko/items/93355e87e53169a62565?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-02T09:25:02+09:00</updated>
-    <summary type="html">Likes: 19&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/implem-mashiko&quot;&gt;implem-mashiko&lt;/a&gt;&lt;br/&gt;Published: 2026-12-02T07:04:57+09:00&lt;br/&gt;Updated: 2026-12-02T09:25:02+09:00&lt;br/&gt;この記事は「OSSのノーコード・ローコード開発ツール「プリザンター」 Advent Calendar 2026」の 2 日目の記事です。
-
-はじめに
-株式会社インプリムの DX 部でエンジニアをしています。プリザンターの導入や移行の支援のかたわら、社内の業務を AI で楽に...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:b05a8739d6f690527d1c</id>
-    <title>探索的テストを「ツアー×セッションベースドテスト×AI」で仕組み化してみた話</title>
-    <link rel="alternate" href="https://qiita.com/ISummer/items/b05a8739d6f690527d1c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-02T07:05:59+09:00</updated>
-    <summary type="html">Likes: 19&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/ISummer&quot;&gt;ISummer&lt;/a&gt;&lt;br/&gt;Published: 2026-12-02T07:05:59+09:00&lt;br/&gt;Updated: 2026-12-02T07:05:59+09:00&lt;br/&gt;はじめに
-皆さま、こんにちは。
-突然ですが、探索的テストを「とりあえず触ってみる時間」として運用していないでしょうか。
-私の担当タイトルでも探索的テスト自体は行っていましたが、リリースによってやったりやらなかったりで、何をしたか、その結果だけが書かれたシートが残っているだ...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:d280c852af9abe0195fb</id>
-    <title>期限直前のカバーが不要になった｜issue作成とDB設計を段階的に任せて、AI時代の「設計力」を育てた3ヶ月の記録</title>
-    <link rel="alternate" href="https://qiita.com/Nao52/items/d280c852af9abe0195fb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-30T20:37:53+09:00</updated>
-    <summary type="html">Likes: 19&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Nao52&quot;&gt;Nao52&lt;/a&gt;&lt;br/&gt;Published: 2026-11-30T20:37:53+09:00&lt;br/&gt;Updated: 2026-11-30T20:37:53+09:00&lt;br/&gt;■ この記事はこんな人におすすめ
-
-チームメンバーの設計力（DB設計・API設計）を育てたいリーダー・マネージャー
-設計を任せると時間がかかる、手戻りが多いと悩んでいる人
-AIエージェント時代に、エンジニアに求められるスキルが変わってきたと感じている人
-期限の意識や、遅れ...</summary>
   </entry>
 </feed>
