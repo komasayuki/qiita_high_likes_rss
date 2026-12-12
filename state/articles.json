@@ -1021,6 +1021,18 @@
       "last_seen": "2026-12-09T05:34:25.887367821+00:00"
     },
     {
+      "key": "35164a0b9bbb9c7b0658",
+      "item_id": "35164a0b9bbb9c7b0658",
+      "title": "実用的なLinuxコマンド集",
+      "link": "https://qiita.com/hiroya0605/items/35164a0b9bbb9c7b0658?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "6年目になりました。\n毎年コマンド集を作成している気がしますが自分の備忘のためにもなるので作成します。\n使い勝手のよさそうなコマンドを3つ紹介します。\n「du」コマンド\n→ディレクトリやファイルの容量を確認するためのコマンド\nオプション\n-a   　\n意味　all (すべて...",
+      "published": "2026-12-11T07:03:40+09:00",
+      "updated": "2026-12-11T07:03:40+09:00",
+      "author_name": "hiroya0605",
+      "likes_count": 29,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
+    },
+    {
       "key": "351a939e2e1b673c2929",
       "item_id": "351a939e2e1b673c2929",
       "title": "今日から使える AI との会話術 — Claude・Gemini・Codex に指示を守らせる 6 つの原則【2026年版】",
@@ -1209,8 +1221,8 @@
       "published": "2026-12-11T21:03:18+09:00",
       "updated": "2026-12-11T21:03:18+09:00",
       "author_name": "koki-narumi",
-      "likes_count": 12,
-      "last_seen": "2026-12-11T20:43:24.247198133+00:00"
+      "likes_count": 28,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "3c14cf36091495d8880b",
@@ -1657,6 +1669,18 @@
       "last_seen": "2026-10-30T19:12:56.034038433+00:00"
     },
     {
+      "key": "5027c3f6f1a34cdd077c",
+      "item_id": "5027c3f6f1a34cdd077c",
+      "title": "弱いローカル LLM に障害対応を任せてみたら、仕組みのバグが次々に見つかった",
+      "link": "https://qiita.com/yangzaiqi/items/5027c3f6f1a34cdd077c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "この記事は SEIYU&amp;TRIAL Advent Calendar 2026 の 11 日目の記事です。\n前日は自分の 3 本目「設計書を書くと API ができる仕組みを、一人で作った」でした。\n個人で作っている仕組みの話、全 4 回の最終回です。今日は障害が起きたあと、ど...",
+      "published": "2026-12-11T07:09:52+09:00",
+      "updated": "2026-12-11T07:09:52+09:00",
+      "author_name": "yangzaiqi",
+      "likes_count": 12,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
+    },
+    {
       "key": "5027cc1f6e1fc008607d",
       "item_id": "5027cc1f6e1fc008607d",
       "title": "Windows アプリにコード署名する：証明書の取得から SSL.com eSigner での署名まで",
@@ -2041,6 +2065,18 @@
       "last_seen": "2026-11-07T02:42:51.449999916+00:00"
     },
     {
+      "key": "60129e68dfbc866648f2",
+      "item_id": "60129e68dfbc866648f2",
+      "title": "VS Code 1.150 速報まとめ：マルチルート Agents・スマホで続き・デバッグ文脈・Inbox 優先度を一気に整理",
+      "link": "https://qiita.com/shahin0809/items/60129e68dfbc866648f2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nこんにちは！一人アドカレ９日目のロホマン シャヒンです！\nこの記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 の9日目です。\n\nこの記事が少...",
+      "published": "2026-12-09T23:57:54+09:00",
+      "updated": "2026-12-10T03:08:35+09:00",
+      "author_name": "shahin0809",
+      "likes_count": 16,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
+    },
+    {
       "key": "60ed7d9056db1c433556",
       "item_id": "60ed7d9056db1c433556",
       "title": "AI は敵か、味方か？【特集】AI 時代の情報セキュリティ — 悪用された AI の攻撃を、味方の AI で守る",
@@ -2255,6 +2291,18 @@
       "author_name": "hoshi_yama",
       "likes_count": 20,
       "last_seen": "2026-12-05T17:04:06.934481378+00:00"
+    },
+    {
+      "key": "6e1ba6f47579d62303f6",
+      "item_id": "6e1ba6f47579d62303f6",
+      "title": "Node.js（Express）でログインシステムを作ってみた ～bcrypt・セッション管理・3段階ロック・2段階認証～",
+      "link": "https://qiita.com/tattttt/items/6e1ba6f47579d62303f6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "Node.js（Express）と SQLite でログインシステムを作ってみた\n今回は Node.js（Express）と SQLite を利用してログインシステムを作成してみました。\n単純なログイン機能だけでなく、\n\nパスワードのハッシュ化（bcrypt）\nセッション...",
+      "published": "2026-12-11T07:07:35+09:00",
+      "updated": "2026-12-11T07:07:35+09:00",
+      "author_name": "tattttt",
+      "likes_count": 24,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "6e466fb974972a79a323",
@@ -2473,6 +2521,18 @@
       "last_seen": "2026-11-25T02:17:01.947906151+00:00"
     },
     {
+      "key": "781347b543fa2fb70952",
+      "item_id": "781347b543fa2fb70952",
+      "title": "Issue artifacts が GA！Issue に調査メモとモックを残す：エージェント運用の新しい定番",
+      "link": "https://qiita.com/shahin0809/items/781347b543fa2fb70952?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nこんにちは！一人アドカレ１１日目のロホマン シャヒンです！\nこの記事は、次の Advent Calendar 2026 の11日目です。\n\nVS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Ad...",
+      "published": "2026-12-11T22:41:22+09:00",
+      "updated": "2026-12-11T22:44:36+09:00",
+      "author_name": "shahin0809",
+      "likes_count": 18,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
+    },
+    {
       "key": "787116d20bc7cdc3db31",
       "item_id": "787116d20bc7cdc3db31",
       "title": "【クソアプリ】Windows95 DG Edition",
@@ -2519,6 +2579,18 @@
       "author_name": "kizuku_tabata",
       "likes_count": 21,
       "last_seen": "2026-11-19T03:13:49.441643813+00:00"
+    },
+    {
+      "key": "7a15b9e2ebc0b9a8e7fa",
+      "item_id": "7a15b9e2ebc0b9a8e7fa",
+      "title": "Sunsama という時間管理の考え方（と、仕事道具をバイブコードする）って素敵",
+      "link": "https://qiita.com/Flisan/items/7a15b9e2ebc0b9a8e7fa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "フライさんです！11 月に、株式会社 Sapeet に入社し、ソフトウェアエンジニアとして稼働をはじめました。\nこの記事では、Sunsama（サンサマ） というツールと、その考え方を真似して仕事用に作った自作ツールについてご紹介します！\nSunsama は、タスクを溜めてお...",
+      "published": "2026-12-12T07:09:29+09:00",
+      "updated": "2026-12-12T07:09:29+09:00",
+      "author_name": "Flisan",
+      "likes_count": 12,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "7a4c618b1ded3350870f",
@@ -2651,6 +2723,18 @@
       "author_name": "yuyanz",
       "likes_count": 73,
       "last_seen": "2026-12-09T05:34:25.887367821+00:00"
+    },
+    {
+      "key": "81ac24a75d4ce0ee8d62",
+      "item_id": "81ac24a75d4ce0ee8d62",
+      "title": "今日から始める　AI×bot",
+      "link": "https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "この記事は「botter／AI投資アドベントカレンダー」12日目の記事です。\n「botを作ってみたいけど、最初に何を作ればいいか分からない……」 たぶん、これから始めようとする人の99%はここで止まると思います。自分もそうでした。\nそこで今回は、いきなり取引botを作り始め...",
+      "published": "2026-12-12T12:24:25+09:00",
+      "updated": "2026-12-12T12:24:25+09:00",
+      "author_name": "chanta",
+      "likes_count": 11,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "81ca4042e30c42ffe4a7",
@@ -2937,8 +3021,8 @@
       "published": "2026-12-11T07:12:01+09:00",
       "updated": "2026-12-11T07:12:01+09:00",
       "author_name": "u-n-o",
-      "likes_count": 18,
-      "last_seen": "2026-12-11T20:43:24.247198133+00:00"
+      "likes_count": 20,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "93db73ccf114bad454f1",
@@ -2951,6 +3035,18 @@
       "author_name": "takumi_engineer",
       "likes_count": 10,
       "last_seen": "2026-11-17T03:43:08.469016059+00:00"
+    },
+    {
+      "key": "93f3b4ce04b1b8340e8b",
+      "item_id": "93f3b4ce04b1b8340e8b",
+      "title": "Excelの便利機能紹介",
+      "link": "https://qiita.com/r-ishida/items/93f3b4ce04b1b8340e8b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "開発をしていると、設計書や進捗管理表などの資料作成でExcelを触ることがあります。\nExcelの機能の中でも、最近気が付いた・教えてもらったものなど、普通に使っていると気付きづらいかも？という機能をいくつかご紹介します。\n※関数やマクロ、ピボット等の複雑な機能の紹介はあり...",
+      "published": "2026-12-11T07:05:37+09:00",
+      "updated": "2026-12-11T07:05:37+09:00",
+      "author_name": "r-ishida",
+      "likes_count": 25,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "945479177d4dcbb80f69",
@@ -3717,8 +3813,8 @@
       "published": "2026-12-11T13:25:18+09:00",
       "updated": "2026-12-11T13:25:18+09:00",
       "author_name": "shivvvvvv",
-      "likes_count": 16,
-      "last_seen": "2026-12-11T20:43:24.247198133+00:00"
+      "likes_count": 23,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "b8bca096170d087e271d",
@@ -3815,18 +3911,6 @@
       "author_name": "minorun365",
       "likes_count": 20,
       "last_seen": "2026-11-23T08:55:29.621086064+00:00"
-    },
-    {
-      "key": "bdb16dbd5c16a2c43ad5",
-      "item_id": "bdb16dbd5c16a2c43ad5",
-      "title": "Microsoft セキュリティ、これをやってください！～ 実践ベストプラクティス",
-      "link": "https://qiita.com/carol0226/items/bdb16dbd5c16a2c43ad5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "はじめに\n2026年9月下旬以降、国内でもサイバー攻撃による被害が相次いで報道されています。\nその侵入経路は、ネットワーク機器の脆弱性を突くものや、フィッシングメールなど、さまざまです。\nまた今後は、利用者自身だけでなく、AI エージェントが外部のコンテンツやサービスへア...",
-      "published": "2026-10-10T16:41:11+09:00",
-      "updated": "2026-10-13T11:56:40+09:00",
-      "author_name": "carol0226",
-      "likes_count": 32,
-      "last_seen": "2026-10-13T07:38:38.145571551+00:00"
     },
     {
       "key": "bdeb5537efc1f27af726",
@@ -4045,6 +4129,18 @@
       "last_seen": "2026-12-11T03:17:34.654768466+00:00"
     },
     {
+      "key": "c71764914e30e9ffb86f",
+      "item_id": "c71764914e30e9ffb86f",
+      "title": "『システム開発と「具体と抽象」』から学んだ、仕事に活かしたい考え方",
+      "link": "https://qiita.com/ibuki_hada/items/c71764914e30e9ffb86f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "『システム開発と「具体と抽象」』から学んだ、仕事に活かしたい考え方\n\nはじめに\n今年発売された『システム開発と「具体と抽象」』という本をXで見かけました。\nタイトルが気になって調べてみると、以前から読んでいた『「具体⇔抽象」トレーニング』と同じ細谷功さんの著書だったことも...",
+      "published": "2026-12-11T09:31:50+09:00",
+      "updated": "2026-12-11T09:31:50+09:00",
+      "author_name": "ibuki_hada",
+      "likes_count": 12,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
+    },
+    {
       "key": "c78381bfe83e93e75893",
       "item_id": "c78381bfe83e93e75893",
       "title": "AIで作ったらオリジナルじゃないらしい。んなわけあるか。",
@@ -4077,8 +4173,8 @@
       "published": "2026-12-10T00:40:17+09:00",
       "updated": "2026-12-10T01:01:33+09:00",
       "author_name": "kokokoko0825",
-      "likes_count": 40,
-      "last_seen": "2026-12-11T20:43:24.247198133+00:00"
+      "likes_count": 54,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "c9ab1e1c64474c341d77",
@@ -4091,6 +4187,18 @@
       "author_name": "tsutorm",
       "likes_count": 62,
       "last_seen": "2026-11-16T01:53:38.109382281+00:00"
+    },
+    {
+      "key": "ca12683828ddf30ae4db",
+      "item_id": "ca12683828ddf30ae4db",
+      "title": "VS Code 1.150 マルチルート Agents：複数リポジトリを1セッションで扱う。ワークスペース・worktree・指示ファイルの注意点",
+      "link": "https://qiita.com/shahin0809/items/ca12683828ddf30ae4db?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nこんにちは！一人アドカレ１０日目のロホマン シャヒンです！\nこの記事は、次の Advent Calendar 2026 の10日目です。\n\nVS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Ad...",
+      "published": "2026-12-10T21:05:32+09:00",
+      "updated": "2026-12-10T21:28:11+09:00",
+      "author_name": "shahin0809",
+      "likes_count": 18,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "ca2063a03f64d07a5406",
@@ -4163,6 +4271,18 @@
       "author_name": "kikuziro",
       "likes_count": 20,
       "last_seen": "2026-11-20T03:01:15.710035934+00:00"
+    },
+    {
+      "key": "cde26fb9e2e91bc939a3",
+      "item_id": "cde26fb9e2e91bc939a3",
+      "title": "『伝わるコードレビュー 開発チームの生産性を高める「上手な伝え方」の教科書』を読んで",
+      "link": "https://qiita.com/naito_neegi/items/cde26fb9e2e91bc939a3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "1. はじめに\n今回『伝わるコードレビュー 開発チームの生産性を高める「上手な伝え方」の教科書』という本を読んだのでこちらの感想について書きたいと思います。\n\nhttps://www.shoeisha.co.jp/book/detail/9784798186009\n\n2....",
+      "published": "2026-12-11T07:06:15+09:00",
+      "updated": "2026-12-11T07:06:15+09:00",
+      "author_name": "naito_neegi",
+      "likes_count": 25,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "ce71bf981e5cdd0bd8f5",
@@ -4473,8 +4593,8 @@
       "published": "2026-12-10T07:08:29+09:00",
       "updated": "2026-12-10T07:08:29+09:00",
       "author_name": "Ian_C",
-      "likes_count": 24,
-      "last_seen": "2026-12-11T20:43:24.247198133+00:00"
+      "likes_count": 27,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "df5879377310054004a7",
@@ -4653,8 +4773,8 @@
       "published": "2026-12-10T23:42:00+09:00",
       "updated": "2026-12-10T23:44:10+09:00",
       "author_name": "takumu-takahashi",
-      "likes_count": 22,
-      "last_seen": "2026-12-11T20:43:24.247198133+00:00"
+      "likes_count": 25,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "ebd90aa7ce654c9c8c97",
@@ -4759,10 +4879,10 @@
       "link": "https://qiita.com/raphael-kawabata/items/f48d05c7af4b1f148fd9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "summary": "FlutterアプリにiPhone・Android両対応のホーム画面ウィジェットを作る仕組み\n\nはじめに\n前回の記事（Flutterのホーム画面ウィジェットで home_widget をやめて Pigeon に変えた理由）では、Flutterアプリからホーム画面ウィジェッ...",
       "published": "2026-12-11T07:09:05+09:00",
-      "updated": "2026-12-11T07:09:05+09:00",
+      "updated": "2026-12-12T15:41:47+09:00",
       "author_name": "raphael-kawabata",
-      "likes_count": 18,
-      "last_seen": "2026-12-11T20:43:24.247198133+00:00"
+      "likes_count": 20,
+      "last_seen": "2026-12-12T10:58:58.501768294+00:00"
     },
     {
       "key": "f51d16b001651ccdbdbf",
