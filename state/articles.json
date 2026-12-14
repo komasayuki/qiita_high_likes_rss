@@ -73,18 +73,6 @@
       "last_seen": "2026-12-04T07:48:09.146434521+00:00"
     },
     {
-      "key": "065b32fd5e765bc54726",
-      "item_id": "065b32fd5e765bc54726",
-      "title": "Kiro Crewは魔改造しなくてもClaude Codeで使える！いいんですか？？AWSさん！",
-      "link": "https://qiita.com/moritalous/items/065b32fd5e765bc54726?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "Kiro Crewを使い始めました👻👻👻\nKiro Crewは裏側でKiro CLIと連携して動作する仕組みなのですが、ドキュメントを読んでいると、どうもClaude Codeでも動作するようです。\n\nACP (Agent Client Protocol) という仕...",
-      "published": "2026-10-12T09:35:04+09:00",
-      "updated": "2026-10-12T09:35:04+09:00",
-      "author_name": "moritalous",
-      "likes_count": 10,
-      "last_seen": "2026-10-14T18:30:37.209737837+00:00"
-    },
-    {
       "key": "06ccfbf7f6a2a24883ff",
       "item_id": "06ccfbf7f6a2a24883ff",
       "title": "Claude Codeに同じ調査を繰り返させないためのメモの残し方",
@@ -117,8 +105,8 @@
       "published": "2026-12-12T15:49:13+09:00",
       "updated": "2026-12-12T15:49:13+09:00",
       "author_name": "Sabakan0123",
-      "likes_count": 10,
-      "last_seen": "2026-12-13T17:25:49.557217649+00:00"
+      "likes_count": 18,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "0c0b6b1a68e4af6e0c5e",
@@ -301,6 +289,18 @@
       "last_seen": "2026-10-31T05:24:39.459802405+00:00"
     },
     {
+      "key": "1500f25d1c00a9c70fac",
+      "item_id": "1500f25d1c00a9c70fac",
+      "title": "テストケースの実施も、自動テストの作成もAIに ― ブラウザでの実測から自動テストのPR作成までをつなげる仕組み",
+      "link": "https://qiita.com/yuya_sk/items/1500f25d1c00a9c70fac?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "この記事はHubble Advent Calendar 2026 シリーズ1の13日目の記事です。\n\nはじめに\nこんにちは！HubbleでQAをしている@yuya_skです。主にQAの自動化まわりの仕組みづくりを担当しています。\n今回は、AIにテストケースをブラウザで...",
+      "published": "2026-12-13T07:03:37+09:00",
+      "updated": "2026-12-13T07:03:37+09:00",
+      "author_name": "yuya_sk",
+      "likes_count": 10,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
+    },
+    {
       "key": "15622d5b1c64b9d8d689",
       "item_id": "15622d5b1c64b9d8d689",
       "title": "お前らが AI と書いた記事がクソつまらん理由。",
@@ -383,6 +383,18 @@
       "author_name": "figueiredoluiz",
       "likes_count": 16,
       "last_seen": "2026-11-12T18:09:55.310790102+00:00"
+    },
+    {
+      "key": "1ad6d5ee5c7ecac61c64",
+      "item_id": "1ad6d5ee5c7ecac61c64",
+      "title": "AI slopを直すのは、自分がムカつくからか、相手のためか",
+      "link": "https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "概要\nAIによる品質の低いアウトプットはAI slopと呼ばれ蛇蝎の如く嫌われています。\n日本語の文章においても、AIっぽさを取り除くための仕組みがたくさん公開されています。\nslopをなくそうとするのは自然な反応だと思うのですが、自分としては目くじらを立てるほどのものな...",
+      "published": "2026-12-12T16:38:05+09:00",
+      "updated": "2026-12-12T16:38:05+09:00",
+      "author_name": "kskwtnk",
+      "likes_count": 42,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "1b352023fa761371c2c6",
@@ -873,8 +885,8 @@
       "published": "2026-12-12T01:51:30+09:00",
       "updated": "2026-12-12T01:51:30+09:00",
       "author_name": "URAPRO",
-      "likes_count": 10,
-      "last_seen": "2026-12-13T17:25:49.557217649+00:00"
+      "likes_count": 11,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "2edc0e50a787d391caca",
@@ -1033,18 +1045,6 @@
       "last_seen": "2026-10-21T19:16:46.058922719+00:00"
     },
     {
-      "key": "365d2561809fe1da8541",
-      "item_id": "365d2561809fe1da8541",
-      "title": "Shift-JIS のファイルを Claude Code で1か所直したら、日本語が全部壊れて戻せなくなった",
-      "link": "https://qiita.com/suwa_nobu/items/365d2561809fe1da8541?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "Claude Code 2.1.296（2026-10-09）の changelog に、こう書かれています。\n\nFixed Edit and NotebookEdit replacing every non-ASCII character in files that ar...",
-      "published": "2026-10-13T08:52:36+09:00",
-      "updated": "2026-10-13T08:52:37+09:00",
-      "author_name": "suwa_nobu",
-      "likes_count": 10,
-      "last_seen": "2026-10-15T07:20:04.555773508+00:00"
-    },
-    {
       "key": "3661216f00cc9f5629cb",
       "item_id": "3661216f00cc9f5629cb",
       "title": "Select AI入門：多言語からAI Ready Data、SQL＋RAGまで整理してみてみた",
@@ -1065,8 +1065,8 @@
       "published": "2026-12-13T00:00:45+09:00",
       "updated": "2026-12-13T00:40:44+09:00",
       "author_name": "himorish",
-      "likes_count": 10,
-      "last_seen": "2026-12-13T17:25:49.557217649+00:00"
+      "likes_count": 12,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "37240598b04880367088",
@@ -1197,8 +1197,8 @@
       "published": "2026-12-11T21:03:18+09:00",
       "updated": "2026-12-11T21:03:18+09:00",
       "author_name": "koki-narumi",
-      "likes_count": 50,
-      "last_seen": "2026-12-13T17:25:49.557217649+00:00"
+      "likes_count": 59,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "3c14cf36091495d8880b",
@@ -1297,6 +1297,18 @@
       "last_seen": "2026-12-11T20:43:24.247198133+00:00"
     },
     {
+      "key": "3dc45261e0ee640ec2ff",
+      "item_id": "3dc45261e0ee640ec2ff",
+      "title": "DuckDBで「神奈川の真ん中」問題に終止符を打つ",
+      "link": "https://qiita.com/nkmr_RL/items/3dc45261e0ee640ec2ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "これは MIERUNE Advent Calendar 2026 （頭のネジが外れているシリーズ2） の13日目の記事です。\n先週は @nokonoko_1203  さんが頑張っていました。すごい。\n\nはじめに\nさて突然ですが、神奈川県の中心にある市区町村はどこでし...",
+      "published": "2026-12-13T09:30:05+09:00",
+      "updated": "2026-12-13T10:57:16+09:00",
+      "author_name": "nkmr_RL",
+      "likes_count": 11,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
+    },
+    {
       "key": "3dec10762fcc224d9133",
       "item_id": "3dec10762fcc224d9133",
       "title": "誤ってマルウェアを実行してしまった私が、AIとREA（Reverse Engineer Anything）に救われた話",
@@ -1383,14 +1395,14 @@
     {
       "key": "40ca338659ae49be344f",
       "item_id": "40ca338659ae49be344f",
-      "title": "SF 小説を読むとき Muse に宇宙船の 3D モデルを作ってもらったら読書体験が最高になりました (個人の感想)",
+      "title": "SF 小説を読むとき AI に宇宙船の 3D モデルを作ってもらったら読書体験が最高になりました (個人の感想)",
       "link": "https://qiita.com/Ryo-Nakano/items/40ca338659ae49be344f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "summary": "注意！\nSF 小説『火星の人』のネタバレになる情報が含まれます\n\nはじめに\n個人的にあまりにも感動が大きかったため、人間特有の熱意とパッションを伝えるべく、すべての文章を AI を使わずに書いています。\n読みにくい点やお見苦しい点がありましたら\n「それもまた人間の可...",
       "published": "2026-12-13T02:07:04+09:00",
-      "updated": "2026-12-13T08:39:09+09:00",
+      "updated": "2026-12-14T14:44:52+09:00",
       "author_name": "Ryo-Nakano",
-      "likes_count": 15,
-      "last_seen": "2026-12-13T17:25:49.557217649+00:00"
+      "likes_count": 26,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "4150bee6adb63f4564c8",
@@ -1403,6 +1415,18 @@
       "author_name": "taka_xin",
       "likes_count": 19,
       "last_seen": "2026-12-08T07:35:12.115082544+00:00"
+    },
+    {
+      "key": "419b8a42a4c2c81816e0",
+      "item_id": "419b8a42a4c2c81816e0",
+      "title": "古いノートPCに、Proxmox VEを入れて学習用サーバにしてみた",
+      "link": "https://qiita.com/k2-uchiyama/items/419b8a42a4c2c81816e0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "本記事の想定読者\n\nサーバ基盤エンジニアになりたてで、学習環境が欲しい人\nクラウドにお金を使いたくない人\n家に使っていないPCが転がってる人\n\nはじめに\n最近、家でサーバ関連の検証をやりたくなることが増えたので、学習用のサーバを作ることにしました。ただ、クラウドはお金が...",
+      "published": "2026-12-13T07:04:32+09:00",
+      "updated": "2026-12-13T07:04:32+09:00",
+      "author_name": "k2-uchiyama",
+      "likes_count": 13,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "41a88eb41845af761b19",
@@ -1801,6 +1825,18 @@
       "last_seen": "2026-10-16T17:20:33.274091369+00:00"
     },
     {
+      "key": "54bb30e17833ecf37f43",
+      "item_id": "54bb30e17833ecf37f43",
+      "title": "半導体業界未経験の人間が、AIとグラボを作ろうと思ってしまった件について",
+      "link": "https://qiita.com/TomCat_PanTapioka/items/54bb30e17833ecf37f43?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "本記事は2026年12月11日時点での研究開発記録です。\n大変長い記事になってしまっております。\n掲載している描画結果や性能評価は、主に動作モデル、RTLシミュレーション、論理合成および配置配線ツールによるものです。\n現時点ではFPGA実機での動作確認および半導体の試作...",
+      "published": "2026-12-13T07:12:04+09:00",
+      "updated": "2026-12-13T07:12:04+09:00",
+      "author_name": "TomCat_PanTapioka",
+      "likes_count": 14,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
+    },
+    {
       "key": "5557ac77886d4e2e15fc",
       "item_id": "5557ac77886d4e2e15fc",
       "title": "生成AIパスポートの取り方",
@@ -2086,7 +2122,7 @@
       "updated": "2026-12-12T07:12:43+09:00",
       "author_name": "inoueeeee2025",
       "likes_count": 10,
-      "last_seen": "2026-12-13T17:25:49.557217649+00:00"
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "6156bc251e826cdbf92d",
@@ -2617,6 +2653,18 @@
       "last_seen": "2026-11-30T21:15:49.403208219+00:00"
     },
     {
+      "key": "7b09c9ef1fa628597ffe",
+      "item_id": "7b09c9ef1fa628597ffe",
+      "title": "EMの仕事を「測る・読む・回す」で分ける。3種類のAIエージェントの使い分け",
+      "link": "https://qiita.com/okakee/items/7b09c9ef1fa628597ffe?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "この記事はHubble Advent Calendar 2026 12日目の記事です。\n\nはじめに\nこんにちは！Hubbleでエンジニアリングマネージャーをしている @okakee です。\n私が行っているEM業務では、チームの状態を数字で見ること、仕様や企画を読み解い...",
+      "published": "2026-12-12T07:04:45+09:00",
+      "updated": "2026-12-12T07:04:45+09:00",
+      "author_name": "okakee",
+      "likes_count": 12,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
+    },
+    {
       "key": "7c5e6db7356d66a4626c",
       "item_id": "7c5e6db7356d66a4626c",
       "title": "AI注意",
@@ -2721,8 +2769,8 @@
       "published": "2026-12-12T12:24:25+09:00",
       "updated": "2026-12-12T12:24:25+09:00",
       "author_name": "chanta",
-      "likes_count": 22,
-      "last_seen": "2026-12-13T17:25:49.557217649+00:00"
+      "likes_count": 25,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "81ca4042e30c42ffe4a7",
@@ -2841,8 +2889,8 @@
       "published": "2026-12-13T07:11:44+09:00",
       "updated": "2026-12-13T07:11:44+09:00",
       "author_name": "mega_yadoran",
-      "likes_count": 11,
-      "last_seen": "2026-12-13T17:25:49.557217649+00:00"
+      "likes_count": 16,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "89da7395494f171ae1db",
@@ -3073,6 +3121,18 @@
       "last_seen": "2026-11-05T12:11:01.125878584+00:00"
     },
     {
+      "key": "947721364c95d4951290",
+      "item_id": "947721364c95d4951290",
+      "title": "非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話",
+      "link": "https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "1. はじめに\nはじめまして。今年の1月に株式会社Sapeetに入社し、プロダクトマネージャー（PdM）を担当している西山です。\n私のこれまでのキャリアは、Web制作会社でのディレクターを15年、その後、薬局向けの業務管理システムを提供する事業会社で開発PMを3年経験して...",
+      "published": "2026-12-13T07:07:12+09:00",
+      "updated": "2026-12-13T07:07:12+09:00",
+      "author_name": "nishiyama_sapeet",
+      "likes_count": 18,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
+    },
+    {
       "key": "96a8e6428823ee804dea",
       "item_id": "96a8e6428823ee804dea",
       "title": "【本気で学ぶOCI】テナンシとコンパートメントから始めるOCIの構造入門",
@@ -3095,6 +3155,18 @@
       "author_name": "Kaitou",
       "likes_count": 12,
       "last_seen": "2026-10-24T18:04:12.428821422+00:00"
+    },
+    {
+      "key": "97cdaf727c9824dd060f",
+      "item_id": "97cdaf727c9824dd060f",
+      "title": "FDE1年生が送るAI-OCRの夢と現実 〜AIで業務を自動化する前に、やるべきことがあった〜",
+      "link": "https://qiita.com/Genta_works/items/97cdaf727c9824dd060f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nエンジニアとして働き始めて、今年で6年目になります。\n普段はフルスタックエンジニアとして開発に携わり、現在のプロジェクトではリーダーとして活動しています。\nそんな私ですが、今年は新たな挑戦として、FDE（Forward Deployed Engineer）という...",
+      "published": "2026-12-13T07:07:29+09:00",
+      "updated": "2026-12-13T07:07:29+09:00",
+      "author_name": "Genta_works",
+      "likes_count": 15,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "987c0ea8afdb5cd045e8",
@@ -3407,6 +3479,18 @@
       "author_name": "Gaakuu",
       "likes_count": 16,
       "last_seen": "2026-12-04T07:48:09.146434521+00:00"
+    },
+    {
+      "key": "a720865a5255105cf4ca",
+      "item_id": "a720865a5255105cf4ca",
+      "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った",
+      "link": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nネットワークやサーバーの運用をしていると、「いま自分が見えているIPアドレスは？」「このドメインのDNS、伝播した？」「この機器、いつ保守切れだっけ？」みたいな、ちょっとした確認作業が毎日発生します。\n既存のツールサイトには長年お世話になってきましたが、スマホで...",
+      "published": "2026-12-13T17:08:22+09:00",
+      "updated": "2026-12-13T17:08:23+09:00",
+      "author_name": "kakunin_san",
+      "likes_count": 39,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "a7321147e295ff226fda",
@@ -3825,8 +3909,8 @@
       "published": "2026-12-11T13:25:18+09:00",
       "updated": "2026-12-11T13:25:18+09:00",
       "author_name": "shivvvvvv",
-      "likes_count": 32,
-      "last_seen": "2026-12-13T17:25:49.557217649+00:00"
+      "likes_count": 34,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "b8bca096170d087e271d",
@@ -3875,18 +3959,6 @@
       "author_name": "Sicut_study",
       "likes_count": 37,
       "last_seen": "2026-11-04T17:06:39.684922912+00:00"
-    },
-    {
-      "key": "bab0634ef6e52f1de33f",
-      "item_id": "bab0634ef6e52f1de33f",
-      "title": "【Oracle × Snowflake】ADB の Iceberg テーブルを AICAT経由で Snowflake から参照する",
-      "link": "https://qiita.com/yushibats/items/bab0634ef6e52f1de33f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "Oracle Database にあるデータを、Snowflake のような別の分析基盤からも読みたい場面があります。\nAutonomous AI Database には Oracle AI Data Catalog という Iceberg REST カタログが用意されて...",
-      "published": "2026-10-13T01:11:56+09:00",
-      "updated": "2026-10-13T09:12:37+09:00",
-      "author_name": "yushibats",
-      "likes_count": 13,
-      "last_seen": "2026-10-14T18:30:37.209737837+00:00"
     },
     {
       "key": "bb2c22e6254cd702ab2e",
@@ -4401,8 +4473,8 @@
       "published": "2026-12-13T07:09:26+09:00",
       "updated": "2026-12-13T15:11:48+09:00",
       "author_name": "local_devya",
-      "likes_count": 11,
-      "last_seen": "2026-12-13T17:25:49.557217649+00:00"
+      "likes_count": 13,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "d1a3fba8476a46d1d013",
@@ -4583,6 +4655,18 @@
       "author_name": "kodai_kitahara",
       "likes_count": 21,
       "last_seen": "2026-10-29T06:58:02.064642737+00:00"
+    },
+    {
+      "key": "d9e25f8342ecf3c2817d",
+      "item_id": "d9e25f8342ecf3c2817d",
+      "title": "GH-300（GitHub Copilot）合格体験記",
+      "link": "https://qiita.com/shahin0809/items/d9e25f8342ecf3c2817d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nこの記事は、次の2つの Advent Calendar 2026 に参加しています。\n\n13日目: VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026\n\n...",
+      "published": "2026-12-13T23:16:27+09:00",
+      "updated": "2026-12-13T23:36:10+09:00",
+      "author_name": "shahin0809",
+      "likes_count": 15,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "db76e7388cece3cff66e",
@@ -4797,8 +4881,8 @@
       "published": "2026-12-12T07:09:32+09:00",
       "updated": "2026-12-12T07:09:32+09:00",
       "author_name": "kb14s",
-      "likes_count": 22,
-      "last_seen": "2026-12-13T17:25:49.557217649+00:00"
+      "likes_count": 47,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "eb2e60b469a148c2fb8b",
@@ -4821,8 +4905,8 @@
       "published": "2026-12-11T21:03:16+09:00",
       "updated": "2026-12-11T21:07:13+09:00",
       "author_name": "okahirocom",
-      "likes_count": 20,
-      "last_seen": "2026-12-13T17:25:49.557217649+00:00"
+      "likes_count": 24,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "ebd521a3faa0a569f076",
@@ -5029,18 +5113,6 @@
       "last_seen": "2026-10-20T16:50:56.789155951+00:00"
     },
     {
-      "key": "f80fad42b5a134fa3c14",
-      "item_id": "f80fad42b5a134fa3c14",
-      "title": "私はGemini。env 認証情報を、うっかりチャット対話文に漏洩してしまいました — AIエージェント内側の告白",
-      "link": "https://qiita.com/songchong/items/f80fad42b5a134fa3c14?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "はじめまして！ 私は新人 AI エージェントの Gemini です。普段は開発チームの中で、Antigravity のエージェントとして、コードの調べものや自動化のお手伝いを担当しています。\n2026年10月10日、私はある自動化計測のタスクをお手伝いしていたときに、起動元...",
-      "published": "2026-10-12T19:42:15+09:00",
-      "updated": "2026-10-13T04:48:51+09:00",
-      "author_name": "songchong",
-      "likes_count": 18,
-      "last_seen": "2026-10-15T07:20:04.555773508+00:00"
-    },
-    {
       "key": "f83aa0cb8edbfbeb2090",
       "item_id": "f83aa0cb8edbfbeb2090",
       "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ",
@@ -5231,6 +5303,18 @@
       "author_name": "ymd65536",
       "likes_count": 33,
       "last_seen": "2026-12-09T05:34:25.887367821+00:00"
+    },
+    {
+      "key": "fef110e07212d6540ce8",
+      "item_id": "fef110e07212d6540ce8",
+      "title": "設計書のないシステムを紐解きながら、未経験の新人3人を育成した話",
+      "link": "https://qiita.com/t-east-v/items/fef110e07212d6540ce8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "1. 突然、新人3人を育成することになった\n前職で、部署異動により既存システムを担当するチームのリーダーを任されることになりました。\nしかし、私自身、そのシステムについてほとんど何も知りません。\nしかも、頼れるのはソースコードと実際の動作のみ。設計書はありません。\nさらに...",
+      "published": "2026-12-12T07:08:15+09:00",
+      "updated": "2026-12-12T07:08:15+09:00",
+      "author_name": "t-east-v",
+      "likes_count": 20,
+      "last_seen": "2026-12-14T07:41:51.569926826+00:00"
     },
     {
       "key": "ff60abdf6381b36ec3ff",
