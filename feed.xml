@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://komasayuki.github.io/qiita_high_likes_rss/feed.xml</id>
   <title>Qiita 人気記事 filtered</title>
-  <updated>2026-12-17T07:12:02+09:00</updated>
+  <updated>2026-12-18T16:08:59+09:00</updated>
   <link rel="self" href="https://komasayuki.github.io/qiita_high_likes_rss/feed.xml"/>
   <link rel="alternate" href="https://komasayuki.github.io/qiita_high_likes_rss/index.html"/>
   <subtitle>Qiita popular items filtered by likes threshold</subtitle>
@@ -287,6 +287,16 @@ Playloadの基本仕様は以下...</summary>
 記事によると、Claudeは最近、新しい惑星...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:d68fe6425f285f78b738</id>
+    <title>今すぐLeanを使ってください</title>
+    <link rel="alternate" href="https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-16T13:21:51+09:00</updated>
+    <summary type="html">Likes: 75&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/grandchildrice&quot;&gt;grandchildrice&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T13:21:51+09:00&lt;br/&gt;Updated: 2026-12-16T13:21:51+09:00&lt;br/&gt;数式もろくに読めない人がLeanを使って何になるのか。最近、Leanを使ってみようという人にいきなり数学の入試を課すような風潮があるなと思っています。
+よくSNSで目にする自称数学者の主張に、以下のようなものがあります。
+
+LLMが書いた論理式を読んで、それが自分の意図した...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:8072ab2500b0eef8d3d9</id>
     <title>Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件</title>
     <link rel="alternate" href="https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -295,16 +305,6 @@ Playloadの基本仕様は以下...</summary>
 最近、Microsoft CopilotにHTMLを作ってもらうことにハマっています。
 調べものをした結果や、何かを比較した結果など、とりあえずHTMLにしてもらうと、結構見やすいんですよね。
 で、最近は見やすくしてもらうだけでなく、HTMLにちょっとした機能を...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:d68fe6425f285f78b738</id>
-    <title>今すぐLeanを使ってください</title>
-    <link rel="alternate" href="https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-16T13:21:51+09:00</updated>
-    <summary type="html">Likes: 72&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/grandchildrice&quot;&gt;grandchildrice&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T13:21:51+09:00&lt;br/&gt;Updated: 2026-12-16T13:21:51+09:00&lt;br/&gt;数式もろくに読めない人がLeanを使って何になるのか。最近、Leanを使ってみようという人にいきなり数学の入試を課すような風潮があるなと思っています。
-よくSNSで目にする自称数学者の主張に、以下のようなものがあります。
-
-LLMが書いた論理式を読んで、それが自分の意図した...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:a720865a5255105cf4ca</id>
@@ -876,6 +876,17 @@ AIに「なぜ正しいの？」と聞いても、その説明が正...</summary
 また、Google Apps Script（GAS）を使ったちょっとした業務改善などでも、AIを活用することがあ...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:7a52ac00d727aae4f4e7</id>
+    <title>大量データを作成する際の備忘録</title>
+    <link rel="alternate" href="https://qiita.com/oda-yu/items/7a52ac00d727aae4f4e7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-16T11:08:18+09:00</updated>
+    <summary type="html">Likes: 37&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/oda-yu&quot;&gt;oda-yu&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T11:08:18+09:00&lt;br/&gt;Updated: 2026-12-16T11:08:18+09:00&lt;br/&gt;はじめに
+
+この記事について
+今回の記事は「テストをする際の備忘録」について、自分なりに行ったことを本記事にまとめておこうと思います。
+きっかけとしては、今年の締めくくりとしてのアドベントカレンダーへの記事として何を書こうかと、今年のことを振り返ってみたところ、大きく3つ...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:f58211eea3fa7186e59a</id>
     <title>なんか全体的に青とか茶色っぽくてやたら説明臭い画像</title>
     <link rel="alternate" href="https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -950,6 +961,25 @@ VueやReact以外のフレームワークを使ってみたいので Svelte を.
 常に VS Code / GitHub Copilot の動向を追っている、Microsoft Student Ambassador 兼 GitHub Copilot User Group Japan（Gh-CUG）運営のロホマン シャヒンです！
 
 この記事が...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:2e3a47da2b8a4e62ed55</id>
+    <title>食物アレルギーで外食に困ったのでサービスを作ったが、リスクが大きそうで公開を躊躇した話</title>
+    <link rel="alternate" href="https://qiita.com/nagatsuka_sapeet/items/2e3a47da2b8a4e62ed55?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-18T16:08:59+09:00</updated>
+    <summary type="html">Likes: 35&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/nagatsuka_sapeet&quot;&gt;nagatsuka_sapeet&lt;/a&gt;&lt;br/&gt;Published: 2026-12-18T16:08:58+09:00&lt;br/&gt;Updated: 2026-12-18T16:08:59+09:00&lt;br/&gt;この記事は Sapeet Advent Calendar 2026 の 18日目の記事です。
+
+本記事は個人の趣味で開発したサービスの紹介で、株式会社Sapeetの事業・サービス・見解とは関係ありません。
+
+はじめに
+AI のおかげで、個人でもサービスがすぐ作れるよう...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:b534b0b4707f65b3ffdf</id>
+    <title>ヘルシープログラマで振り返るエンジニアの健康習慣</title>
+    <link rel="alternate" href="https://qiita.com/evesquare/items/b534b0b4707f65b3ffdf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-17T07:05:23+09:00</updated>
+    <summary type="html">Likes: 35&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/evesquare&quot;&gt;evesquare&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T07:05:23+09:00&lt;br/&gt;Updated: 2026-12-17T07:05:23+09:00&lt;br/&gt;エンジニアの仕事は、1日の大半を座って画面を見て過ごします。最近はAIにコードを書かせる場面も増えました。手は楽になった一方で、生成された差分を読み続けたり、エージェントの出力を待ちながら座り続けたりする時間はむしろ長くなっています。体に負担がかかる仕事だと分かっていても、...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:fa0f9e5fedd85321c0a4</id>
@@ -1076,13 +1106,6 @@ C#のソースコードを...</summary>
 休みの日は寝たい。
 そもそも勉強が嫌いなので、仕事以外の時間まで勉強したくない。
 とはいえ、エンジニアとして働いている以...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:b534b0b4707f65b3ffdf</id>
-    <title>ヘルシープログラマで振り返るエンジニアの健康習慣</title>
-    <link rel="alternate" href="https://qiita.com/evesquare/items/b534b0b4707f65b3ffdf?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-17T07:05:23+09:00</updated>
-    <summary type="html">Likes: 32&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/evesquare&quot;&gt;evesquare&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T07:05:23+09:00&lt;br/&gt;Updated: 2026-12-17T07:05:23+09:00&lt;br/&gt;エンジニアの仕事は、1日の大半を座って画面を見て過ごします。最近はAIにコードを書かせる場面も増えました。手は楽になった一方で、生成された差分を読み続けたり、エージェントの出力を待ちながら座り続けたりする時間はむしろ長くなっています。体に負担がかかる仕事だと分かっていても、...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:1b4ca4a6feda116f1326</id>
@@ -1252,6 +1275,39 @@ SNSを見ても、ニュースを見ても、もうすぐ人間の仕事がな�
 では、悪用される...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:82b7c66f88d19788bbb9</id>
+    <title>シマウマってバーコードリーダーで読み取れるのでは...?</title>
+    <link rel="alternate" href="https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-17T16:29:48+09:00</updated>
+    <summary type="html">Likes: 29&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/oyashimi_c&quot;&gt;oyashimi_c&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T16:26:54+09:00&lt;br/&gt;Updated: 2026-12-17T16:29:48+09:00&lt;br/&gt;はじめに
+ちょくちょくx(twitter)でバズっているサバンナのオアシスを永遠に垂れ流しているYoutube Liveがあるのですが、キリンや見たことない形の動物、鳥などいろんな生き物が登場して面白いんですよね。
+ぼーっと見てたらシマウマの群れっぽいのが乱入してきました...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:50e272692d795cac4fce</id>
+    <title>microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた</title>
+    <link rel="alternate" href="https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-17T07:07:30+09:00</updated>
+    <summary type="html">Likes: 29&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KyoyaNishida&quot;&gt;KyoyaNishida&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T07:07:30+09:00&lt;br/&gt;Updated: 2026-12-17T07:07:30+09:00&lt;br/&gt;はじめに
+正直、障害対応の手順書（Runbook）を書くのが苦手です。
+障害が起きているときは、目の前の切り分けで手いっぱいです。
+収まったら収まったで「あとでまとめよう」と思って、そのままになります。
+（そして次に同じ障害が起きたとき、過去の自分のメッセージを掘り返すこ...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:aa29ee95459f42a14f63</id>
+    <title>【blastengine】AIにメールを送らせるのは怖い？Claude Code × blastengine MCPサーバーで配信チェック＆DMARCの落とし穴まで検証してみた</title>
+    <link rel="alternate" href="https://qiita.com/KyoyaNishida/items/aa29ee95459f42a14f63?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-16T07:08:10+09:00</updated>
+    <summary type="html">Likes: 29&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KyoyaNishida&quot;&gt;KyoyaNishida&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T07:08:10+09:00&lt;br/&gt;Updated: 2026-12-16T07:08:10+09:00&lt;br/&gt;はじめに
+正直、メールの配信確認は「送ったら終わり」だと思っていました。
+でも、運用の仕事を見ていると、そうでもないことがわかってきました。
+
+アラートメールがちゃんと届いているか
+届いていないなら、宛先不明などで戻ってきたメールなのか、迷惑メール扱いなのか
+そもそもSP...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:f76b9cc32cfd034d4d1b</id>
     <title>「新人の僕たちはどう生きる？」</title>
     <link rel="alternate" href="https://qiita.com/mh-2568/items/f76b9cc32cfd034d4d1b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1299,17 +1355,6 @@ M5Stackとは小型のマイコンモジュールで、手軽にIoT開発がで�
 ということで、Windows95...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:50e272692d795cac4fce</id>
-    <title>microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた</title>
-    <link rel="alternate" href="https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-17T07:07:30+09:00</updated>
-    <summary type="html">Likes: 28&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KyoyaNishida&quot;&gt;KyoyaNishida&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T07:07:30+09:00&lt;br/&gt;Updated: 2026-12-17T07:07:30+09:00&lt;br/&gt;はじめに
-正直、障害対応の手順書（Runbook）を書くのが苦手です。
-障害が起きているときは、目の前の切り分けで手いっぱいです。
-収まったら収まったで「あとでまとめよう」と思って、そのままになります。
-（そして次に同じ障害が起きたとき、過去の自分のメッセージを掘り返すこ...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:8c8974966d4660691e0e</id>
     <title>ExastroのAIアシスタントに任せたAnsibleの作業を、実行前・実行中・実行後に確かめる手順</title>
     <link rel="alternate" href="https://qiita.com/Exastro-community/items/8c8974966d4660691e0e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1327,19 +1372,6 @@ AIアシスタントに作業を任せたいが、何が作られ、実行中と
 
 Exastro
 v...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:aa29ee95459f42a14f63</id>
-    <title>【blastengine】AIにメールを送らせるのは怖い？Claude Code × blastengine MCPサーバーで配信チェック＆DMARCの落とし穴まで検証してみた</title>
-    <link rel="alternate" href="https://qiita.com/KyoyaNishida/items/aa29ee95459f42a14f63?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-16T07:08:10+09:00</updated>
-    <summary type="html">Likes: 28&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/KyoyaNishida&quot;&gt;KyoyaNishida&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T07:08:10+09:00&lt;br/&gt;Updated: 2026-12-16T07:08:10+09:00&lt;br/&gt;はじめに
-正直、メールの配信確認は「送ったら終わり」だと思っていました。
-でも、運用の仕事を見ていると、そうでもないことがわかってきました。
-
-アラートメールがちゃんと届いているか
-届いていないなら、宛先不明などで戻ってきたメールなのか、迷惑メール扱いなのか
-そもそもSP...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:b42527a34e6bbad0036e</id>
@@ -1485,6 +1517,15 @@ SPLとは
 去年は、チャットで使う AI にプロンプトを投げなが...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:9f51d2dd1eb037b28863</id>
+    <title>生成AIへの画像プロンプトインジェクションを、Google Cloud Model Armorで止められるか試してみた</title>
+    <link rel="alternate" href="https://qiita.com/y-miyake/items/9f51d2dd1eb037b28863?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-16T09:21:04+09:00</updated>
+    <summary type="html">Likes: 26&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/y-miyake&quot;&gt;y-miyake&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T09:21:04+09:00&lt;br/&gt;Updated: 2026-12-16T09:21:04+09:00&lt;br/&gt;はじめに
+リリースノートによると、2026年11月10日にGA（一般提供）となった Google Cloud Model Armorの画像・PDFスクリーニング機能 を試してみました。
+Model Armorは、生成AI（LLM）への入出力を検査するセキュリティサービスで...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:99cc9922d123b5308bb4</id>
     <title>AI 駆動開発を体験してから、生成 AI に「これからの PG・SE・開発体制」を聞いてみた</title>
     <link rel="alternate" href="https://qiita.com/masaki20251215/items/99cc9922d123b5308bb4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1595,15 +1636,24 @@ RDS暗号化、WAF、GuardDutyなどの名前は知っているが、何を防�
 以前【Po...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:7a52ac00d727aae4f4e7</id>
-    <title>大量データを作成する際の備忘録</title>
-    <link rel="alternate" href="https://qiita.com/oda-yu/items/7a52ac00d727aae4f4e7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-16T11:08:18+09:00</updated>
-    <summary type="html">Likes: 25&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/oda-yu&quot;&gt;oda-yu&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T11:08:18+09:00&lt;br/&gt;Updated: 2026-12-16T11:08:18+09:00&lt;br/&gt;はじめに
+    <id>tag:qiita.com,2026:22f21fe6073b5d27c0ac</id>
+    <title>ExastroのAIアシスタントでパラメータシートを作成し、Ansible Playbookの変数連携から実行までを行う手順</title>
+    <link rel="alternate" href="https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-17T18:44:44+09:00</updated>
+    <summary type="html">Likes: 25&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Exastro-community&quot;&gt;Exastro-community&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T18:44:44+09:00&lt;br/&gt;Updated: 2026-12-17T18:44:44+09:00&lt;br/&gt;本記事について
+対象読者は、次のような方です。
 
-この記事について
-今回の記事は「テストをする際の備忘録」について、自分なりに行ったことを本記事にまとめておこうと思います。
-きっかけとしては、今年の締めくくりとしてのアドベントカレンダーへの記事として何を書こうかと、今年のことを振り返ってみたところ、大きく3つ...</summary>
+Ansible の Playbook は書けるが、設定値を Exastro のパラメータシートで管理する設計に慣れておらず、単一値とリスト型の判断や、代入値自動登録設定までの手順の多さで手が止まっている方
+
+Ansible...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:773948ed3d2072116a4e</id>
+    <title>【マルチクラウド連携】APIキー無しでGoogle Cloud から AWS BedrockのAIモデルを呼び出してみた</title>
+    <link rel="alternate" href="https://qiita.com/yosuke47/items/773948ed3d2072116a4e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-16T07:06:22+09:00</updated>
+    <summary type="html">Likes: 25&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yosuke47&quot;&gt;yosuke47&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T07:06:22+09:00&lt;br/&gt;Updated: 2026-12-16T07:06:22+09:00&lt;br/&gt;【マルチクラウド連携】APIキーなしでGoogle CloudからAWS BedrockのAIモデルを呼び出してみた
+「Google Cloud（Cloud Run）上で動かしている環境から、AWS（Amazon Bedrock）で提供されている最新のモデルを呼び出したい...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:6d715d6998f1bb425782</id>
@@ -1760,23 +1810,6 @@ Museに聞いたら、タグってちゃんと効果あるみたいで...</summa
 近年画像生成AIは急速に身近な存在になりつつあります。特にStable Diffusion XL(SDXL)の登場によりご自身のPCでも高画質で表現力のある画像を生成できるようになりました。そこで今回ご紹介するのがノー...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:9f51d2dd1eb037b28863</id>
-    <title>生成AIへの画像プロンプトインジェクションを、Google Cloud Model Armorで止められるか試してみた</title>
-    <link rel="alternate" href="https://qiita.com/y-miyake/items/9f51d2dd1eb037b28863?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-16T09:21:04+09:00</updated>
-    <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/y-miyake&quot;&gt;y-miyake&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T09:21:04+09:00&lt;br/&gt;Updated: 2026-12-16T09:21:04+09:00&lt;br/&gt;はじめに
-リリースノートによると、2026年11月10日にGA（一般提供）となった Google Cloud Model Armorの画像・PDFスクリーニング機能 を試してみました。
-Model Armorは、生成AI（LLM）への入出力を検査するセキュリティサービスで...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:773948ed3d2072116a4e</id>
-    <title>【マルチクラウド連携】APIキー無しでGoogle Cloud から AWS BedrockのAIモデルを呼び出してみた</title>
-    <link rel="alternate" href="https://qiita.com/yosuke47/items/773948ed3d2072116a4e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-16T07:06:22+09:00</updated>
-    <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yosuke47&quot;&gt;yosuke47&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T07:06:22+09:00&lt;br/&gt;Updated: 2026-12-16T07:06:22+09:00&lt;br/&gt;【マルチクラウド連携】APIキーなしでGoogle CloudからAWS BedrockのAIモデルを呼び出してみた
-「Google Cloud（Cloud Run）上で動かしている環境から、AWS（Amazon Bedrock）で提供されている最新のモデルを呼び出したい...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:0c8ffa3c2ac3a1f4774f</id>
     <title>クラウドが選ばれる10の理由と、それでもオンプレを選ぶ理由</title>
     <link rel="alternate" href="https://qiita.com/namatya/items/0c8ffa3c2ac3a1f4774f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1893,6 +1926,17 @@ AWSやGoogle Cloud（GCP）などのクラウドが当たり前になった今�
     <summary type="html">Likes: 23&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/ryoTSS&quot;&gt;ryoTSS&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T07:10:40+09:00&lt;br/&gt;Updated: 2026-12-17T07:10:40+09:00&lt;br/&gt;はじめに
 去年のアドベントカレンダーで、沈黙が怖くなくなるアイスブレイク術という記事を書かせていただきました。思いがけず多くの方に読んでいただけて、ありがたかったです。
 今年はその続きとして、「場が温まったあと、どう話を進めるか」 について、私なりに考えたことをまとめてみ...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:3e941fe0f12557a7fa0a</id>
+    <title>【本気で学ぶOCI】手書きの構成図からOCIの見積もりと清書した構成図を出すアプリを作ってみた</title>
+    <link rel="alternate" href="https://qiita.com/na-tamura/items/3e941fe0f12557a7fa0a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-16T07:09:11+09:00</updated>
+    <summary type="html">Likes: 23&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/na-tamura&quot;&gt;na-tamura&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T07:09:11+09:00&lt;br/&gt;Updated: 2026-12-16T07:09:11+09:00&lt;br/&gt;はじめに
+こんにちは！
+本記事は「本気で学ぶOCI」シリーズの第16回です。
+【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた
+前回は Vault にシークレットを置いて、Container Instances ...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:796ba4243c3627273b00</id>
@@ -2017,6 +2061,14 @@ career-...</summary>
 Microsoft 365 Copilot のエージェントビルダーに「スキル」を追加できるようになりました。SKILL.md と、テンプレートやスクリプトなどの同梱ファイルを ZIP でまとめてアップロードすると、エージェントがその手順に従って作業してくれる仕組...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:87e702a135bb5250bd2d</id>
+    <title>【実機検証】Cloud Run sandboxesの隔離性を試す｜AI生成コードを安全に実行</title>
+    <link rel="alternate" href="https://qiita.com/s-kato-iret/items/87e702a135bb5250bd2d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-17T07:08:53+09:00</updated>
+    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/s-kato-iret&quot;&gt;s-kato-iret&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T07:08:53+09:00&lt;br/&gt;Updated: 2026-12-17T07:08:53+09:00&lt;br/&gt;はじめに
+生成 AI にコードを書かせて、そのまま実行させる。データ分析エージェントやコーディングエージェントでは当たり前になってきた使い方ですが、「そのコードをどこで動かすか」は悩ましい問題です。アプリと同じコンテナでそのまま動かすと、環境変数の秘密情報やサービスアカウ...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:cc68ac7f40d7131a26f7</id>
     <title>【AI入門】Claudeデスクトップアプリを業務で使ってみた｜8機能をおすすめ度で比較</title>
     <link rel="alternate" href="https://qiita.com/muka_mo/items/cc68ac7f40d7131a26f7?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -2025,6 +2077,36 @@ Microsoft 365 Copilot のエージェントビルダーに「スキル」を追�
 「AIって便利らしいけど、実際の仕事でどれくらい役に立つの？」
 そんな疑問を確かめるため、Claudeのデスクトップアプリを4週間、日常業務で使い倒してみました。
 この記事では使った機能ごとに「始めるまでの手軽さ」と「どれだけ作業時間が減ったか」を数字で比べ、...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:4f497c1df4499afa66ae</id>
+    <title>BigQuery の AI 関数 後半！意味検索・売上予測・要因分析まで SQL だけで【Google Cloud で業務効率化】</title>
+    <link rel="alternate" href="https://qiita.com/harunatotsuka/items/4f497c1df4499afa66ae?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-16T16:33:40+09:00</updated>
+    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/harunatotsuka&quot;&gt;harunatotsuka&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T16:33:40+09:00&lt;br/&gt;Updated: 2026-12-16T16:33:40+09:00&lt;br/&gt;はじめに
+前半に続いて、BigQuery の AI 関数25個を一気に紹介する後半です！
+前半では、文章を読んだり書いたりする生成 AI の関数14個を動かしました。
+前半の記事はこちら
+後半の今日は、探す・予測する・分析する関数11個です。
+FAQ を意味で検索する、2...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:7abae91a860267a8ec0e</id>
+    <title>BigQuery の AI 関数を GA 版もプレビュー版も含めて一気に紹介！前半【Google Cloud で業務効率化】</title>
+    <link rel="alternate" href="https://qiita.com/harunatotsuka/items/7abae91a860267a8ec0e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-16T16:13:48+09:00</updated>
+    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/harunatotsuka&quot;&gt;harunatotsuka&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T16:13:48+09:00&lt;br/&gt;Updated: 2026-12-16T16:13:48+09:00&lt;br/&gt;はじめに
+BigQuery の AI 関数が、いま何種類あるか知っていますか？
+私が知っていたのは AI.GENERATE、AI.CLASSIFY、AI.IF、AI.FORECAST の4つくらいでしたが、公式リファレンスの目次を数えてみたら、なんと25種類もありました！...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:a19dde08bc7d5f56973b</id>
+    <title>Gemini APIのファイルスライシングで、PDFの入力トークンを最大98%減らせた</title>
+    <link rel="alternate" href="https://qiita.com/y-miyake/items/a19dde08bc7d5f56973b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-16T09:18:22+09:00</updated>
+    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/y-miyake&quot;&gt;y-miyake&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T09:18:22+09:00&lt;br/&gt;Updated: 2026-12-16T09:18:22+09:00&lt;br/&gt;はじめに
+PDFをGeminiに読ませるとき、必要なのは数ページだけなのに、ファイル丸ごと送っていませんか？
+Gemini APIでは、2026年11月に「ファイルスライシング（File Slicing）」という機能が発表されました。PDFやOffice文書を一度アップロ...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:04bccee01224cb97b98b</id>
@@ -2045,103 +2127,5 @@ Microsoft 365 Copilot のエージェントビルダーに「スキル」を追�
     <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/YuzukiShinohara&quot;&gt;YuzukiShinohara&lt;/a&gt;&lt;br/&gt;Published: 2026-12-15T07:07:22+09:00&lt;br/&gt;Updated: 2026-12-15T07:07:22+09:00&lt;br/&gt;はじめに
 AIエージェントにツールを持たせると、便利になるぶん、消してほしくないデータまで消されないかが気になります。危ない操作はエージェントに任せきりにしない、というのが自分の中の前提でした。
 ADK（Agent Development Kit）のv2.16.0のCHA...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:3991b7879d366c2b2ab4</id>
-    <title>ExastroのAIアシスタントに自然言語で作業を頼み、Playbookを実行する手順</title>
-    <link rel="alternate" href="https://qiita.com/Exastro-community/items/3991b7879d366c2b2ab4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-10T21:51:56+09:00</updated>
-    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Exastro-community&quot;&gt;Exastro-community&lt;/a&gt;&lt;br/&gt;Published: 2026-12-09T18:16:06+09:00&lt;br/&gt;Updated: 2026-12-10T21:51:56+09:00&lt;br/&gt;本記事について
-構築・運用作業を自動化したいが、どのメニューに何を登録すればよいかを調べるところで時間がかかっている方に向けて書いています。Exastroが初めての方でも、自分の環境で同じ手順を試せるようにしています。
-利用環境
-
-項目
-バージョン
-
-Exast...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:01060d810f34862d2ec1</id>
-    <title>はじめてのS3ファイル保存｜どこまで共通化し、flociで何をテストするか</title>
-    <link rel="alternate" href="https://qiita.com/masashige0904/items/01060d810f34862d2ec1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-03T11:22:12+09:00</updated>
-    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/masashige0904&quot;&gt;masashige0904&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T11:22:12+09:00&lt;br/&gt;Updated: 2026-12-03T11:22:12+09:00&lt;br/&gt;この記事はこんな人におすすめ
-
-S3でのファイル保存を初めて設計する方
-共通化の範囲とローカルでのテスト方法に迷っている方
-
-この記事で得られること
-
-認可・キーの決定・DBへの記録と、保存操作を分ける考え方
-取得用の署名付きURLと、Docker内外の接続先を設計す...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:385b2c7ef5fbd074e6e2</id>
-    <title>情報漏えいを公表しないリスクの要点整理</title>
-    <link rel="alternate" href="https://qiita.com/Maruo110/items/385b2c7ef5fbd074e6e2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-21T20:51:38+09:00</updated>
-    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Maruo110&quot;&gt;Maruo110&lt;/a&gt;&lt;br/&gt;Published: 2026-11-21T20:51:38+09:00&lt;br/&gt;Updated: 2026-11-21T20:51:38+09:00&lt;br/&gt;業務でセキュリティ動向を追う中で、情報漏えいの公表が毎日のように目につく。
-ただ、公表されているのは被害を受けた企業の一部だけだと思う。
-今はそれでも回っているが、前提が崩れつつある。自戒を込めて整理する。
-先にキーワードを出す。
-
-情報漏えい
-個人情報保護委員会への報告
-...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:76562c5c80032ad9e962</id>
-    <title>Agent Harnessを理解するために、150行ほどのPythonで自作してみた</title>
-    <link rel="alternate" href="https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-19T17:28:17+09:00</updated>
-    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yamamoto_a_genee&quot;&gt;yamamoto_a_genee&lt;/a&gt;&lt;br/&gt;Published: 2026-11-19T17:28:17+09:00&lt;br/&gt;Updated: 2026-11-19T17:28:17+09:00&lt;br/&gt;はじめに
-Claude Code、OpenAI Codex、OpenCode などの AI Coding Agent を使う機会が増えました。コードを読み、ファイルを編集し、テストを実行し、エラーを直す。複数のステップを自律的にこなしてくれます。
-ただ、使っていると疑問が...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:8efff0925c0994dda6ee</id>
-    <title>AIっぽい日本語を直すスキル yomiyasu-mini を Microsoft Copilot の色々なところで使ってみた</title>
-    <link rel="alternate" href="https://qiita.com/Oyu3m/items/8efff0925c0994dda6ee?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-18T23:25:15+09:00</updated>
-    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Oyu3m&quot;&gt;Oyu3m&lt;/a&gt;&lt;br/&gt;Published: 2026-11-17T22:52:59+09:00&lt;br/&gt;Updated: 2026-11-18T23:25:15+09:00&lt;br/&gt;前提
-この記事は2026/11/16時点での公開情報や動作を私なりにまとめたものとなります。
-正確な情報はご自身でご確認ください。
-
-AIっぽい日本語を直してくれる「yomiyasu」
-Copilot に文章を書かせると、なんだか「AIっぽい日本語」になりますよねえ…
-「...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:21c4ad96de4d8df2f047</id>
-    <title>周回遅れ？インフラエンジニア、今さら GitHub Copilot app を使い始める！？</title>
-    <link rel="alternate" href="https://qiita.com/carol0226/items/21c4ad96de4d8df2f047?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-09T21:43:48+09:00</updated>
-    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/carol0226&quot;&gt;carol0226&lt;/a&gt;&lt;br/&gt;Published: 2026-11-07T06:05:58+09:00&lt;br/&gt;Updated: 2026-11-09T21:43:48+09:00&lt;br/&gt;はじめに
-周りはみんな使っている。でも、私は使えなかった
-私の周りには、Microsoft MVP や、AI をフル活用されている方々がいます。
-やまぱん (@aktsmm) さん、Yuya (@yuyanz) さん、あいぼーい(@iboy)さん。
-みんな GitHub ...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:1c6d0ae4400ca2b4bae3</id>
-    <title>【マンガ】はじめてのインデータベースAI～ベクトル検索・RAGからAIエージェントまで～（コミカライズ版）</title>
-    <link rel="alternate" href="https://qiita.com/yuji-arakawa/items/1c6d0ae4400ca2b4bae3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-11-05T08:04:03+09:00</updated>
-    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yuji-arakawa&quot;&gt;yuji-arakawa&lt;/a&gt;&lt;br/&gt;Published: 2026-11-05T08:04:01+09:00&lt;br/&gt;Updated: 2026-11-05T08:04:03+09:00&lt;br/&gt;表紙・紹介・目次の文字をテキストで読む
-データのそばに、AIを。
-アイと先輩の保守支援システム設計
-制作・原作：荒川裕二（日本オラクル）
-このマンガについて
-保守窓口の支援システムを任された新人エンジニアの青山アイが、同じ開発チームの先輩の神宮寺と、文書検索・契約照...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:3ce4e1c1a39db64c5c32</id>
-    <title>0から学ぶセキュリティの基礎　~XSS編~</title>
-    <link rel="alternate" href="https://qiita.com/Pigeon_gate/items/3ce4e1c1a39db64c5c32?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-10-30T11:24:34+09:00</updated>
-    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Pigeon_gate&quot;&gt;Pigeon_gate&lt;/a&gt;&lt;br/&gt;Published: 2026-10-30T11:24:34+09:00&lt;br/&gt;Updated: 2026-10-30T11:24:34+09:00&lt;br/&gt;はじめに
-前回はCSRFについて学んだが、その特徴として攻撃者は「ユーザーの認証情報を知らない」「ブラウザとサーバーの通信の中身も読めない」という点があった。
-攻撃者にできるのは、ログイン済みのブラウザに、本人の意図しないリクエストを送らせることまでだった。
-もちろんOW...</summary>
   </entry>
 </feed>
