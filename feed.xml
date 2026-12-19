@@ -287,6 +287,15 @@ Playloadの基本仕様は以下...</summary>
 記事によると、Claudeは最近、新しい惑星...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:82b7c66f88d19788bbb9</id>
+    <title>シマウマってバーコードリーダーで読み取れるのでは...?</title>
+    <link rel="alternate" href="https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-17T16:29:48+09:00</updated>
+    <summary type="html">Likes: 78&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/oyashimi_c&quot;&gt;oyashimi_c&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T16:26:54+09:00&lt;br/&gt;Updated: 2026-12-17T16:29:48+09:00&lt;br/&gt;はじめに
+ちょくちょくx(twitter)でバズっているサバンナのオアシスを永遠に垂れ流しているYoutube Liveがあるのですが、キリンや見たことない形の動物、鳥などいろんな生き物が登場して面白いんですよね。
+ぼーっと見てたらシマウマの群れっぽいのが乱入してきました...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:d68fe6425f285f78b738</id>
     <title>今すぐLeanを使ってください</title>
     <link rel="alternate" href="https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -314,15 +323,6 @@ LLMが書いた論理式を読んで、それが自分の意図した...</summar
     <summary type="html">Likes: 72&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kakunin_san&quot;&gt;kakunin_san&lt;/a&gt;&lt;br/&gt;Published: 2026-12-13T17:08:22+09:00&lt;br/&gt;Updated: 2026-12-15T18:44:53+09:00&lt;br/&gt;はじめに
 ネットワークやサーバーの運用をしていると、「いま自分が見えているIPアドレスは？」「このドメインのDNS、伝播した？」「この機器、いつ保守切れだっけ？」みたいな、ちょっとした確認作業が毎日発生します。
 既存のツールサイトには長年お世話になってきましたが、スマホで...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:82b7c66f88d19788bbb9</id>
-    <title>シマウマってバーコードリーダーで読み取れるのでは...?</title>
-    <link rel="alternate" href="https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-17T16:29:48+09:00</updated>
-    <summary type="html">Likes: 71&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/oyashimi_c&quot;&gt;oyashimi_c&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T16:26:54+09:00&lt;br/&gt;Updated: 2026-12-17T16:29:48+09:00&lt;br/&gt;はじめに
-ちょくちょくx(twitter)でバズっているサバンナのオアシスを永遠に垂れ流しているYoutube Liveがあるのですが、キリンや見たことない形の動物、鳥などいろんな生き物が登場して面白いんですよね。
-ぼーっと見てたらシマウマの群れっぽいのが乱入してきました...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:fc650d475b98a76468cb</id>
@@ -1611,17 +1611,6 @@ RDS暗号化、WAF、GuardDutyなどの名前は知っているが、何を防�
 今回...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:f7c44c74e437875b1399</id>
-    <title>テーブル定義書・ER図を自動生成して、AIにテーブル構造を答えさせるツールを作ってみた</title>
-    <link rel="alternate" href="https://qiita.com/ebichan_88/items/f7c44c74e437875b1399?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-10-17T22:25:24+09:00</updated>
-    <summary type="html">Likes: 26&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/ebichan_88&quot;&gt;ebichan_88&lt;/a&gt;&lt;br/&gt;Published: 2026-10-17T18:15:15+09:00&lt;br/&gt;Updated: 2026-10-17T22:25:24+09:00&lt;br/&gt;はじめに
-テーブル定義書・ER図を自動生成し、AIにテーブル構造を答えさせるツール「dbxray」を作成したので紹介します。
-業務であまり詳しくないサブシステムのテーブル構造をキャッチアップするため、過去に作成したテーブル定義書の出力ツールを改良しました。
-
-以前【Po...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:22f21fe6073b5d27c0ac</id>
     <title>ExastroのAIアシスタントでパラメータシートを作成し、Ansible Playbookの変数連携から実行までを行う手順</title>
     <link rel="alternate" href="https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -2115,5 +2104,14 @@ Microsoft 365 Copilot のエージェントビルダーに「スキル」を追�
 私はよく書いています。
 しかも、直ったかどうかをあとで見に行って、コメントを「解決」にするところまで人の仕事です。
 2026年9...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:19084b14eaf5eb15dc2e</id>
+    <title>ADK で、ツールを自分で選ぶ AI エージェントを作る</title>
+    <link rel="alternate" href="https://qiita.com/tkjaui/items/19084b14eaf5eb15dc2e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-17T07:11:15+09:00</updated>
+    <summary type="html">Likes: 22&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/tkjaui&quot;&gt;tkjaui&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T07:11:15+09:00&lt;br/&gt;Updated: 2026-12-17T07:11:15+09:00&lt;br/&gt;はじめに
+「AI エージェント」という言葉はよく聞くものの、実際に何がどう動いているのかは、自分で作ってみないとなかなかイメージできません。
+そこで、Google の Agent Development Kit（ADK） を使い、手元の Mac だけで小さなエージェントを...</summary>
   </entry>
 </feed>
