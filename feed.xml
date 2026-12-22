@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://komasayuki.github.io/qiita_high_likes_rss/feed.xml</id>
   <title>Qiita 人気記事 filtered</title>
-  <updated>2026-12-21T16:08:31+09:00</updated>
+  <updated>2026-12-22T07:07:22+09:00</updated>
   <link rel="self" href="https://komasayuki.github.io/qiita_high_likes_rss/feed.xml"/>
   <link rel="alternate" href="https://komasayuki.github.io/qiita_high_likes_rss/index.html"/>
   <subtitle>Qiita popular items filtered by likes threshold</subtitle>
@@ -381,16 +381,6 @@ Skill、便利ですよね
     <summary type="html">Likes: 65&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Dingu-suke&quot;&gt;Dingu-suke&lt;/a&gt;&lt;br/&gt;Published: 2026-11-09T16:45:09+09:00&lt;br/&gt;Updated: 2026-11-11T11:03:51+09:00&lt;br/&gt;AI にテストを書いてもらって、「すべてのテストが通りました」と返ってくる。最近はこれが日常になりました。ただ、そのテストが 本当に何かを確かめているのか と聞かれると、正直、自信を持って答えられない。緑のチェックが並んでいるだけで、壊れても気づかないテストかもしれないから...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:d78130c065835a6343a5</id>
-    <title>古くさいと思っていた報連相を、PMになってから今一度考えた話</title>
-    <link rel="alternate" href="https://qiita.com/fe1ix/items/d78130c065835a6343a5?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-10-20T10:03:59+09:00</updated>
-    <summary type="html">Likes: 64&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/fe1ix&quot;&gt;fe1ix&lt;/a&gt;&lt;br/&gt;Published: 2026-10-20T10:03:59+09:00&lt;br/&gt;Updated: 2026-10-20T10:03:59+09:00&lt;br/&gt;はじめに
-報連相。報告・連絡・相談。
-正直に言うと、僕はこの言葉がちょっと苦手でした。新人研修で最初に習うやつ。部下が上司に気をつかって、こまめに顔色をうかがうためのやつ。そんなイメージがあったんです。
-チームの若手から「報連相って、もう古いですよね」と言われたときも、内...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:03793af6db23880aa29b</id>
     <title>AIで自分の仕事は速くなった。でもチームの仕事は？</title>
     <link rel="alternate" href="https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -560,6 +550,14 @@ AIの台頭で、新卒の勉強する機会が減るという話をよく聞き
 調べる...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:20c6cb5f457bd52b9a46</id>
+    <title>みんなでおしゃべりクソ野郎になろう 〜 Speaking能力アゲアゲ会のご紹介</title>
+    <link rel="alternate" href="https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-20T14:53:45+09:00</updated>
+    <summary type="html">Likes: 50&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/rmrf&quot;&gt;rmrf&lt;/a&gt;&lt;br/&gt;Published: 2026-12-20T14:53:45+09:00&lt;br/&gt;Updated: 2026-12-20T14:53:45+09:00&lt;br/&gt;エンジニアのアウトプットは増えたむしろ減っていないか？
+コーディングAIエージェントを導入し、その費用対効果を説明する責任を負う立場として、私が働いているSapeetの社内関係者に対して、「以前に比較して明らかにエンジニアがソフトウェアを生み出す速度が速くなり、その結果...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:b23e578d820d411bcb92</id>
     <title>コピペでSSHしていた初心者が、仕組みから学び直してみる</title>
     <link rel="alternate" href="https://qiita.com/Yuzuki-ki/items/b23e578d820d411bcb92?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -596,14 +594,6 @@ AIの台頭で、新卒の勉強する機会が減るという話をよく聞き
     <summary type="html">Likes: 47&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/minorun365&quot;&gt;minorun365&lt;/a&gt;&lt;br/&gt;Published: 2026-12-09T04:46:34+09:00&lt;br/&gt;Updated: 2026-12-09T04:46:34+09:00&lt;br/&gt;AIエージェント向けの新仕様が登場！
 AI エージェントに外部サービスを使わせるとき、API キーを環境変数に入れて渡していませんか？ 1体ならそれで済みますが、何体も動かし始めると、同じキーの使い回しが気になってきますよね。
 そんな中、日本時間の12月9日未明に Ant...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:20c6cb5f457bd52b9a46</id>
-    <title>みんなでおしゃべりクソ野郎になろう 〜 Speaking能力アゲアゲ会のご紹介</title>
-    <link rel="alternate" href="https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-20T14:53:45+09:00</updated>
-    <summary type="html">Likes: 46&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/rmrf&quot;&gt;rmrf&lt;/a&gt;&lt;br/&gt;Published: 2026-12-20T14:53:45+09:00&lt;br/&gt;Updated: 2026-12-20T14:53:45+09:00&lt;br/&gt;エンジニアのアウトプットは増えたむしろ減っていないか？
-コーディングAIエージェントを導入し、その費用対効果を説明する責任を負う立場として、私が働いているSapeetの社内関係者に対して、「以前に比較して明らかにエンジニアがソフトウェアを生み出す速度が速くなり、その結果...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:be8931f6af7a2791d10f</id>
@@ -895,13 +885,14 @@ AIが書いたコード、差分を全部読むのはもう限界
 AIに「なぜ正しいの？」と聞いても、その説明が正...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:6d5b58ad0cb832d2a4c5</id>
-    <title>AI時代の開発プロセスとチームのあり方を考える</title>
-    <link rel="alternate" href="https://qiita.com/kizuku_tabata/items/6d5b58ad0cb832d2a4c5?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-10-20T13:15:48+09:00</updated>
-    <summary type="html">Likes: 38&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kizuku_tabata&quot;&gt;kizuku_tabata&lt;/a&gt;&lt;br/&gt;Published: 2026-10-20T13:15:47+09:00&lt;br/&gt;Updated: 2026-10-20T13:15:48+09:00&lt;br/&gt;はじめに
-最近、Claude CodeやCodexといったAIコーディングツールを、ツール開発や提案用のPoC（概念実証）開発で活用する機会が増えてきました。
-また、Google Apps Script（GAS）を使ったちょっとした業務改善などでも、AIを活用することがあ...</summary>
+    <id>tag:qiita.com,2026:1942de7dd1d55529b29c</id>
+    <title>AIが書く時代、エンジニアの仕事は「読んで責任を持つこと」になった</title>
+    <link rel="alternate" href="https://qiita.com/iwata_at/items/1942de7dd1d55529b29c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-21T07:12:04+09:00</updated>
+    <summary type="html">Likes: 37&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/iwata_at&quot;&gt;iwata_at&lt;/a&gt;&lt;br/&gt;Published: 2026-12-21T07:12:04+09:00&lt;br/&gt;Updated: 2026-12-21T07:12:04+09:00&lt;br/&gt;エンジニアを30年近くやっています。この1〜2年、仕事の進め方が以前とまったく別物になりました。この記事では、AIの使い方ではなく、使ってみて見えてきた課題と、その向き合い方について書きます。
+
+使い始めは「検索の置き換え」だった
+私のプロジェクトでの役割上、AIでコードを...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:2e3a47da2b8a4e62ed55</id>
@@ -1021,6 +1012,17 @@ Sapeetでアルゴリズムエンジニアをしている北川です。今回�
 今回...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:93fc04fb11fdbf146566</id>
+    <title>年末の大掃除として、自宅のUSBケーブル22本をUSBテスターで測って9本捨てた</title>
+    <link rel="alternate" href="https://qiita.com/Suemura/items/93fc04fb11fdbf146566?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-21T07:08:47+09:00</updated>
+    <summary type="html">Likes: 34&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Suemura&quot;&gt;Suemura&lt;/a&gt;&lt;br/&gt;Published: 2026-12-21T07:08:47+09:00&lt;br/&gt;Updated: 2026-12-21T07:08:47+09:00&lt;br/&gt;はじめに
+最近ではUSB Type-Cが広く普及し、スマートフォンやPC、イヤホン、その他さまざまな電子機器を同じ形状の端子で充電できるようになりました。
+以前と比べて便利になった一方で、USBケーブルを使っていて、こんなことを思ったことはないでしょうか。
+
+このケーブル...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:b80e805ae2b71a61a10d</id>
     <title>個人契約してるClaudeのトークン、余らせてない？どうせなら勝手に使い切らせよう！</title>
     <link rel="alternate" href="https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1104,20 +1106,6 @@ C#のソースコードを...</summary>
 あるなら、あなたのCLA...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:f0ed9ec5cff12106978e</id>
-    <title>怠惰の化身が資格取得するための勉強の習慣を身につけるまで</title>
-    <link rel="alternate" href="https://qiita.com/giganticsaki_A/items/f0ed9ec5cff12106978e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-10-20T11:12:08+09:00</updated>
-    <summary type="html">Likes: 33&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/giganticsaki_A&quot;&gt;giganticsaki_A&lt;/a&gt;&lt;br/&gt;Published: 2026-10-20T11:12:07+09:00&lt;br/&gt;Updated: 2026-10-20T11:12:08+09:00&lt;br/&gt;はじめに
-私は勉強が嫌いです。
-一生分の「勉強に使える集中力」は学生時代に使い果たしました。
-仕事が終わったら酒を飲みたい。
-できれば何もしたくない。
-休みの日は寝たい。
-そもそも勉強が嫌いなので、仕事以外の時間まで勉強したくない。
-とはいえ、エンジニアとして働いている以...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:1b4ca4a6feda116f1326</id>
     <title>AIテスト設計の運用を広げる前に、レビュー工数の増加を抑えた話</title>
     <link rel="alternate" href="https://qiita.com/gemmm/items/1b4ca4a6feda116f1326?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1178,17 +1166,6 @@ Claudeを使い始めたので、実際に試した作業効率の上がりそ�
 この記事の特徴は、1つの Terraform コードを通して試していることです。
 
 構成図の画像を貼る → Terraform が9ファイル・573行出てくる → /go...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:93fc04fb11fdbf146566</id>
-    <title>年末の大掃除として、自宅のUSBケーブル22本をUSBテスターで測って9本捨てた</title>
-    <link rel="alternate" href="https://qiita.com/Suemura/items/93fc04fb11fdbf146566?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-21T07:08:47+09:00</updated>
-    <summary type="html">Likes: 31&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Suemura&quot;&gt;Suemura&lt;/a&gt;&lt;br/&gt;Published: 2026-12-21T07:08:47+09:00&lt;br/&gt;Updated: 2026-12-21T07:08:47+09:00&lt;br/&gt;はじめに
-最近ではUSB Type-Cが広く普及し、スマートフォンやPC、イヤホン、その他さまざまな電子機器を同じ形状の端子で充電できるようになりました。
-以前と比べて便利になった一方で、USBケーブルを使っていて、こんなことを思ったことはないでしょうか。
-
-このケーブル...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:35164a0b9bbb9c7b0658</id>
@@ -1352,6 +1329,15 @@ M5Stackとは小型のマイコンモジュールで、手軽にIoT開発がで�
 まずはコレをみてください。
 
 ということで、Windows95...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:8e2c9e76153dced4b703</id>
+    <title>Claude Codeで毎週1〜2分の機能説明動画を作っている話</title>
+    <link rel="alternate" href="https://qiita.com/subaru__sato/items/8e2c9e76153dced4b703?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-22T07:07:22+09:00</updated>
+    <summary type="html">Likes: 28&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/subaru__sato&quot;&gt;subaru__sato&lt;/a&gt;&lt;br/&gt;Published: 2026-12-22T07:07:22+09:00&lt;br/&gt;Updated: 2026-12-22T07:07:22+09:00&lt;br/&gt;はじめに
+こんにちは、SapeetでPdMをしている佐藤です。
+私のチームでは毎週金曜に、営業やカスタマーサクセスのメンバー向けの定例で、その週のリリースを説明しています。少し前まで私は、定例の前にリリース内容を一つずつ確認し、デモ用の環境を用意して説明の流れを軽くシミュ...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:8c8974966d4660691e0e</id>
@@ -1531,6 +1517,18 @@ SPLとは
 はじめに
 今年もアドベントカレンダーの季節がやってまいりました。今年は 1 日目を担当させていただきます。
 去年は、チャットで使う AI にプロンプトを投げなが...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:6bd29478efe91356ec42</id>
+    <title>Claude Codeの「スキル」でテストケース作成を自動化したら、1機能あたり2人日ほど工数削減できた話</title>
+    <link rel="alternate" href="https://qiita.com/over_/items/6bd29478efe91356ec42?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-21T07:07:53+09:00</updated>
+    <summary type="html">Likes: 26&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/over_&quot;&gt;over_&lt;/a&gt;&lt;br/&gt;Published: 2026-12-21T07:07:53+09:00&lt;br/&gt;Updated: 2026-12-21T07:07:53+09:00&lt;br/&gt;▼はじめに
+
+ゲーム開発のQAを担当しています、over_ です。
+普段はテスト設計 / スケジュール管理といったタスクを担当しています。
+昨今、社内ではAIの話題で持ちきりになっています。
+そんな中、テストケース作成にAIを活用しているQAメンバーがいることを知りました...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:99cc9922d123b5308bb4</id>
@@ -1787,6 +1785,15 @@ Museに聞いたら、タグってちゃんと効果あるみたいで...</summa
     <updated>2026-10-22T12:58:02+09:00</updated>
     <summary type="html">Likes: 25&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kotowazaman&quot;&gt;kotowazaman&lt;/a&gt;&lt;br/&gt;Published: 2026-10-22T12:50:13+09:00&lt;br/&gt;Updated: 2026-10-22T12:58:02+09:00&lt;br/&gt;PHPの緊急脆弱性（通称PHP2Shell、CVE-2026-109618 / CVE-2026-109619）について、仕組みと対応チェックリストをまとめた記事を書きました。
 対応方法のまとめが主な内容だったのですが、その後も続いている反応の中で、気になる声がいくつも目に...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:dd68340ea6cc9a30afc6</id>
+    <title>Lean 4を用いてMリーグ（麻雀）ルールを形式化したところ、考慮漏れを発見した</title>
+    <link rel="alternate" href="https://qiita.com/shosy/items/dd68340ea6cc9a30afc6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-20T10:56:07+09:00</updated>
+    <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/shosy&quot;&gt;shosy&lt;/a&gt;&lt;br/&gt;Published: 2026-12-19T23:33:09+09:00&lt;br/&gt;Updated: 2026-12-20T10:56:07+09:00&lt;br/&gt;TL;DR
+
+四人麻雀アプリを作るため、麻雀プロリーグであるMリーグのルールをもとにモデルと仕様をLean 4で書き起こし、AIエージェントの書いた実装がその仕様を満たすことを検証した。その過程で、点数をどう計算するのか、ルールを読んでも決められない場面に気づいた。具体的...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:2663c9c3fcc8b2245d20</id>
@@ -2102,14 +2109,5 @@ Ansible で定型作業を自動化しているが、Playbook の品質がそろ
 Pythonのプロジェクトを作成し、Anthropicの公式SDKをインストールします。
 uv init app --python 3.13 --no-package
 c...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:3dec10762fcc224d9133</id>
-    <title>誤ってマルウェアを実行してしまった私が、AIとREA（Reverse Engineer Anything）に救われた話</title>
-    <link rel="alternate" href="https://qiita.com/TOMOSIA-LinhND/items/3dec10762fcc224d9133?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-10-30T18:45:50+09:00</updated>
-    <summary type="html">Likes: 23&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/TOMOSIA-LinhND&quot;&gt;TOMOSIA-LinhND&lt;/a&gt;&lt;br/&gt;Published: 2026-10-30T18:45:50+09:00&lt;br/&gt;Updated: 2026-10-30T18:45:50+09:00&lt;br/&gt;マルウェアおよびC2サーバーに関する警告
-本記事は、Google検索やRedditで見つけた CxxCxx Pro のアクティベーター（有効化ツール）を装ったマルウェアを、私が実際にダウンロード・実行してしまった際の体験談と解析記録です。
-安全のため、以下に記載する配布...</summary>
   </entry>
 </feed>
