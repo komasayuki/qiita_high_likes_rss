@@ -321,8 +321,8 @@
       "published": "2026-12-21T22:21:30+09:00",
       "updated": "2026-12-21T22:21:30+09:00",
       "author_name": "KyoyaNishida",
-      "likes_count": 16,
-      "last_seen": "2026-12-22T16:39:29.094942579+00:00"
+      "likes_count": 26,
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "0e72c0b925b75f1c28c9",
@@ -359,18 +359,6 @@
       "author_name": "katohiro_fi",
       "likes_count": 18,
       "last_seen": "2026-12-18T06:27:41.007224727+00:00"
-    },
-    {
-      "key": "10ddecde5fb1d032f17c",
-      "item_id": "10ddecde5fb1d032f17c",
-      "title": "【緊急】PHPの重大脆弱性2件(CVE-2026-109618 / 109619)を安全にアップデートする方法",
-      "link": "https://qiita.com/superdora-cloud/items/10ddecde5fb1d032f17c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "はじめに\n2026年10月21日(日本時間の夜)、PHP公式から 認証なしでリモートコード実行(RCE)が可能になる重大な脆弱性2件 の修正版がリリースされました。通称「PHP2Shell」と呼ばれています。\n脆弱性のCVE番号が10月20日に事前流出したため、PHP開発...",
-      "published": "2026-10-21T23:17:51+09:00",
-      "updated": "2026-10-22T19:29:10+09:00",
-      "author_name": "superdora-cloud",
-      "likes_count": 11,
-      "last_seen": "2026-10-24T18:04:12.428821422+00:00"
     },
     {
       "key": "10fb9a2b0a10fe2fa16e",
@@ -430,7 +418,7 @@
       "updated": "2026-12-23T07:06:22+09:00",
       "author_name": "na-tamura",
       "likes_count": 15,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "12528d550cf92a24f678",
@@ -550,7 +538,7 @@
       "updated": "2026-12-23T10:00:07+09:00",
       "author_name": "ta-ito0611",
       "likes_count": 18,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "16f9ecf9b39cf4ca7710",
@@ -574,7 +562,7 @@
       "updated": "2026-12-23T07:05:00+09:00",
       "author_name": "ko-kawakami",
       "likes_count": 15,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "173ca20333237f06e887",
@@ -634,7 +622,7 @@
       "updated": "2026-12-21T07:12:04+09:00",
       "author_name": "iwata_at",
       "likes_count": 84,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "1943231ecbc4fce68268",
@@ -646,7 +634,7 @@
       "updated": "2026-12-24T01:58:06+09:00",
       "author_name": "lychee1223_Lab",
       "likes_count": 66,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "1a043190d8f00d2ebda6",
@@ -1065,8 +1053,8 @@
       "published": "2026-12-22T14:53:32+09:00",
       "updated": "2026-12-22T14:53:32+09:00",
       "author_name": "KyoyaNishida",
-      "likes_count": 26,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "likes_count": 27,
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "24a331a81233382de831",
@@ -1390,7 +1378,7 @@
       "updated": "2026-12-23T07:06:15+09:00",
       "author_name": "sanshi",
       "likes_count": 13,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "2f976f190b59d295d21e",
@@ -1451,18 +1439,6 @@
       "author_name": "gyunyu_daisuki",
       "likes_count": 14,
       "last_seen": "2026-12-08T07:35:12.115082544+00:00"
-    },
-    {
-      "key": "30f290bf0f4fff021fb3",
-      "item_id": "30f290bf0f4fff021fb3",
-      "title": "PHP脆弱性php2shell対応、7.4本番を止めずに守った夜と実際の攻撃",
-      "link": "https://qiita.com/kenimo49/items/30f290bf0f4fff021fb3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "2026 年 10 月 21 日 21 時 55 分、高市総理が X にこう投稿しました。\n\n修正パッチを速やかに適用することが困難な場合は、例えばウェブサイト等を一時的に停止させることも、リスクを低減させるための有効策の一つと考えられます。\n(高市早苗 on X)\n\nP...",
-      "published": "2026-10-22T02:15:15+09:00",
-      "updated": "2026-10-22T12:19:12+09:00",
-      "author_name": "kenimo49",
-      "likes_count": 143,
-      "last_seen": "2026-10-24T18:04:12.428821422+00:00"
     },
     {
       "key": "310d5eff7fcbcbd044f7",
@@ -1701,8 +1677,8 @@
       "published": "2026-12-21T15:41:01+09:00",
       "updated": "2026-12-21T15:41:02+09:00",
       "author_name": "Blacpans",
-      "likes_count": 185,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "likes_count": 192,
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "3b833c5d1ff922c31461",
@@ -2074,7 +2050,7 @@
       "updated": "2026-12-22T14:12:38+09:00",
       "author_name": "Exastro-community",
       "likes_count": 21,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "45b3ebffb97b6cfc0f46",
@@ -2085,8 +2061,8 @@
       "published": "2026-12-23T08:22:47+09:00",
       "updated": "2026-12-23T08:22:47+09:00",
       "author_name": "hikarunwwwwwwwwwwwwwwww",
-      "likes_count": 21,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "likes_count": 22,
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "4601fcb9bdae271289b6",
@@ -2123,18 +2099,6 @@
       "author_name": "shahin0809",
       "likes_count": 14,
       "last_seen": "2026-11-27T08:09:59.643785980+00:00"
-    },
-    {
-      "key": "46f00fbe8b5bac009c1c",
-      "item_id": "46f00fbe8b5bac009c1c",
-      "title": "Amazon Linux 2023 の PHP を CVE-2026-109618 修正版へ先行ビルドする",
-      "link": "https://qiita.com/amu-kuroneko/items/46f00fbe8b5bac009c1c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "Amazon Linux 2023 の PHP を CVE-2026-109618 / 109619 の修正版へ自前ビルドで上げる（公式パッケージ配布前の暫定対応）\n\nはじめに\n2026-10-21 に PHP の修正版 8.2.35 / 8.3.36 / 8.4.27 ...",
-      "published": "2026-10-22T00:02:18+09:00",
-      "updated": "2026-10-22T00:06:05+09:00",
-      "author_name": "amu-kuroneko",
-      "likes_count": 17,
-      "last_seen": "2026-10-24T18:04:12.428821422+00:00"
     },
     {
       "key": "4720e785840df6958d6b",
@@ -2219,6 +2183,18 @@
       "author_name": "songchong",
       "likes_count": 15,
       "last_seen": "2026-11-24T17:31:06.463717263+00:00"
+    },
+    {
+      "key": "4af338b65b75ac79f7fe",
+      "item_id": "4af338b65b75ac79f7fe",
+      "title": "バンドマン採用でエンジニアになってみた件について",
+      "link": "https://qiita.com/shoki_takahashi_bd/items/4af338b65b75ac79f7fe?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "まぁノリで書いてみよう\nどうも、26卒でバンドマン採用で入社した者です。\nアドベントカレンダーなるものを書くことになり、さてどうしたものかと、、、\nとはいっても新卒なのでこの記事を見てくださる人達に自分を知ってもらうため、最初は簡単な自己紹介をしておきます。\n\n大学卒（情...",
+      "published": "2026-12-21T20:50:09+09:00",
+      "updated": "2026-12-21T20:50:09+09:00",
+      "author_name": "shoki_takahashi_bd",
+      "likes_count": 30,
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "4b0e3752764eb13f15be",
@@ -2350,7 +2326,7 @@
       "updated": "2026-12-22T23:26:32+09:00",
       "author_name": "na-tamura",
       "likes_count": 14,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "508e41441287240e1fd5",
@@ -2506,7 +2482,7 @@
       "updated": "2026-12-23T07:09:30+09:00",
       "author_name": "shinnosuke_takami",
       "likes_count": 30,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "5651b6499ca494ae9145",
@@ -2651,18 +2627,6 @@
       "author_name": "shahin0809",
       "likes_count": 20,
       "last_seen": "2026-12-07T07:51:35.337153549+00:00"
-    },
-    {
-      "key": "5aa037294434003db2db",
-      "item_id": "5aa037294434003db2db",
-      "title": "Codexに「承認待ちをDiscordに通知してほしい」と相談して、通知ツールを作ってみた",
-      "link": "https://qiita.com/shota_hirano/items/5aa037294434003db2db?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "はじめに\nCodexに作業をお願いしたあと、「今どこまで進んでいるかな？」と気になることはありませんか？\n特に知りたかったのが、承認待ちや入力待ちになったタイミングです。PCの前を離れていても、スマホで気づけるとうれしいですよね。\nそこで今回は、Codexに相談しながら、...",
-      "published": "2026-10-23T14:03:31+09:00",
-      "updated": "2026-10-23T14:03:32+09:00",
-      "author_name": "shota_hirano",
-      "likes_count": 11,
-      "last_seen": "2026-10-24T18:04:12.428821422+00:00"
     },
     {
       "key": "5b4638fab7f9aefbd81a",
@@ -2818,7 +2782,7 @@
       "updated": "2026-12-22T19:53:17+09:00",
       "author_name": "miyakawa38",
       "likes_count": 22,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "60129e68dfbc866648f2",
@@ -2938,7 +2902,7 @@
       "updated": "2026-12-23T07:04:40+09:00",
       "author_name": "Rocky_X",
       "likes_count": 16,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "65590daa94499e705850",
@@ -3107,6 +3071,18 @@
       "author_name": "hoshi_yama",
       "likes_count": 20,
       "last_seen": "2026-12-05T17:04:06.934481378+00:00"
+    },
+    {
+      "key": "6d884d56d294f862b146",
+      "item_id": "6d884d56d294f862b146",
+      "title": "Amazon Bedrock で、モデルごとに「入出力が AWS 側に保持されるか」を確かめる",
+      "link": "https://qiita.com/k-morita412/items/6d884d56d294f862b146?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\n皆さん、AI使ってますかー！！？\nAI を業務で使う上で、入力と出力が学習に使われないこと、保持されないことは重要です。\n最近 Amazon Bedrock を使っていて、1つ気になったことがありました。\nBedrock でモデルを呼ぶときに入出力が渡りうる先は...",
+      "published": "2026-12-23T13:52:06+09:00",
+      "updated": "2026-12-23T13:53:21+09:00",
+      "author_name": "k-morita412",
+      "likes_count": 11,
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "6e1ba6f47579d62303f6",
@@ -3299,6 +3275,18 @@
       "author_name": "Takashi_Matsuo",
       "likes_count": 15,
       "last_seen": "2026-12-04T07:48:09.146434521+00:00"
+    },
+    {
+      "key": "7538993e715464c27d48",
+      "item_id": "7538993e715464c27d48",
+      "title": "Gemini Decision 2 と生成モデル、問い合わせの振り分けで比べたら速さ19倍・料金30分の1だった",
+      "link": "https://qiita.com/fukagawahiroki/items/7538993e715464c27d48?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "この記事は KDDIアイレット Advent Calendar 2026 の 22 日目の記事です。\n\nはじめに\nDX開発事業部の深川です。\nGemini Decisions API については、すでに何本も記事が出ています（末尾の「関連記事」にまとめました）。そして 20...",
+      "published": "2026-12-22T07:04:41+09:00",
+      "updated": "2026-12-22T07:04:41+09:00",
+      "author_name": "fukagawahiroki",
+      "likes_count": 15,
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "75bf50a67ca5370ec6bf",
@@ -4030,7 +4018,7 @@
       "updated": "2026-12-23T15:45:34+09:00",
       "author_name": "kaz--sa",
       "likes_count": 18,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "8d9f0c8e81146d324fd5",
@@ -4249,6 +4237,18 @@
       "last_seen": "2026-11-05T12:11:01.125878584+00:00"
     },
     {
+      "key": "94667058ebe7a3bc2882",
+      "item_id": "94667058ebe7a3bc2882",
+      "title": "Figma Makeを使いこなす｜2つの作品づくりで分かったコツ",
+      "link": "https://qiita.com/horiuchi_51/items/94667058ebe7a3bc2882?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nFigma Makeは「プロンプトを1回書けば完成するツール」ではなく、「作りながら原因を突き止めて、具体的に直してもらうツール」だと分かりました。\n10月19日に開催されるFigma主催のハッカソン「Makeathon: Tokyo」に参加するため、練習として...",
+      "published": "2026-12-23T07:06:42+09:00",
+      "updated": "2026-12-23T07:06:42+09:00",
+      "author_name": "horiuchi_51",
+      "likes_count": 13,
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
+    },
+    {
       "key": "947721364c95d4951290",
       "item_id": "947721364c95d4951290",
       "title": "非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話",
@@ -4283,18 +4283,6 @@
       "author_name": "na-tamura",
       "likes_count": 13,
       "last_seen": "2026-12-04T07:48:09.146434521+00:00"
-    },
-    {
-      "key": "9746c5c262f994c1548c",
-      "item_id": "9746c5c262f994c1548c",
-      "title": "canvas上の文字にプロポーショナルメトリクスを適用したい！",
-      "link": "https://qiita.com/Kaitou/items/9746c5c262f994c1548c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "最初に結論\n\nCSS の font-feature-settings: \"palt\" 1; を使うことによって、実現できる可能性があります。\n\ncanvas で字詰したくありませんか？\n最近はなかなか使う機会もありませんが、使うとやっぱり便利な局面もあるHTMLのc...",
-      "published": "2026-10-23T10:05:08+09:00",
-      "updated": "2026-10-23T10:05:09+09:00",
-      "author_name": "Kaitou",
-      "likes_count": 12,
-      "last_seen": "2026-10-24T18:04:12.428821422+00:00"
     },
     {
       "key": "9757ad8bc2519d90913b",
@@ -4450,7 +4438,7 @@
       "updated": "2026-12-23T07:10:02+09:00",
       "author_name": "touka-io",
       "likes_count": 14,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "9ebb12ddc06afc622ed3",
@@ -4789,18 +4777,6 @@
       "last_seen": "2026-12-01T10:43:16.237307354+00:00"
     },
     {
-      "key": "aab621d31a8501617eb4",
-      "item_id": "aab621d31a8501617eb4",
-      "title": "「PHPなんて使ってるやつが悪い」と言っている輩が一番危ない",
-      "link": "https://qiita.com/kotowazaman/items/aab621d31a8501617eb4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "PHPの緊急脆弱性（通称PHP2Shell、CVE-2026-109618 / CVE-2026-109619）について、仕組みと対応チェックリストをまとめた記事を書きました。\n対応方法のまとめが主な内容だったのですが、その後も続いている反応の中で、気になる声がいくつも目に...",
-      "published": "2026-10-22T12:50:13+09:00",
-      "updated": "2026-10-22T12:58:02+09:00",
-      "author_name": "kotowazaman",
-      "likes_count": 25,
-      "last_seen": "2026-10-24T18:04:12.428821422+00:00"
-    },
-    {
       "key": "abc040a3c1a95492dc6c",
       "item_id": "abc040a3c1a95492dc6c",
       "title": "SnowflakeのデータをコピーせずにOracle AI Data Platform（AIDP）の外部カタログからSQLで読んでみてみた",
@@ -4894,7 +4870,7 @@
       "updated": "2026-12-23T04:16:25+09:00",
       "author_name": "shahin0809",
       "likes_count": 15,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "b05a8739d6f690527d1c",
@@ -5099,18 +5075,6 @@
       "author_name": "Elu_72b",
       "likes_count": 14,
       "last_seen": "2026-12-06T16:59:47.086788633+00:00"
-    },
-    {
-      "key": "b6a0743b070d7320c36d",
-      "item_id": "b6a0743b070d7320c36d",
-      "title": "「ドパ資料」の作り方",
-      "link": "https://qiita.com/kikuziro/items/b6a0743b070d7320c36d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "この記事を開いたあなたは「ドパガキ」もしくは「ドパおじ」いや「ドパおば」かもしれませんね。 いずれにしてもドーパミンがドバドバ出る資料を求めてここにたどり着いたものと推測します。そんなあなたのためにこの記事ではドパ資料の作り方を書いていきます。\n\n👀 対象読者\n\n技術記事を...",
-      "published": "2026-10-21T18:04:32+09:00",
-      "updated": "2026-10-21T18:07:55+09:00",
-      "author_name": "kikuziro",
-      "likes_count": 293,
-      "last_seen": "2026-10-24T18:04:12.428821422+00:00"
     },
     {
       "key": "b6d17933cc276dadf6d5",
@@ -5341,6 +5305,18 @@
       "last_seen": "2026-11-16T01:53:38.109382281+00:00"
     },
     {
+      "key": "be15bf4761d4e8e35556",
+      "item_id": "be15bf4761d4e8e35556",
+      "title": "社会人になっても勉強のやり方を教わっている話",
+      "link": "https://qiita.com/n0gu/items/be15bf4761d4e8e35556?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "今年4月に就職し学生から社会人となったわけですが、まだまだ「自立した社会人」と胸を張って言えないなぁと思います。\n特に、自分の良くないクセに自分で気が付くのは難しいと思います。\n\n私の現在の業務はこんな感じです。\n\n銀行システムの運用保守\n開発環境本番環境それぞれを動かして...",
+      "published": "2026-12-22T21:49:40+09:00",
+      "updated": "2026-12-22T21:49:40+09:00",
+      "author_name": "n0gu",
+      "likes_count": 27,
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
+    },
+    {
       "key": "be77af87766215ef1055",
       "item_id": "be77af87766215ef1055",
       "title": "AI時代なのに、なぜ私たちは昔の開発手法に戻っているのか？",
@@ -5373,8 +5349,8 @@
       "published": "2026-12-23T11:22:56+09:00",
       "updated": "2026-12-23T18:53:10+09:00",
       "author_name": "Michinosuke",
-      "likes_count": 128,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "likes_count": 136,
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "bf3ee5ff3982d8244bf4",
@@ -5593,6 +5569,18 @@
       "last_seen": "2026-12-22T01:19:33.782410875+00:00"
     },
     {
+      "key": "c8035421d201719a58e8",
+      "item_id": "c8035421d201719a58e8",
+      "title": "Google ADKを触ってみたら、Python1ファイルでAIエージェントが動いた",
+      "link": "https://qiita.com/evesquare/items/c8035421d201719a58e8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "TL;DR\n\nADK（Agent Development Kit）は、Google公式のAIエージェント開発フレームワーク\n\npip install google-adk して、Pythonファイル1つ書けばエージェントが動く\nツール連携は「ただのPython関数を渡すだ...",
+      "published": "2026-12-23T07:08:28+09:00",
+      "updated": "2026-12-23T07:08:28+09:00",
+      "author_name": "evesquare",
+      "likes_count": 11,
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
+    },
+    {
       "key": "c92358931e3bd5c69c48",
       "item_id": "c92358931e3bd5c69c48",
       "title": "数学の未解決問題に挑戦してみた",
@@ -5758,7 +5746,7 @@
       "updated": "2026-12-22T09:09:18+09:00",
       "author_name": "Ai-Fukiharu",
       "likes_count": 38,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "cde26fb9e2e91bc939a3",
@@ -6118,7 +6106,7 @@
       "updated": "2026-12-21T14:08:19+09:00",
       "author_name": "mattsershaw",
       "likes_count": 36,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "ddfc06d29245213b7c15",
@@ -6167,6 +6155,18 @@
       "author_name": "hesoten_msx",
       "likes_count": 11,
       "last_seen": "2026-12-09T05:34:25.887367821+00:00"
+    },
+    {
+      "key": "e13ed49ebd3251f0e9b5",
+      "item_id": "e13ed49ebd3251f0e9b5",
+      "title": "【OCIで考えるデータレジリエンス④】バックアップは「取れている」だけでなく「戻せる」まで ― ZRCVと導入事例で考える",
+      "link": "https://qiita.com/ymdtkops/items/e13ed49ebd3251f0e9b5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\n日本オラクル株式会社主催の「寺子屋 Oracle Cloud：WinStory 研究会」の参加レポート、4本目です。本記事では、1本目で紹介した3本柱のうち「戻せる状態にする」を取り上げ、バックアップから確実に戻すための考え方と、それを支えるOCIのサービス、導...",
+      "published": "2026-12-23T07:07:39+09:00",
+      "updated": "2026-12-23T07:07:39+09:00",
+      "author_name": "ymdtkops",
+      "likes_count": 11,
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "e1716d65c93ec70e6498",
@@ -6454,7 +6454,7 @@
       "updated": "2026-12-21T22:55:49+09:00",
       "author_name": "satoko28",
       "likes_count": 33,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "f24231fe7a023a9d219e",
@@ -6538,7 +6538,7 @@
       "updated": "2026-12-22T10:20:05+09:00",
       "author_name": "yhara-222",
       "likes_count": 41,
-      "last_seen": "2026-12-23T17:11:37.269166765+00:00"
+      "last_seen": "2026-12-23T22:50:02.389393305+00:00"
     },
     {
       "key": "f51d16b001651ccdbdbf",
