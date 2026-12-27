@@ -310,7 +310,7 @@
       "updated": "2026-12-25T07:09:23+09:00",
       "author_name": "futomaru",
       "likes_count": 49,
-      "last_seen": "2026-12-27T16:01:20.297023009+00:00"
+      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
     },
     {
       "key": "0c0b6b1a68e4af6e0c5e",
@@ -2889,8 +2889,8 @@
       "published": "2026-12-25T07:08:26+09:00",
       "updated": "2026-12-25T07:08:26+09:00",
       "author_name": "raphael-kawabata",
-      "likes_count": 13,
-      "last_seen": "2026-12-26T18:00:22.970957459+00:00"
+      "likes_count": 15,
+      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
     },
     {
       "key": "5b4638fab7f9aefbd81a",
@@ -2997,8 +2997,8 @@
       "published": "2026-12-27T10:25:29+09:00",
       "updated": "2026-12-27T10:25:29+09:00",
       "author_name": "yangon",
-      "likes_count": 31,
-      "last_seen": "2026-12-27T16:01:20.297023009+00:00"
+      "likes_count": 36,
+      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
     },
     {
       "key": "5e1fdb9f1b4e572b3b0a",
@@ -3237,8 +3237,8 @@
       "published": "2026-12-26T05:32:43+09:00",
       "updated": "2026-12-27T04:09:04+09:00",
       "author_name": "twsnmp",
-      "likes_count": 13,
-      "last_seen": "2026-12-27T16:01:20.297023009+00:00"
+      "likes_count": 14,
+      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
     },
     {
       "key": "662f4ddafac261257a78",
@@ -3310,7 +3310,7 @@
       "updated": "2026-12-25T23:45:07+09:00",
       "author_name": "WdknWdkn",
       "likes_count": 21,
-      "last_seen": "2026-12-27T16:01:20.297023009+00:00"
+      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
     },
     {
       "key": "6a6bbfefabd8b40cd5a0",
@@ -4487,6 +4487,18 @@
       "author_name": "uehaj",
       "likes_count": 13,
       "last_seen": "2026-12-09T05:34:25.887367821+00:00"
+    },
+    {
+      "key": "90cc2c20db45c24cacc2",
+      "item_id": "90cc2c20db45c24cacc2",
+      "title": "配送ステータスの二重送信と順序逆転をPostgreSQLで防ぐ冪等な更新API設計",
+      "link": "https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "配送ドライバーのスマホから送られるステータス更新は、電波が悪いと再送されたり、古い更新が後から届いたりします。この記事では、event_id と発生時刻を使って、二重送信と順序逆転で現在値が壊れないAPIを PostgreSQL と Express で作ります。\n\n背景\n私...",
+      "published": "2026-12-25T09:00:14+09:00",
+      "updated": "2026-12-25T09:00:14+09:00",
+      "author_name": "takumi_engineer",
+      "likes_count": 13,
+      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
     },
     {
       "key": "90e90bd0482c2e95f06e",
@@ -6910,7 +6922,7 @@
       "updated": "2026-12-25T07:05:08+09:00",
       "author_name": "r-haraguchi",
       "likes_count": 53,
-      "last_seen": "2026-12-27T16:01:20.297023009+00:00"
+      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
     },
     {
       "key": "e8a11dd95f319a1545d6",
@@ -7005,8 +7017,8 @@
       "published": "2026-12-25T07:14:56+09:00",
       "updated": "2026-12-25T07:14:56+09:00",
       "author_name": "daikt",
-      "likes_count": 12,
-      "last_seen": "2026-12-26T05:40:41.053175012+00:00"
+      "likes_count": 15,
+      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
     },
     {
       "key": "eb735c141b6e766996ed",
@@ -7090,7 +7102,7 @@
       "updated": "2026-12-27T09:33:27+09:00",
       "author_name": "jnchito",
       "likes_count": 10,
-      "last_seen": "2026-12-27T16:01:20.297023009+00:00"
+      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
     },
     {
       "key": "f18107f63bd8b4b27e7e",
