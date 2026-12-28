@@ -309,8 +309,8 @@
       "published": "2026-12-25T07:09:23+09:00",
       "updated": "2026-12-25T07:09:23+09:00",
       "author_name": "futomaru",
-      "likes_count": 49,
-      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
+      "likes_count": 51,
+      "last_seen": "2026-12-28T00:55:55.661992835+00:00"
     },
     {
       "key": "0c0b6b1a68e4af6e0c5e",
@@ -2889,8 +2889,8 @@
       "published": "2026-12-25T07:08:26+09:00",
       "updated": "2026-12-25T07:08:26+09:00",
       "author_name": "raphael-kawabata",
-      "likes_count": 15,
-      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
+      "likes_count": 16,
+      "last_seen": "2026-12-28T00:55:55.661992835+00:00"
     },
     {
       "key": "5b4638fab7f9aefbd81a",
@@ -2997,8 +2997,8 @@
       "published": "2026-12-27T10:25:29+09:00",
       "updated": "2026-12-27T10:25:29+09:00",
       "author_name": "yangon",
-      "likes_count": 36,
-      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
+      "likes_count": 41,
+      "last_seen": "2026-12-28T00:55:55.661992835+00:00"
     },
     {
       "key": "5e1fdb9f1b4e572b3b0a",
@@ -3238,7 +3238,7 @@
       "updated": "2026-12-27T04:09:04+09:00",
       "author_name": "twsnmp",
       "likes_count": 14,
-      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
+      "last_seen": "2026-12-28T00:55:55.661992835+00:00"
     },
     {
       "key": "662f4ddafac261257a78",
@@ -3309,8 +3309,8 @@
       "published": "2026-12-25T22:58:34+09:00",
       "updated": "2026-12-25T23:45:07+09:00",
       "author_name": "WdknWdkn",
-      "likes_count": 21,
-      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
+      "likes_count": 22,
+      "last_seen": "2026-12-28T00:55:55.661992835+00:00"
     },
     {
       "key": "6a6bbfefabd8b40cd5a0",
@@ -4497,8 +4497,8 @@
       "published": "2026-12-25T09:00:14+09:00",
       "updated": "2026-12-25T09:00:14+09:00",
       "author_name": "takumi_engineer",
-      "likes_count": 13,
-      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
+      "likes_count": 14,
+      "last_seen": "2026-12-28T00:55:55.661992835+00:00"
     },
     {
       "key": "90e90bd0482c2e95f06e",
@@ -6553,6 +6553,18 @@
       "last_seen": "2026-12-19T07:45:52.668696453+00:00"
     },
     {
+      "key": "d694dc46dd5c38ec6961",
+      "item_id": "d694dc46dd5c38ec6961",
+      "title": "列名バラバラのExcelをpandasで統合し、重複集計と再処理を防ぐ実装",
+      "link": "https://qiita.com/takumi_engineer/items/d694dc46dd5c38ec6961?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "複数のExcelを集計する自動化で一番壊れやすいのは、集計ロジックではなく「取り込み」です。列名の揺れ、金額の表記、同じファイルの二重投入で数字がずれます。この記事では、pandasとSQLiteでその3点を止める最小構成を、動くコードで示します。\n\n背景\n私は過去に、小売...",
+      "published": "2026-12-26T09:00:17+09:00",
+      "updated": "2026-12-26T09:00:17+09:00",
+      "author_name": "takumi_engineer",
+      "likes_count": 12,
+      "last_seen": "2026-12-28T00:55:55.661992835+00:00"
+    },
+    {
       "key": "d7a8c1821456a5db8464",
       "item_id": "d7a8c1821456a5db8464",
       "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？",
@@ -6922,7 +6934,7 @@
       "updated": "2026-12-25T07:05:08+09:00",
       "author_name": "r-haraguchi",
       "likes_count": 53,
-      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
+      "last_seen": "2026-12-28T00:55:55.661992835+00:00"
     },
     {
       "key": "e8a11dd95f319a1545d6",
@@ -7017,8 +7029,8 @@
       "published": "2026-12-25T07:14:56+09:00",
       "updated": "2026-12-25T07:14:56+09:00",
       "author_name": "daikt",
-      "likes_count": 15,
-      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
+      "likes_count": 16,
+      "last_seen": "2026-12-28T00:55:55.661992835+00:00"
     },
     {
       "key": "eb735c141b6e766996ed",
@@ -7101,8 +7113,8 @@
       "published": "2026-12-27T09:18:53+09:00",
       "updated": "2026-12-27T09:33:27+09:00",
       "author_name": "jnchito",
-      "likes_count": 10,
-      "last_seen": "2026-12-27T20:34:40.861310190+00:00"
+      "likes_count": 14,
+      "last_seen": "2026-12-28T00:55:55.661992835+00:00"
     },
     {
       "key": "f18107f63bd8b4b27e7e",
