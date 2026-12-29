@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://komasayuki.github.io/qiita_high_likes_rss/feed.xml</id>
   <title>Qiita 人気記事 filtered</title>
-  <updated>2026-12-29T19:02:24+09:00</updated>
+  <updated>2026-12-30T02:10:40+09:00</updated>
   <link rel="self" href="https://komasayuki.github.io/qiita_high_likes_rss/feed.xml"/>
   <link rel="alternate" href="https://komasayuki.github.io/qiita_high_likes_rss/index.html"/>
   <subtitle>Qiita popular items filtered by likes threshold</subtitle>
@@ -68,6 +68,14 @@ AIはプログラミングだけでなく、営業資料や発表資料まで作
 今年の1月から、僕は初めてチームリーダーになりました。そして、誰も話さない、空気の重いチームを作ってしまいました。そこから約1年。あの沈黙のチームが、「あったかいチーム」と言われるまでになりま...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:5dee7bc92749e8f714a1</id>
+    <title>みんな何かを作っているけど、誰も何も使っていない【個人開発】</title>
+    <link rel="alternate" href="https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-27T10:25:29+09:00</updated>
+    <summary type="html">Likes: 230&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yangon&quot;&gt;yangon&lt;/a&gt;&lt;br/&gt;Published: 2026-12-27T10:25:29+09:00&lt;br/&gt;Updated: 2026-12-27T10:25:29+09:00&lt;br/&gt;週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。
+公開ボタンを押す。Xに #個人開発 を付けてデモ...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:3abd99d4c08bfda86917</id>
     <title>読んだら♡を送りませんか、というご提案</title>
     <link rel="alternate" href="https://qiita.com/Blacpans/items/3abd99d4c08bfda86917?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -77,14 +85,6 @@ AIはプログラミングだけでなく、営業資料や発表資料まで作
 はじめに
 AIが隆盛している昨今、すっかり自分で調べることも少なくなり、最近はちょっとしたことならAIに聞いてハイ終わり、という人が世間では増えてきていると聞きます。
 実際、こち...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:5dee7bc92749e8f714a1</id>
-    <title>みんな何かを作っているけど、誰も何も使っていない【個人開発】</title>
-    <link rel="alternate" href="https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-27T10:25:29+09:00</updated>
-    <summary type="html">Likes: 211&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yangon&quot;&gt;yangon&lt;/a&gt;&lt;br/&gt;Published: 2026-12-27T10:25:29+09:00&lt;br/&gt;Updated: 2026-12-27T10:25:29+09:00&lt;br/&gt;週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。
-公開ボタンを押す。Xに #個人開発 を付けてデモ...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:17496db6ac5f64a5e61a</id>
@@ -694,6 +694,16 @@ AI エージェントに外部サービスを使わせるとき、API キーを�
 そんな中、日本時間の12月9日未明に Ant...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:edf1fb6f687d9326f448</id>
+    <title>「人が書きました」っていいよね</title>
+    <link rel="alternate" href="https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-29T19:02:24+09:00</updated>
+    <summary type="html">Likes: 46&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/jnchito&quot;&gt;jnchito&lt;/a&gt;&lt;br/&gt;Published: 2026-12-27T09:18:53+09:00&lt;br/&gt;Updated: 2026-12-29T19:02:24+09:00&lt;br/&gt;はじめに:自分の手で書くのは時間がかかる、が……
+昨日、『Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について』という記事を書きました。
+
+「さくっと書いてさくっと公開しよう。目標は1時間ぐらいかな」と思って書き始めたのですが、結...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:be8931f6af7a2791d10f</id>
     <title>VIVANT駆動開発</title>
     <link rel="alternate" href="https://qiita.com/RealFlair/items/be8931f6af7a2791d10f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -960,16 +970,6 @@ AIエージェントがコードを書くようになってから、やや時間
 ...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:edf1fb6f687d9326f448</id>
-    <title>「人が書きました」っていいよね</title>
-    <link rel="alternate" href="https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-29T19:02:24+09:00</updated>
-    <summary type="html">Likes: 40&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/jnchito&quot;&gt;jnchito&lt;/a&gt;&lt;br/&gt;Published: 2026-12-27T09:18:53+09:00&lt;br/&gt;Updated: 2026-12-29T19:02:24+09:00&lt;br/&gt;はじめに:自分の手で書くのは時間がかかる、が……
-昨日、『Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について』という記事を書きました。
-
-「さくっと書いてさくっと公開しよう。目標は1時間ぐらいかな」と思って書き始めたのですが、結...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:40d5ca4a52e985ea4fa2</id>
     <title>ロブロックスでゲーム開発に触れてみた</title>
     <link rel="alternate" href="https://qiita.com/ryo-ka-notti/items/40d5ca4a52e985ea4fa2?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1171,6 +1171,19 @@ AI のおかげで、個人でもサービスがすぐ作れるよう...</summar
 AIエージェントによる開発が当たり前になり、多くの現場でスピードを求められるようになりました。
 しかし、便利になったと感じると同時に、こんな瞬間はありませんでしたか？
 「一年前と比べて、ス...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:8c5c90881d557707a49f</id>
+    <title>実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した</title>
+    <link rel="alternate" href="https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-30T02:10:40+09:00</updated>
+    <summary type="html">Likes: 36&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/poruruba&quot;&gt;poruruba&lt;/a&gt;&lt;br/&gt;Published: 2026-12-28T02:04:48+09:00&lt;br/&gt;Updated: 2026-12-30T02:10:40+09:00&lt;br/&gt;ことの発端
+
+自分の家の周りを、3Dで再現して、徘徊してみたかった
+今年の冬休みの題材を探していた
+そんなとき、 @7mpy さんが素晴らしいオープンワールドのひな型を公開してくださっていた（これが一番大きい）
+
+（最近はAIコーディングがすごすぎて、自分の投稿の存在意義...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:f18107f63bd8b4b27e7e</id>
@@ -1382,19 +1395,6 @@ C#のソースコードを...</summary>
 ようこそ、AIZAP（アイザップ）へ。あなたの専属トレーナーです。
 さっそくですが、正直に答えてください。最近、Claudeに同じことを2回言いませんでしたか？「pnpm だって言ったよね？」と、チャットに打ち込んだことは？
 あるなら、あなたのCLA...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:8c5c90881d557707a49f</id>
-    <title>実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した</title>
-    <link rel="alternate" href="https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-29T17:08:26+09:00</updated>
-    <summary type="html">Likes: 32&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/poruruba&quot;&gt;poruruba&lt;/a&gt;&lt;br/&gt;Published: 2026-12-28T02:04:48+09:00&lt;br/&gt;Updated: 2026-12-29T17:08:26+09:00&lt;br/&gt;ことの発端
-
-自分の家の周りを、3Dで再現して、徘徊してみたかった
-今年の冬休みの題材を探していた
-そんなとき、 @7mpy さんが素晴らしいオープンワールドのひな型を公開してくださっていた（これが一番大きい）
-
-（最近はAIコーディングがすごすぎて、自分の投稿の存在意義...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:1b4ca4a6feda116f1326</id>
