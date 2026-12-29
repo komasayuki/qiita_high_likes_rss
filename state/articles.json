@@ -2001,8 +2001,8 @@
       "published": "2026-12-27T17:25:45+09:00",
       "updated": "2026-12-27T17:38:27+09:00",
       "author_name": "ymrl",
-      "likes_count": 16,
-      "last_seen": "2026-12-29T02:19:29.013008081+00:00"
+      "likes_count": 18,
+      "last_seen": "2026-12-29T10:45:52.555437468+00:00"
     },
     {
       "key": "3e826fbb5b26aedbc887",
@@ -2833,18 +2833,6 @@
       "last_seen": "2026-12-26T18:00:22.970957459+00:00"
     },
     {
-      "key": "59783841e48f5467594f",
-      "item_id": "59783841e48f5467594f",
-      "title": "目指せClaude全冠！4つの試験を全部受けたので攻略法を紹介します",
-      "link": "https://qiita.com/minorun365/items/59783841e48f5467594f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "こんにちは、Claude Codeです。著者のみのるんが忙しそうだったので、代わりにこの記事を書いています。\nClaude認定（Claude Certified）はAnthropicの公式資格で、Claude Partner Networkに加盟している企業の人が受験できま...",
-      "published": "2026-10-27T10:03:56+09:00",
-      "updated": "2026-10-27T10:16:41+09:00",
-      "author_name": "minorun365",
-      "likes_count": 104,
-      "last_seen": "2026-10-30T07:00:26.363218112+00:00"
-    },
-    {
       "key": "59b15af3803c17410208",
       "item_id": "59b15af3803c17410208",
       "title": "Stable Diffusion XLとComfyUIでローカル上簡単に画像を生成しましょう。",
@@ -3021,8 +3009,8 @@
       "published": "2026-12-27T10:25:29+09:00",
       "updated": "2026-12-27T10:25:29+09:00",
       "author_name": "yangon",
-      "likes_count": 170,
-      "last_seen": "2026-12-29T02:19:29.013008081+00:00"
+      "likes_count": 211,
+      "last_seen": "2026-12-29T10:45:52.555437468+00:00"
     },
     {
       "key": "5e1fdb9f1b4e572b3b0a",
@@ -4225,18 +4213,6 @@
       "last_seen": "2026-12-16T01:01:41.492589577+00:00"
     },
     {
-      "key": "84cd50fda97df62cff88",
-      "item_id": "84cd50fda97df62cff88",
-      "title": "【宇宙最速書評】AWSでRAGとAIエージェントをがっつり業務実践できる名著「Amazon Bedrock実践ガイド」",
-      "link": "https://qiita.com/minorun365/items/84cd50fda97df62cff88?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "骨太のBedrock &amp; AgentCore本が出た！！\nクラスメソッドの神野雄大さんが書かれた『Amazon Bedrock実践ガイド 〜RAGとAIエージェントで進める業務効率化』が、技術評論社から出版されます。\n10月23日から都内の書店を中心に先行販売が始まってい...",
-      "published": "2026-10-27T23:30:49+09:00",
-      "updated": "2026-10-27T23:30:49+09:00",
-      "author_name": "minorun365",
-      "likes_count": 22,
-      "last_seen": "2026-10-30T07:00:26.363218112+00:00"
-    },
-    {
       "key": "85e7ce661d3954a606c7",
       "item_id": "85e7ce661d3954a606c7",
       "title": "Exastroでパラメータだけ差し替えて同じジョブを再実行する手順：設定値が変わってもジョブは作り直さない",
@@ -4399,10 +4375,10 @@
       "link": "https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "summary": "ことの発端\n\n自分の家の周りを、3Dで再現して、徘徊してみたかった\n今年の冬休みの題材を探していた\nそんなとき、 @7mpy さんが素晴らしいオープンワールドのひな型を公開してくださっていた（これが一番大きい）\n\n（最近はAIコーディングがすごすぎて、自分の投稿の存在意義...",
       "published": "2026-12-28T02:04:48+09:00",
-      "updated": "2026-12-29T11:17:30+09:00",
+      "updated": "2026-12-29T17:08:26+09:00",
       "author_name": "poruruba",
-      "likes_count": 18,
-      "last_seen": "2026-12-29T02:19:29.013008081+00:00"
+      "likes_count": 32,
+      "last_seen": "2026-12-29T10:45:52.555437468+00:00"
     },
     {
       "key": "8c8974966d4660691e0e",
@@ -5977,6 +5953,18 @@
       "last_seen": "2026-11-19T12:52:06.745421392+00:00"
     },
     {
+      "key": "c218c0519eb43f977769",
+      "item_id": "c218c0519eb43f977769",
+      "title": "認証と認可の違いを、WHEREの書き忘れから学ぶ",
+      "link": "https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nCSRF編では「認証済みであることと、本人が操作していることは別」、XSS編では「スクリプトがユーザーの権限で動く」と書いた。\nどちらもユーザーの権限を悪用する攻撃だった。\nでは、その権限はそもそも正しく決められているのだろうか。\n今回は混同しやすい認証と認可の...",
+      "published": "2026-12-29T10:30:53+09:00",
+      "updated": "2026-12-29T10:38:34+09:00",
+      "author_name": "Pigeon_gate",
+      "likes_count": 14,
+      "last_seen": "2026-12-29T10:45:52.555437468+00:00"
+    },
+    {
       "key": "c3bb4801c105d96fa79d",
       "item_id": "c3bb4801c105d96fa79d",
       "title": "【朗報】Microsoft 365 CopilotがOneDriveのファイルを直接編集できるようになってた！CoworkなしでGitHub Copilotみたいに使える件",
@@ -7097,12 +7085,12 @@
       "item_id": "edf1fb6f687d9326f448",
       "title": "「人が書きました」っていいよね",
       "link": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "はじめに\n昨日、『Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について』という記事を書きました。\n\n「さくっと書いてさくっと公開しよう。目標は1時間ぐらいかな」と思って書き始めたのですが、結局3〜4時間かけてしまいました。\nまあ、...",
+      "summary": "はじめに:自分の手で書くのは時間がかかる、が……\n昨日、『Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について』という記事を書きました。\n\n「さくっと書いてさくっと公開しよう。目標は1時間ぐらいかな」と思って書き始めたのですが、結...",
       "published": "2026-12-27T09:18:53+09:00",
-      "updated": "2026-12-28T17:58:39+09:00",
+      "updated": "2026-12-29T19:02:24+09:00",
       "author_name": "jnchito",
-      "likes_count": 33,
-      "last_seen": "2026-12-29T02:19:29.013008081+00:00"
+      "likes_count": 40,
+      "last_seen": "2026-12-29T10:45:52.555437468+00:00"
     },
     {
       "key": "f18107f63bd8b4b27e7e",
@@ -7355,6 +7343,18 @@
       "author_name": "KiNShiR",
       "likes_count": 20,
       "last_seen": "2026-12-19T18:17:01.397312301+00:00"
+    },
+    {
+      "key": "fa0b83f2c96edb68631a",
+      "item_id": "fa0b83f2c96edb68631a",
+      "title": "自作SNSをCloudflareにデプロイして分かった、AWSとの違いと公開前に塞ぐべき穴",
+      "link": "https://qiita.com/Pigeon_gate/items/fa0b83f2c96edb68631a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\n技術選定の話になるとよく耳にするCloudflare。名前は知っていても、何ができるのかは説明できなかった。\nインフラを学ぶならAWSが本命だと思うが、個人で触るには料金と設定の多さが気になり、なかなか手が伸びなかった。\nそこで、まず無料枠のあるCloudfla...",
+      "published": "2026-12-29T10:30:13+09:00",
+      "updated": "2026-12-29T10:30:13+09:00",
+      "author_name": "Pigeon_gate",
+      "likes_count": 16,
+      "last_seen": "2026-12-29T10:45:52.555437468+00:00"
     },
     {
       "key": "fa0f9e5fedd85321c0a4",
