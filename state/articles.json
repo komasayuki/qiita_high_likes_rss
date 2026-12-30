@@ -373,18 +373,6 @@
       "last_seen": "2026-12-24T03:09:38.156617483+00:00"
     },
     {
-      "key": "0e72c0b925b75f1c28c9",
-      "item_id": "0e72c0b925b75f1c28c9",
-      "title": "「AIっぽいデザイン」はなぜ消えないのか ── Impeccableを読み解いて、同じ依頼で4通り作って比べてみた",
-      "link": "https://qiita.com/jinxin4869/items/0e72c0b925b75f1c28c9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "はじめに\n今のAIにランディングページのデザインを頼むと、数分で整ったページが出てきます。配色も余白も悪くない。でも、なんか見慣れた感じがする。そんな経験はないでしょうか。\nこの記事では、AIが作るデザインから「AIっぽさ」を取り除くためのスキルImpeccableを取り...",
-      "published": "2026-10-28T23:53:27+09:00",
-      "updated": "2026-10-30T10:25:24+09:00",
-      "author_name": "jinxin4869",
-      "likes_count": 45,
-      "last_seen": "2026-10-31T17:39:39.595996581+00:00"
-    },
-    {
       "key": "0f02cb7c644b00e2e678",
       "item_id": "0f02cb7c644b00e2e678",
       "title": "現場作業でのSplunk備忘録",
@@ -527,18 +515,6 @@
       "author_name": "inukai-masanori",
       "likes_count": 41,
       "last_seen": "2026-11-19T03:13:49.441643813+00:00"
-    },
-    {
-      "key": "145266dc899e8b490e59",
-      "item_id": "145266dc899e8b490e59",
-      "title": "Orchestrator型 vs 自己組織化型 ― Microsoft Research の OSS「Agensh」から考える、Agentic Workflow の行き先",
-      "link": "https://qiita.com/shahin0809/items/145266dc899e8b490e59?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "はじめに\n2026年10月24日、Microsoft Research が Agensh を OSS として公開しました。論文のタイトルは「Agensh: Scaling Organizational Intelligence to 1,024 Agents」で、中央のオ...",
-      "published": "2026-10-29T11:47:47+09:00",
-      "updated": "2026-10-29T11:47:47+09:00",
-      "author_name": "shahin0809",
-      "likes_count": 11,
-      "last_seen": "2026-10-31T17:39:39.595996581+00:00"
     },
     {
       "key": "1500f25d1c00a9c70fac",
@@ -1557,8 +1533,8 @@
       "published": "2026-12-30T00:59:22+09:00",
       "updated": "2026-12-30T01:07:28+09:00",
       "author_name": "minorun365",
-      "likes_count": 25,
-      "last_seen": "2026-12-30T15:58:57.063382939+00:00"
+      "likes_count": 26,
+      "last_seen": "2026-12-30T21:59:44.586498218+00:00"
     },
     {
       "key": "310d5eff7fcbcbd044f7",
@@ -1702,7 +1678,7 @@
       "updated": "2026-12-30T22:11:17+09:00",
       "author_name": "poruruba",
       "likes_count": 12,
-      "last_seen": "2026-12-30T15:58:57.063382939+00:00"
+      "last_seen": "2026-12-30T21:59:44.586498218+00:00"
     },
     {
       "key": "35164a0b9bbb9c7b0658",
@@ -2614,7 +2590,7 @@
       "updated": "2026-12-29T16:14:13+09:00",
       "author_name": "sigma_devsecops",
       "likes_count": 13,
-      "last_seen": "2026-12-30T15:58:57.063382939+00:00"
+      "last_seen": "2026-12-30T21:59:44.586498218+00:00"
     },
     {
       "key": "537171cfc38c67fc0653",
@@ -5578,7 +5554,7 @@
       "updated": "2026-12-28T15:18:28+09:00",
       "author_name": "Takashi_Masumori",
       "likes_count": 13,
-      "last_seen": "2026-12-30T15:58:57.063382939+00:00"
+      "last_seen": "2026-12-30T21:59:44.586498218+00:00"
     },
     {
       "key": "b80852540accee1131cc",
@@ -5857,6 +5833,18 @@
       "last_seen": "2026-12-08T07:35:12.115082544+00:00"
     },
     {
+      "key": "bff8b34fe1d9093b020e",
+      "item_id": "bff8b34fe1d9093b020e",
+      "title": "私の AGENTS.md を紹介します",
+      "link": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介し...",
+      "published": "2026-12-30T16:04:37+09:00",
+      "updated": "2026-12-30T16:04:37+09:00",
+      "author_name": "magicant",
+      "likes_count": 23,
+      "last_seen": "2026-12-30T21:59:44.586498218+00:00"
+    },
+    {
       "key": "c05efd7ac228fe85ab44",
       "item_id": "c05efd7ac228fe85ab44",
       "title": "Muse の VM は約2時間で入れ替わる（実測と対策）",
@@ -5950,7 +5938,7 @@
       "updated": "2026-12-29T10:38:34+09:00",
       "author_name": "Pigeon_gate",
       "likes_count": 28,
-      "last_seen": "2026-12-30T15:58:57.063382939+00:00"
+      "last_seen": "2026-12-30T21:59:44.586498218+00:00"
     },
     {
       "key": "c3bb4801c105d96fa79d",
