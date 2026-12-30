@@ -541,18 +541,6 @@
       "last_seen": "2026-10-31T17:39:39.595996581+00:00"
     },
     {
-      "key": "147bf8e5fdb1b04f6d54",
-      "item_id": "147bf8e5fdb1b04f6d54",
-      "title": "研修中の僕がSlackに海外のIT情報を運ぶbotを作ったら、だいたい何が起きたか",
-      "link": "https://qiita.com/EricYu/items/147bf8e5fdb1b04f6d54?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "海外のIT情報を日本語要約つきでSlackに流すbotを、研修中に作って二ヶ月運用した。使ったのはTypeScript、GitHub Actions、Claude Haiku（Bedrock）で、月百円未満で動いている。この記事は、その構成の紹介が半分、「動くけれど読まれな...",
-      "published": "2026-10-28T11:44:24+09:00",
-      "updated": "2026-10-29T19:08:54+09:00",
-      "author_name": "EricYu",
-      "likes_count": 19,
-      "last_seen": "2026-10-31T05:24:39.459802405+00:00"
-    },
-    {
       "key": "1500f25d1c00a9c70fac",
       "item_id": "1500f25d1c00a9c70fac",
       "title": "テストケースの実施も、自動テストの作成もAIに ― ブラウザでの実測から自動テストのPR作成までをつなげる仕組み",
@@ -647,18 +635,6 @@
       "author_name": "reipandada",
       "likes_count": 186,
       "last_seen": "2026-11-27T08:09:59.643785980+00:00"
-    },
-    {
-      "key": "1781531150821e2f0491",
-      "item_id": "1781531150821e2f0491",
-      "title": "パスキーはなぜ偽サイトに強い？登録とログインの流れを図で追う",
-      "link": "https://qiita.com/kuma_3838/items/1781531150821e2f0491?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "はじめに\n弊社の代表から、セキュリティの高いログイン方式であるパスキーについて学んでほしい、と声がかかりました。セキュリティへの意識が高い会社として、取り組みを外にも伝えていきたいという話もありました。\n私はそれまで、パスキーの存在は知っていたものの、どういうものかを知り...",
-      "published": "2026-10-29T09:59:26+09:00",
-      "updated": "2026-10-29T10:10:25+09:00",
-      "author_name": "kuma_3838",
-      "likes_count": 28,
-      "last_seen": "2026-10-31T05:24:39.459802405+00:00"
     },
     {
       "key": "1899cf9e81ca52756b19",
@@ -1581,8 +1557,8 @@
       "published": "2026-12-30T00:59:22+09:00",
       "updated": "2026-12-30T01:07:28+09:00",
       "author_name": "minorun365",
-      "likes_count": 10,
-      "last_seen": "2026-12-30T00:25:33.437686290+00:00"
+      "likes_count": 19,
+      "last_seen": "2026-12-30T07:49:42.839800206+00:00"
     },
     {
       "key": "310d5eff7fcbcbd044f7",
@@ -1921,18 +1897,6 @@
       "last_seen": "2026-12-04T07:48:09.146434521+00:00"
     },
     {
-      "key": "3ce4e1c1a39db64c5c32",
-      "item_id": "3ce4e1c1a39db64c5c32",
-      "title": "0から学ぶセキュリティの基礎　~XSS編~",
-      "link": "https://qiita.com/Pigeon_gate/items/3ce4e1c1a39db64c5c32?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "はじめに\n前回はCSRFについて学んだが、その特徴として攻撃者は「ユーザーの認証情報を知らない」「ブラウザとサーバーの通信の中身も読めない」という点があった。\n攻撃者にできるのは、ログイン済みのブラウザに、本人の意図しないリクエストを送らせることまでだった。\nもちろんOW...",
-      "published": "2026-10-30T11:24:34+09:00",
-      "updated": "2026-10-30T11:24:34+09:00",
-      "author_name": "Pigeon_gate",
-      "likes_count": 22,
-      "last_seen": "2026-10-31T05:24:39.459802405+00:00"
-    },
-    {
       "key": "3d6567d8aca1739622eb",
       "item_id": "3d6567d8aca1739622eb",
       "title": "【OCI】IPv4なしでVMが動く！IPv6専用サブネットで試したいことを書き出してみた",
@@ -2013,8 +1977,8 @@
       "published": "2026-12-27T17:25:45+09:00",
       "updated": "2026-12-27T17:38:27+09:00",
       "author_name": "ymrl",
-      "likes_count": 19,
-      "last_seen": "2026-12-30T00:25:33.437686290+00:00"
+      "likes_count": 22,
+      "last_seen": "2026-12-30T07:49:42.839800206+00:00"
     },
     {
       "key": "3e826fbb5b26aedbc887",
@@ -2471,18 +2435,6 @@
       "author_name": "park-hyemin",
       "likes_count": 10,
       "last_seen": "2026-12-04T16:53:57.088229521+00:00"
-    },
-    {
-      "key": "4d79021c9f78f4015992",
-      "item_id": "4d79021c9f78f4015992",
-      "title": "Codex のいいところだけを、Claude Code や Muse から使う",
-      "link": "https://qiita.com/tatsuya582/items/4d79021c9f78f4015992?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "はじめに\n私は Claude Code、Meta の Muse、DeepSeek Harness を使い分けています。Codex も使っていて、特に Computer Use（Mac のアプリを操作する機能）と Meetings（会議の録音と議事録）は、ほかのツールより使...",
-      "published": "2026-10-30T12:58:43+09:00",
-      "updated": "2026-10-30T12:58:43+09:00",
-      "author_name": "tatsuya582",
-      "likes_count": 21,
-      "last_seen": "2026-10-31T05:24:39.459802405+00:00"
     },
     {
       "key": "4ded0e4b89e524ed9108",
@@ -3009,8 +2961,8 @@
       "published": "2026-12-27T10:25:29+09:00",
       "updated": "2026-12-27T10:25:29+09:00",
       "author_name": "yangon",
-      "likes_count": 237,
-      "last_seen": "2026-12-30T00:25:33.437686290+00:00"
+      "likes_count": 265,
+      "last_seen": "2026-12-30T07:49:42.839800206+00:00"
     },
     {
       "key": "5e1fdb9f1b4e572b3b0a",
@@ -4375,10 +4327,10 @@
       "link": "https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "summary": "ことの発端\n\n自分の家の周りを、3Dで再現して、徘徊してみたかった\n今年の冬休みの題材を探していた\nそんなとき、 @7mpy さんが素晴らしいオープンワールドのひな型を公開してくださっていた（これが一番大きい）\n\n（最近はAIコーディングがすごすぎて、自分の投稿の存在意義...",
       "published": "2026-12-28T02:04:48+09:00",
-      "updated": "2026-12-30T02:10:40+09:00",
+      "updated": "2026-12-30T13:53:21+09:00",
       "author_name": "poruruba",
-      "likes_count": 42,
-      "last_seen": "2026-12-30T00:25:33.437686290+00:00"
+      "likes_count": 48,
+      "last_seen": "2026-12-30T07:49:42.839800206+00:00"
     },
     {
       "key": "8c8974966d4660691e0e",
@@ -5601,8 +5553,8 @@
       "published": "2026-12-28T15:18:27+09:00",
       "updated": "2026-12-28T15:18:28+09:00",
       "author_name": "Takashi_Masumori",
-      "likes_count": 11,
-      "last_seen": "2026-12-30T00:25:33.437686290+00:00"
+      "likes_count": 13,
+      "last_seen": "2026-12-30T07:49:42.839800206+00:00"
     },
     {
       "key": "b80852540accee1131cc",
@@ -5973,8 +5925,8 @@
       "published": "2026-12-29T10:30:53+09:00",
       "updated": "2026-12-29T10:38:34+09:00",
       "author_name": "Pigeon_gate",
-      "likes_count": 17,
-      "last_seen": "2026-12-30T00:25:33.437686290+00:00"
+      "likes_count": 23,
+      "last_seen": "2026-12-30T07:49:42.839800206+00:00"
     },
     {
       "key": "c3bb4801c105d96fa79d",
@@ -6094,7 +6046,7 @@
       "updated": "2026-12-29T21:00:22+09:00",
       "author_name": "kakunin_san",
       "likes_count": 10,
-      "last_seen": "2026-12-30T00:25:33.437686290+00:00"
+      "last_seen": "2026-12-30T07:49:42.839800206+00:00"
     },
     {
       "key": "c79003a1bccdeeadca43",
@@ -6479,18 +6431,6 @@
       "author_name": "sorai",
       "likes_count": 12,
       "last_seen": "2026-12-26T18:00:22.970957459+00:00"
-    },
-    {
-      "key": "d35d769e9771997de3be",
-      "item_id": "d35d769e9771997de3be",
-      "title": "GA4 のイベントが「gtag.js の読み込み前」に静かに消えていた：Next.js の2サイトで見つけた3つの壊れ方と直し方",
-      "link": "https://qiita.com/yamadagenki/items/d35d769e9771997de3be?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summary": "何が起きたか\n自社で運営している Next.js のサイト2つ（career-agent-blog と webasy）で、GA4 のカスタムイベントが エラーも出さずに 0 件 になっていました。\n\nサイト\n消えていたイベント\n気づいたきっかけ\n\ncareer-...",
-      "published": "2026-10-28T21:08:10+09:00",
-      "updated": "2026-10-29T14:52:12+09:00",
-      "author_name": "yamadagenki",
-      "likes_count": 23,
-      "last_seen": "2026-10-31T05:24:39.459802405+00:00"
     },
     {
       "key": "d389a8a805866d664eaf",
@@ -7101,8 +7041,8 @@
       "published": "2026-12-27T09:18:53+09:00",
       "updated": "2026-12-29T19:02:24+09:00",
       "author_name": "jnchito",
-      "likes_count": 48,
-      "last_seen": "2026-12-30T00:25:33.437686290+00:00"
+      "likes_count": 58,
+      "last_seen": "2026-12-30T07:49:42.839800206+00:00"
     },
     {
       "key": "f18107f63bd8b4b27e7e",
@@ -7365,8 +7305,8 @@
       "published": "2026-12-29T10:30:13+09:00",
       "updated": "2026-12-29T10:30:13+09:00",
       "author_name": "Pigeon_gate",
-      "likes_count": 17,
-      "last_seen": "2026-12-30T00:25:33.437686290+00:00"
+      "likes_count": 18,
+      "last_seen": "2026-12-30T07:49:42.839800206+00:00"
     },
     {
       "key": "fa0f9e5fedd85321c0a4",

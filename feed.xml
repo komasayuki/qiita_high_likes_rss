@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://komasayuki.github.io/qiita_high_likes_rss/feed.xml</id>
   <title>Qiita 人気記事 filtered</title>
-  <updated>2026-12-30T02:10:40+09:00</updated>
+  <updated>2026-12-30T13:53:21+09:00</updated>
   <link rel="self" href="https://komasayuki.github.io/qiita_high_likes_rss/feed.xml"/>
   <link rel="alternate" href="https://komasayuki.github.io/qiita_high_likes_rss/index.html"/>
   <subtitle>Qiita popular items filtered by likes threshold</subtitle>
@@ -59,6 +59,14 @@ AIはプログラミングだけでなく、営業資料や発表資料まで作
 ・合理性の果てにひとの意見は残りません。AI に意見を求めると、内容が一般化されて、最初は思いついてもいなかったことを書かさ...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:5dee7bc92749e8f714a1</id>
+    <title>みんな何かを作っているけど、誰も何も使っていない【個人開発】</title>
+    <link rel="alternate" href="https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-27T10:25:29+09:00</updated>
+    <summary type="html">Likes: 265&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yangon&quot;&gt;yangon&lt;/a&gt;&lt;br/&gt;Published: 2026-12-27T10:25:29+09:00&lt;br/&gt;Updated: 2026-12-27T10:25:29+09:00&lt;br/&gt;週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。
+公開ボタンを押す。Xに #個人開発 を付けてデモ...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:f7516da21b414cf67f8f</id>
     <title>空気が重かったチームを、愚者のふりをして立て直した話</title>
     <link rel="alternate" href="https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -66,14 +74,6 @@ AIはプログラミングだけでなく、営業資料や発表資料まで作
     <summary type="html">Likes: 243&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/shouheitakai&quot;&gt;shouheitakai&lt;/a&gt;&lt;br/&gt;Published: 2026-12-03T11:44:32+09:00&lt;br/&gt;Updated: 2026-12-03T11:44:33+09:00&lt;br/&gt;はじめに
 株式会社カオナビのアドベントカレンダー 3日目を担当する、高井です。
 今年の1月から、僕は初めてチームリーダーになりました。そして、誰も話さない、空気の重いチームを作ってしまいました。そこから約1年。あの沈黙のチームが、「あったかいチーム」と言われるまでになりま...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:5dee7bc92749e8f714a1</id>
-    <title>みんな何かを作っているけど、誰も何も使っていない【個人開発】</title>
-    <link rel="alternate" href="https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-27T10:25:29+09:00</updated>
-    <summary type="html">Likes: 237&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/yangon&quot;&gt;yangon&lt;/a&gt;&lt;br/&gt;Published: 2026-12-27T10:25:29+09:00&lt;br/&gt;Updated: 2026-12-27T10:25:29+09:00&lt;br/&gt;週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。
-公開ボタンを押す。Xに #個人開発 を付けてデモ...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:3abd99d4c08bfda86917</id>
@@ -457,6 +457,16 @@ CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
 今はAIに聞けば、たいていのことは数秒で答えが返ってきますし、コードだって書いてくれます。必要になったときに調べれば、とりあえ...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:edf1fb6f687d9326f448</id>
+    <title>「人が書きました」っていいよね</title>
+    <link rel="alternate" href="https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-29T19:02:24+09:00</updated>
+    <summary type="html">Likes: 58&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/jnchito&quot;&gt;jnchito&lt;/a&gt;&lt;br/&gt;Published: 2026-12-27T09:18:53+09:00&lt;br/&gt;Updated: 2026-12-29T19:02:24+09:00&lt;br/&gt;はじめに:自分の手で書くのは時間がかかる、が……
+昨日、『Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について』という記事を書きました。
+
+「さくっと書いてさくっと公開しよう。目標は1時間ぐらいかな」と思って書き始めたのですが、結...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:b6d17933cc276dadf6d5</id>
     <title>AI開発のセキュリティは設計で証明！今後エンジニアに求められるスキルを完全解説</title>
     <link rel="alternate" href="https://qiita.com/Sicut_study/items/b6d17933cc276dadf6d5?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -617,14 +627,17 @@ AIの台頭で、新卒の勉強する機会が減るという話をよく聞き
 ...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:edf1fb6f687d9326f448</id>
-    <title>「人が書きました」っていいよね</title>
-    <link rel="alternate" href="https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-29T19:02:24+09:00</updated>
-    <summary type="html">Likes: 48&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/jnchito&quot;&gt;jnchito&lt;/a&gt;&lt;br/&gt;Published: 2026-12-27T09:18:53+09:00&lt;br/&gt;Updated: 2026-12-29T19:02:24+09:00&lt;br/&gt;はじめに:自分の手で書くのは時間がかかる、が……
-昨日、『Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について』という記事を書きました。
+    <id>tag:qiita.com,2026:8c5c90881d557707a49f</id>
+    <title>実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した</title>
+    <link rel="alternate" href="https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-30T13:53:21+09:00</updated>
+    <summary type="html">Likes: 48&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/poruruba&quot;&gt;poruruba&lt;/a&gt;&lt;br/&gt;Published: 2026-12-28T02:04:48+09:00&lt;br/&gt;Updated: 2026-12-30T13:53:21+09:00&lt;br/&gt;ことの発端
 
-「さくっと書いてさくっと公開しよう。目標は1時間ぐらいかな」と思って書き始めたのですが、結...</summary>
+自分の家の周りを、3Dで再現して、徘徊してみたかった
+今年の冬休みの題材を探していた
+そんなとき、 @7mpy さんが素晴らしいオープンワールドのひな型を公開してくださっていた（これが一番大きい）
+
+（最近はAIコーディングがすごすぎて、自分の投稿の存在意義...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:3823aab04bf0d3f4a887</id>
@@ -901,19 +914,6 @@ Microsoft 365 Copilotくん、いつの間にかめちゃくちゃ進化して�
 この記事は Sapeet Advent Calendar 2026 の9日目の記事です。
 これまでのカレンダーでは、メンバーがAIを使った開発や業務改善の実践をたくさん紹介してくれています。
 そこで今日は少し視点を引...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:8c5c90881d557707a49f</id>
-    <title>実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した</title>
-    <link rel="alternate" href="https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-30T02:10:40+09:00</updated>
-    <summary type="html">Likes: 42&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/poruruba&quot;&gt;poruruba&lt;/a&gt;&lt;br/&gt;Published: 2026-12-28T02:04:48+09:00&lt;br/&gt;Updated: 2026-12-30T02:10:40+09:00&lt;br/&gt;ことの発端
-
-自分の家の周りを、3Dで再現して、徘徊してみたかった
-今年の冬休みの題材を探していた
-そんなとき、 @7mpy さんが素晴らしいオープンワールドのひな型を公開してくださっていた（これが一番大きい）
-
-（最近はAIコーディングがすごすぎて、自分の投稿の存在意義...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:277dcc35d5f7a3d233eb</id>
@@ -1717,15 +1717,6 @@ AI...</summary>
 Qiita投稿文化を社内に広めようとし...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:1781531150821e2f0491</id>
-    <title>パスキーはなぜ偽サイトに強い？登録とログインの流れを図で追う</title>
-    <link rel="alternate" href="https://qiita.com/kuma_3838/items/1781531150821e2f0491?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-10-29T10:10:25+09:00</updated>
-    <summary type="html">Likes: 28&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/kuma_3838&quot;&gt;kuma_3838&lt;/a&gt;&lt;br/&gt;Published: 2026-10-29T09:59:26+09:00&lt;br/&gt;Updated: 2026-10-29T10:10:25+09:00&lt;br/&gt;はじめに
-弊社の代表から、セキュリティの高いログイン方式であるパスキーについて学んでほしい、と声がかかりました。セキュリティへの意識が高い会社として、取り組みを外にも伝えていきたいという話もありました。
-私はそれまで、パスキーの存在は知っていたものの、どういうものかを知り...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:225cacf25d08952c6ebd</id>
     <title>AIに任せる権利は、説明できた分だけ。「新人AI制御教育ハーネス」を配られた新人が伝えたいこと</title>
     <link rel="alternate" href="https://qiita.com/yuna_s25/items/225cacf25d08952c6ebd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -2148,5 +2139,16 @@ Ex...</summary>
     <updated>2026-12-16T10:03:45+09:00</updated>
     <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Duk&quot;&gt;Duk&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T10:03:45+09:00&lt;br/&gt;Updated: 2026-12-16T10:03:45+09:00&lt;br/&gt;Stable Diffusion X ComfyUi
 近年画像生成AIは急速に身近な存在になりつつあります。特にStable Diffusion XL(SDXL)の登場によりご自身のPCでも高画質で表現力のある画像を生成できるようになりました。そこで今回ご紹介するのがノー...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:3e941fe0f12557a7fa0a</id>
+    <title>【本気で学ぶOCI】手書きの構成図からOCIの見積もりと清書した構成図を出すアプリを作ってみた</title>
+    <link rel="alternate" href="https://qiita.com/na-tamura/items/3e941fe0f12557a7fa0a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-16T07:09:11+09:00</updated>
+    <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/na-tamura&quot;&gt;na-tamura&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T07:09:11+09:00&lt;br/&gt;Updated: 2026-12-16T07:09:11+09:00&lt;br/&gt;はじめに
+こんにちは！
+本記事は「本気で学ぶOCI」シリーズの第16回です。
+【本気で学ぶOCI】OCIはOracle Databaseのためのクラウドなのか？国内の事例から整理してみた
+前回は Vault にシークレットを置いて、Container Instances ...</summary>
   </entry>
 </feed>
