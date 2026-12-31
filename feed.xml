@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://komasayuki.github.io/qiita_high_likes_rss/feed.xml</id>
   <title>Qiita 人気記事 filtered</title>
-  <updated>2026-12-30T13:53:21+09:00</updated>
+  <updated>2026-12-30T16:04:37+09:00</updated>
   <link rel="self" href="https://komasayuki.github.io/qiita_high_likes_rss/feed.xml"/>
   <link rel="alternate" href="https://komasayuki.github.io/qiita_high_likes_rss/index.html"/>
   <subtitle>Qiita popular items filtered by likes threshold</subtitle>
@@ -1429,6 +1429,17 @@ Gree Tech Conference 2026 公式サイト
 お待ちしてます！#技術書典 pic.twitter.com/tOZ1NwRlsr— 🍊❄️ (@...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:c218c0519eb43f977769</id>
+    <title>認証と認可の違いを、WHEREの書き忘れから学ぶ</title>
+    <link rel="alternate" href="https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-29T10:38:34+09:00</updated>
+    <summary type="html">Likes: 31&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Pigeon_gate&quot;&gt;Pigeon_gate&lt;/a&gt;&lt;br/&gt;Published: 2026-12-29T10:30:53+09:00&lt;br/&gt;Updated: 2026-12-29T10:38:34+09:00&lt;br/&gt;はじめに
+CSRF編では「認証済みであることと、本人が操作していることは別」、XSS編では「スクリプトがユーザーの権限で動く」と書いた。
+どちらもユーザーの権限を悪用する攻撃だった。
+では、その権限はそもそも正しく決められているのだろうか。
+今回は混同しやすい認証と認可の...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:35164a0b9bbb9c7b0658</id>
     <title>実用的なLinuxコマンド集</title>
     <link rel="alternate" href="https://qiita.com/hiroya0605/items/35164a0b9bbb9c7b0658?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1464,6 +1475,15 @@ CodexやClaude Code、GitHub Copilotなど、AIがコードを書いてくれる
 ※紹介するツールを利用するかどうかは、ご自身の責任でご判断ください。
 
 Te...</summary>
+  </entry>
+  <entry>
+    <id>tag:qiita.com,2026:3086a0256dd118caade6</id>
+    <title>【年末総括】AIエージェント創成期をふりかえろう！ 2023〜2026年のハイライトまとめ</title>
+    <link rel="alternate" href="https://qiita.com/minorun365/items/3086a0256dd118caade6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-30T01:07:28+09:00</updated>
+    <summary type="html">Likes: 30&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/minorun365&quot;&gt;minorun365&lt;/a&gt;&lt;br/&gt;Published: 2026-12-30T00:59:22+09:00&lt;br/&gt;Updated: 2026-12-30T01:07:28+09:00&lt;br/&gt;激動のAIエージェント時代に立ち会えた私たち
+2022年11月末に ChatGPT が公開されてから、早いものでもう4年です。あの頃は質問に答えてくれるだけで驚いていたのに、今では仕事をまるごとお願いできるようになりました。
+せっかくの年末なので、この4年間のAIエージェ...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:50e272692d795cac4fce</id>
@@ -1595,17 +1615,6 @@ M5Stackとは小型のマイコンモジュールで、手軽にIoT開発がで�
 ということで、Windows95...</summary>
   </entry>
   <entry>
-    <id>tag:qiita.com,2026:c218c0519eb43f977769</id>
-    <title>認証と認可の違いを、WHEREの書き忘れから学ぶ</title>
-    <link rel="alternate" href="https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-29T10:38:34+09:00</updated>
-    <summary type="html">Likes: 28&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Pigeon_gate&quot;&gt;Pigeon_gate&lt;/a&gt;&lt;br/&gt;Published: 2026-12-29T10:30:53+09:00&lt;br/&gt;Updated: 2026-12-29T10:38:34+09:00&lt;br/&gt;はじめに
-CSRF編では「認証済みであることと、本人が操作していることは別」、XSS編では「スクリプトがユーザーの権限で動く」と書いた。
-どちらもユーザーの権限を悪用する攻撃だった。
-では、その権限はそもそも正しく決められているのだろうか。
-今回は混同しやすい認証と認可の...</summary>
-  </entry>
-  <entry>
     <id>tag:qiita.com,2026:1de2507472f6252d3a48</id>
     <title>判定専用のGemini Decision 2はどこまで使えるのか、Gemini Heliumと問い合わせ仕分けで比べてみた</title>
     <link rel="alternate" href="https://qiita.com/y-miyake/items/1de2507472f6252d3a48?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1719,6 +1728,13 @@ AI...</summary>
 Qiita投稿文化を社内に広めようとし...</summary>
   </entry>
   <entry>
+    <id>tag:qiita.com,2026:bff8b34fe1d9093b020e</id>
+    <title>私の AGENTS.md を紹介します</title>
+    <link rel="alternate" href="https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-30T16:04:37+09:00</updated>
+    <summary type="html">Likes: 27&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/magicant&quot;&gt;magicant&lt;/a&gt;&lt;br/&gt;Published: 2026-12-30T16:04:37+09:00&lt;br/&gt;Updated: 2026-12-30T16:04:37+09:00&lt;br/&gt;レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介し...</summary>
+  </entry>
+  <entry>
     <id>tag:qiita.com,2026:225cacf25d08952c6ebd</id>
     <title>AIに任せる権利は、説明できた分だけ。「新人AI制御教育ハーネス」を配られた新人が伝えたいこと</title>
     <link rel="alternate" href="https://qiita.com/yuna_s25/items/225cacf25d08952c6ebd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
@@ -1795,15 +1811,6 @@ SPLとは
 はじめに
 今年もアドベントカレンダーの季節がやってまいりました。今年は 1 日目を担当させていただきます。
 去年は、チャットで使う AI にプロンプトを投げなが...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:3086a0256dd118caade6</id>
-    <title>【年末総括】AIエージェント創成期をふりかえろう！ 2023〜2026年のハイライトまとめ</title>
-    <link rel="alternate" href="https://qiita.com/minorun365/items/3086a0256dd118caade6?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-30T01:07:28+09:00</updated>
-    <summary type="html">Likes: 26&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/minorun365&quot;&gt;minorun365&lt;/a&gt;&lt;br/&gt;Published: 2026-12-30T00:59:22+09:00&lt;br/&gt;Updated: 2026-12-30T01:07:28+09:00&lt;br/&gt;激動のAIエージェント時代に立ち会えた私たち
-2022年11月末に ChatGPT が公開されてから、早いものでもう4年です。あの頃は質問に答えてくれるだけで驚いていたのに、今では仕事をまるごとお願いできるようになりました。
-せっかくの年末なので、この4年間のAIエージェ...</summary>
   </entry>
   <entry>
     <id>tag:qiita.com,2026:41d2ef6884b1a2c84e41</id>
@@ -2142,13 +2149,5 @@ Ex...</summary>
     <updated>2026-12-17T07:08:11+09:00</updated>
     <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Sekimendy&quot;&gt;Sekimendy&lt;/a&gt;&lt;br/&gt;Published: 2026-12-17T07:08:11+09:00&lt;br/&gt;Updated: 2026-12-17T07:08:11+09:00&lt;br/&gt;■「おかえり」は “Welcome back.” か、“Welcome home.” か
 たとえば、ずっと居場所を転々としてきた流浪の主人公が、正式に仲間になって初めての任務帰りのシーン。拠点で待っていた仲間の日本語の台詞は、いつもと同じ「おかえり」です。英語版の台詞も、...</summary>
-  </entry>
-  <entry>
-    <id>tag:qiita.com,2026:59b15af3803c17410208</id>
-    <title>Stable Diffusion XLとComfyUIでローカル上簡単に画像を生成しましょう。</title>
-    <link rel="alternate" href="https://qiita.com/Duk/items/59b15af3803c17410208?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
-    <updated>2026-12-16T10:03:45+09:00</updated>
-    <summary type="html">Likes: 24&lt;br/&gt;Author: &lt;a href=&quot;https://qiita.com/Duk&quot;&gt;Duk&lt;/a&gt;&lt;br/&gt;Published: 2026-12-16T10:03:45+09:00&lt;br/&gt;Updated: 2026-12-16T10:03:45+09:00&lt;br/&gt;Stable Diffusion X ComfyUi
-近年画像生成AIは急速に身近な存在になりつつあります。特にStable Diffusion XL(SDXL)の登場によりご自身のPCでも高画質で表現力のある画像を生成できるようになりました。そこで今回ご紹介するのがノー...</summary>
   </entry>
 </feed>
